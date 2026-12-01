@@ -1,12 +1,7 @@
 # Source-grounded, blinded reference evaluation
 
-This is a **separate reference comparison**, not CEI's own correctness oracle.
-The references were collected against the selector at
-`archived-development-snapshot`; the replay runs the current code
-and records its commit. With the open-world G3 and the minimum VEX elements
-(19 Nov 2026), RV01-RV06 are released and RV07/RV08 escalate: their archived structured inputs
-state `not_affected` without an impact statement.
-The evaluation tools and Chapter 5 were added later.
+The blinded reference comparison is separate from CEI's decision model.
+The references were collected against an earlier selector snapshot; the replay uses the current implementation and records its commit. With open-world G3 and the minimum VEX elements (19 Nov 2026), RV01–RV06 are released and RV07/RV08 escalate because their archived structured inputs state `not_affected` without an impact statement. The evaluation tools and the evaluation section were added after reference collection.
 
 ## Inputs and provenance
 
@@ -51,9 +46,7 @@ From `prototype/` (after installing `requirements.txt`):
 python evaluation/run_blind_external_reference.py --out /tmp/cei-source-judge-eval
 ```
 
-The evaluation produces
-`cei_vs_blind_references.csv` and `summary.json` as
-`cei-source-judge-eval`.
+The output directory contains `cei_vs_blind_references.csv` and `summary.json`.
 
 ## Interpretation
 
@@ -79,8 +72,7 @@ The abstract outbox contains exactly the chosen record-level values.
 Counted facts are author-declared `(claim, fact_key)` atoms, so correctness
 of *semantic* decomposition of free text or nested structured objects is
 not proved. CSAF/CycloneDX serializations add format metadata and are not
-covered by the abstract-view minimality guarantee. See the source-to-output
-audit and Discussion before claiming field-level or inference-proof privacy.
+covered by the abstract-view minimality guarantee. See the source-to-output audit and the paper's discussion of field-level and inference privacy.
 
 ## Closure and policy adjudication (diagnostic, not model retraining)
 
@@ -105,7 +97,7 @@ CEI's existing dependency graph or DMN policy. If any conclusion is used to
 revise the underlying inputs, those cases become development samples and must
 not be reported again as untouched hold-out evidence.
 
-## Synthetic evaluation (Chapter 5)
+## Synthetic evaluation (Section 6)
 
 `run_evaluation.py` runs every strategy (FULL, PERMITTED_MAX, STATUS_ONLY,
 TEMPLATE, QUALIFIED_TEMPLATE, CHECKLIST_LOCAL, CEI_CHECKLIST, CEI_NO_SOUND, CEI_CLOSED_G3, CEI)
