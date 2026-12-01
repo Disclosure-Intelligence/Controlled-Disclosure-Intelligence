@@ -1,0 +1,109 @@
+{
+  "vendor": "suse",
+  "archive": "csaf-vex.tar.bz2",
+  "from_cve_year": 2023,
+  "documents": 26310,
+  "statements": 9078561,
+  "statements_by_status": {
+    "not_affected": 3348990,
+    "affected": 5726771,
+    "fixed": 2800
+  },
+  "statements_with_component_version": 66796,
+  "statements_per_component_product_line_and_cve": {
+    "groups": 5700356,
+    "median": 1,
+    "p99": 13,
+    "max": 69,
+    "share_at_most_20": 0.99667
+  },
+  "rules": {
+    "R1": {
+      "statements_unfaithful": 8974338,
+      "statements_understated": 421853,
+      "statements_overstated": 377461,
+      "statements_relabelled": 144,
+      "statements_unlisted": 8974262,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 8552485,
+      "documents_unfaithful": 26289,
+      "documents_understated": 9721,
+      "documents_overstated": 9721,
+      "documents_unlisted": 26289,
+      "documents_negative_or_fixed_understated": 9721,
+      "understated_by_status": {
+        "not_affected": 421148,
+        "fixed": 705
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel-default": 143350,
+        "kernel-source": 141848,
+        "kernel-default-devel": 18745,
+        "reiserfs-kmp-default": 16794,
+        "kernel-macros": 16230,
+        "kernel-devel": 14869,
+        "ocfs2-kmp-default": 4950,
+        "cluster-md-kmp-default": 4667,
+        "dlm-kmp-default": 4667,
+        "gfs2-kmp-default": 4667
+      }
+    },
+    "R2": {
+      "statements_unfaithful": 9078561,
+      "statements_understated": 692669,
+      "statements_overstated": 670424,
+      "statements_relabelled": 209,
+      "statements_unlisted": 9078561,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 8385892,
+      "documents_unfaithful": 26310,
+      "documents_understated": 10850,
+      "documents_overstated": 10850,
+      "documents_unlisted": 26310,
+      "documents_negative_or_fixed_understated": 10850,
+      "understated_by_status": {
+        "not_affected": 691925,
+        "fixed": 744
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel-default": 241538,
+        "kernel-source": 235428,
+        "kernel-default-devel": 25023,
+        "kernel-macros": 23802,
+        "kernel": 22387,
+        "kernel-devel": 20821,
+        "reiserfs-kmp-default": 19739,
+        "ocfs2-kmp-default": 8027,
+        "cluster-md-kmp-default": 7565,
+        "dlm-kmp-default": 7565
+      }
+    },
+    "R3": {
+      "statements_unfaithful": 9078561,
+      "statements_understated": 1786878,
+      "statements_overstated": 4585868,
+      "statements_relabelled": 552,
+      "statements_unlisted": 9078561,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 7291683,
+      "documents_unfaithful": 26310,
+      "documents_understated": 14339,
+      "documents_overstated": 14339,
+      "documents_unlisted": 26310,
+      "documents_negative_or_fixed_understated": 14339,
+      "understated_by_status": {
+        "not_affected": 1784128,
+        "fixed": 2750
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel-default": 392377,
+        "kernel-source": 381424,
+        "kernel-default-man": 103160,
+        "kernel": 62303,
+        "reiserfs-kmp-default": 46166,
+        "kernel-default-devel": 35413,
+        "kernel-macros": 25485,
+        "kernel-devel": 22322,
+        "kernel-default-base": 16893,
+        "kernel-rt": 15537
+      }
+    }
+  }
+}

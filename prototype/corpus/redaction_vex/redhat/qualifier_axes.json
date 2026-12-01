@@ -1,0 +1,18 @@
+{
+  "vendor": "redhat",
+  "archive_sha256": "3e6f1e7cded86716784b6b15f28841c5bfd44bd8f75a7e73ca31effa34c9630e",
+  "minimum_cve_year": 2023,
+  "documents": 39230,
+  "matching_documents": {
+    "original": 1306,
+    "omit_package": 1350,
+    "omit_release": 10272,
+    "omit_both": 13527
+  },
+  "joint_matches_partitioned": {
+    "package_only": 35,
+    "release_only": 8957,
+    "either_single": 1315,
+    "joint_only": 3220
+  }
+}

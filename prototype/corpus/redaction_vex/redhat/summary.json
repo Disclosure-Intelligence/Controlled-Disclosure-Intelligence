@@ -1,0 +1,113 @@
+{
+  "vendor": "redhat",
+  "archive": "csaf_vex_2026-11-08.tar.zst",
+  "from_cve_year": 2023,
+  "documents": 39230,
+  "statements": 4929245,
+  "statements_by_status": {
+    "not_affected": 3213856,
+    "fixed": 498922,
+    "affected": 1204385,
+    "under_investigation": 12082
+  },
+  "statements_with_component_version": 1862002,
+  "statements_per_component_product_line_and_cve": {
+    "groups": 2823882,
+    "median": 1,
+    "p99": 7,
+    "max": 71,
+    "share_at_most_20": 0.99889
+  },
+  "rules": {
+    "R1": {
+      "statements_unfaithful": 4892351,
+      "statements_understated": 437557,
+      "statements_overstated": 294086,
+      "statements_relabelled": 249078,
+      "statements_unlisted": 4890827,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 4454794,
+      "documents_unfaithful": 30144,
+      "documents_understated": 13563,
+      "documents_overstated": 13563,
+      "documents_unlisted": 30144,
+      "documents_negative_or_fixed_understated": 13527,
+      "understated_by_status": {
+        "not_affected": 308502,
+        "fixed": 128389,
+        "under_investigation": 666
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel": 40805,
+        "kernel-rt": 27282,
+        "kernel-debug-devel": 14832,
+        "kernel-devel": 14832,
+        "kernel-doc": 14832,
+        "perf": 14832,
+        "kernel-headers": 14427,
+        "kernel-debug": 12441,
+        "kernel-rt-debug": 11463,
+        "kernel-rt-debug-devel": 11463
+      }
+    },
+    "R2": {
+      "statements_unfaithful": 4929245,
+      "statements_understated": 447306,
+      "statements_overstated": 302705,
+      "statements_relabelled": 261709,
+      "statements_unlisted": 4929245,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 4481939,
+      "documents_unfaithful": 39230,
+      "documents_understated": 14546,
+      "documents_overstated": 14546,
+      "documents_unlisted": 39230,
+      "documents_negative_or_fixed_understated": 14516,
+      "understated_by_status": {
+        "not_affected": 313758,
+        "fixed": 132789,
+        "under_investigation": 759
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel": 40857,
+        "kernel-rt": 27282,
+        "kernel-debug-devel": 14832,
+        "kernel-devel": 14832,
+        "kernel-doc": 14832,
+        "perf": 14832,
+        "kernel-headers": 14427,
+        "kernel-debug": 12441,
+        "kernel-rt-debug": 11463,
+        "kernel-rt-debug-devel": 11463
+      }
+    },
+    "R3": {
+      "statements_unfaithful": 4929245,
+      "statements_understated": 2420401,
+      "statements_overstated": 956139,
+      "statements_relabelled": 1940816,
+      "statements_unlisted": 4929245,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 2508844,
+      "documents_unfaithful": 39230,
+      "documents_understated": 16731,
+      "documents_overstated": 16731,
+      "documents_unlisted": 39230,
+      "documents_negative_or_fixed_understated": 16621,
+      "understated_by_status": {
+        "not_affected": 1988978,
+        "under_investigation": 9744,
+        "fixed": 421679
+      },
+      "negative_or_fixed_understated_top_components": {
+        "kernel": 55349,
+        "kernel-rt": 32174,
+        "kernel-debug-devel": 19974,
+        "kernel-devel": 19974,
+        "kernel-doc": 19974,
+        "perf": 19974,
+        "kernel-headers": 19614,
+        "kernel-tools-libs-devel": 18786,
+        "kernel-abi-whitelists": 16907,
+        "kernel-rt-debug": 15939
+      }
+    }
+  }
+}

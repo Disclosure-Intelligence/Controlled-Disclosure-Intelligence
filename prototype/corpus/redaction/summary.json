@@ -1,0 +1,96 @@
+{
+  "from_year": "2023",
+  "advisories": 1753,
+  "statements": 46668,
+  "statements_by_status": {
+    "affected": 43528,
+    "fixed": 1203,
+    "not_affected": 1937
+  },
+  "statements_with_bounded_version_qualifier": 36274,
+  "rules": {
+    "R1": {
+      "statements_unfaithful": 36274,
+      "statements_understated": 1050,
+      "statements_overstated": 1113,
+      "statements_relabelled": 13,
+      "statements_unlisted": 36274,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 35224,
+      "advisories_unfaithful": 1540,
+      "advisories_understated": 99,
+      "advisories_overstated": 99,
+      "advisories_unlisted": 1540,
+      "advisories_negative_or_fixed_understated": 99,
+      "understated_by_status": {
+        "fixed": 1041,
+        "not_affected": 9
+      },
+      "negative_or_fixed_understated_by_vendor": {
+        "Schneider Electric": 536,
+        "ABB": 432,
+        "Hitachi Energy": 48,
+        "B&R": 20,
+        "B&R Industrial Automation GmbH": 14
+      }
+    },
+    "R2": {
+      "statements_unfaithful": 46668,
+      "statements_understated": 1844,
+      "statements_overstated": 2706,
+      "statements_relabelled": 14,
+      "statements_unlisted": 46668,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 44824,
+      "advisories_unfaithful": 1753,
+      "advisories_understated": 132,
+      "advisories_overstated": 132,
+      "advisories_unlisted": 1753,
+      "advisories_negative_or_fixed_understated": 132,
+      "understated_by_status": {
+        "fixed": 1193,
+        "not_affected": 651
+      },
+      "negative_or_fixed_understated_by_vendor": {
+        "Siemens": 636,
+        "Schneider Electric": 624,
+        "ABB": 443,
+        "Hitachi Energy": 105,
+        "B&R": 20,
+        "B&R Industrial Automation GmbH": 14,
+        "Digi International, Inc. ": 2
+      }
+    },
+    "R3": {
+      "statements_unfaithful": 46668,
+      "statements_understated": 1844,
+      "statements_overstated": 2706,
+      "statements_relabelled": 14,
+      "statements_unlisted": 46668,
+      "statements_unfaithful_but_accepted_by_closed_world_check": 44824,
+      "advisories_unfaithful": 1753,
+      "advisories_understated": 132,
+      "advisories_overstated": 132,
+      "advisories_unlisted": 1753,
+      "advisories_negative_or_fixed_understated": 132,
+      "understated_by_status": {
+        "fixed": 1193,
+        "not_affected": 651
+      },
+      "negative_or_fixed_understated_by_vendor": {
+        "Siemens": 636,
+        "Schneider Electric": 624,
+        "ABB": 443,
+        "Hitachi Energy": 105,
+        "B&R": 20,
+        "B&R Industrial Automation GmbH": 14,
+        "Digi International, Inc. ": 2
+      }
+    }
+  },
+  "statements_per_product_and_vulnerability": {
+    "groups": 43600,
+    "median": 1,
+    "p99": 2,
+    "max": 38,
+    "share_at_most_20": 0.99995
+  }
+}

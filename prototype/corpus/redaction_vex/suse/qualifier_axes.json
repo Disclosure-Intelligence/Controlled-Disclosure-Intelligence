@@ -1,0 +1,18 @@
+{
+  "vendor": "suse",
+  "archive_sha256": "f30c922180a6af2ea1b13bdee242e754a98c870854cdba7c063c630ad18d214d",
+  "minimum_cve_year": 2023,
+  "documents": 26310,
+  "matching_documents": {
+    "original": 124,
+    "omit_package": 147,
+    "omit_release": 9609,
+    "omit_both": 9721
+  },
+  "joint_matches_partitioned": {
+    "package_only": 19,
+    "release_only": 9481,
+    "either_single": 128,
+    "joint_only": 93
+  }
+}
