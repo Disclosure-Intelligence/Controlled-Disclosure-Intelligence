@@ -1,0 +1,2762 @@
+{
+ "items": {
+  "J1-001": {
+   "author_action": "apply_mitigation",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-002": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_no_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-003": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-004": {
+   "author_action": "apply_fix",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MA_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-005": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "C11|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-006": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-007": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H29|known=['hardening']|patch=False",
+   "recipient": "op_H29",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-008": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=False",
+   "recipient": "op_H31_on",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-009": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=True",
+   "recipient": "op_H29",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-010": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "G15|known=[]|patch=True",
+   "recipient": "op_G15",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-011": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G10|known=[]|patch=False",
+   "recipient": "op_G13",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-012": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=absent|known=[]|patch=False",
+   "recipient": "op_MA_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-013": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "unmodeled:CloudAPI:1.0:logging=disabled,network=internal|known=['logging']|patch=True",
+   "recipient": "cloud_no_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-014": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-015": {
+   "author_action": "inspect_setting",
+   "case": "case02",
+   "context_id": "H31|known=[]|patch=False",
+   "recipient": "op_H31_unknown",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-016": {
+   "author_action": "apply_fix",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=True",
+   "recipient": "op_G13",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-017": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-B:2.1:retrofit=\u22a5,wireless=enabled|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-018": {
+   "author_action": "insufficient",
+   "case": "control",
+   "context_id": "insufficient",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-019": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W21|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-020": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=enabled|known=['retrofit']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-021": {
+   "author_action": "contact_manufacturer",
+   "case": "control",
+   "context_id": "contact_manufacturer",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-022": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "MB-2|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB_retrofit",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-023": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=False",
+   "recipient": "op_G15",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-024": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-025": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H31off|known=['hardening']|patch=True",
+   "recipient": "op_H31_on",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-026": {
+   "author_action": "contact_manufacturer",
+   "case": "case02",
+   "context_id": "unmodeled:Panel-H:2.9:hardening=on|known=['hardening']|patch=True",
+   "recipient": "op_H31_unknown",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-027": {
+   "author_action": "inspect_setting",
+   "case": "control",
+   "context_id": "inspect_setting",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-028": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MB_retrofit",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-029": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-030": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=False",
+   "recipient": "worker_public",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-031": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "unmodeled:BatchWorker:2.1:logging=active,network=internal|known=['network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-032": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "MC-1|known=[]|patch=False",
+   "recipient": "op_MC",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-033": {
+   "author_action": "apply_fix",
+   "case": "control",
+   "context_id": "apply_fix",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-034": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W20public|known=['logging', 'network']|patch=True",
+   "recipient": "worker_public",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-035": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-036": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-037": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=False",
+   "recipient": "op_H31_on",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-038": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "unmodeled:BatchWorker:2.1:logging=active,network=internal|known=['network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-039": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=absent|known=[]|patch=False",
+   "recipient": "op_MA_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-040": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=False",
+   "recipient": "op_G15",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-041": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=enabled|known=['retrofit']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-042": {
+   "author_action": "inspect_setting",
+   "case": "case02",
+   "context_id": "H31|known=[]|patch=False",
+   "recipient": "op_H31_unknown",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-043": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "unmodeled:CloudAPI:1.0:logging=disabled,network=internal|known=['logging']|patch=True",
+   "recipient": "cloud_no_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-044": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W20public|known=['logging', 'network']|patch=True",
+   "recipient": "worker_public",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-045": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H29|known=['hardening']|patch=False",
+   "recipient": "op_H29",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-046": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "C11|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-047": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-048": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "G15|known=[]|patch=True",
+   "recipient": "op_G15",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-049": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-050": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_no_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-051": {
+   "author_action": "contact_manufacturer",
+   "case": "case02",
+   "context_id": "unmodeled:Panel-H:2.9:hardening=on|known=['hardening']|patch=True",
+   "recipient": "op_H31_unknown",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-052": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=False",
+   "recipient": "worker_public",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-053": {
+   "author_action": "apply_mitigation",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-054": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "MC-1|known=[]|patch=False",
+   "recipient": "op_MC",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-055": {
+   "author_action": "inspect_setting",
+   "case": "control",
+   "context_id": "inspect_setting",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-056": {
+   "author_action": "apply_fix",
+   "case": "control",
+   "context_id": "apply_fix",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-057": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-058": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "MB-2|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB_retrofit",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-059": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-060": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G10|known=[]|patch=False",
+   "recipient": "op_G13",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-061": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=True",
+   "recipient": "op_H29",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-062": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-B:2.1:retrofit=\u22a5,wireless=enabled|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-063": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-064": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W21|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-065": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H31off|known=['hardening']|patch=True",
+   "recipient": "op_H31_on",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-066": {
+   "author_action": "insufficient",
+   "case": "control",
+   "context_id": "insufficient",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-067": {
+   "author_action": "apply_fix",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MA_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-068": {
+   "author_action": "apply_mitigation",
+   "case": "control",
+   "context_id": "apply_mitigation",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-069": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MB_retrofit",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-070": {
+   "author_action": "apply_fix",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=True",
+   "recipient": "op_G13",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-071": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "MB-2|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB_retrofit",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-072": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-073": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=True",
+   "recipient": "op_H29",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-074": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=False",
+   "recipient": "op_H31_on",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-075": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H29|known=['hardening']|patch=False",
+   "recipient": "op_H29",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-076": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=enabled|known=['retrofit']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-077": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=absent|known=[]|patch=False",
+   "recipient": "op_MA_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-078": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "unmodeled:BatchWorker:2.1:logging=active,network=internal|known=['network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-079": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_no_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-080": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-081": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MB_retrofit",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-082": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "MC-1|known=[]|patch=False",
+   "recipient": "op_MC",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-083": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-084": {
+   "author_action": "no_action",
+   "case": "control",
+   "context_id": "no_action",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-085": {
+   "author_action": "apply_fix",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=True",
+   "recipient": "op_G13",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-086": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "C11|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-087": {
+   "author_action": "apply_fix",
+   "case": "control",
+   "context_id": "apply_fix",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-088": {
+   "author_action": "contact_manufacturer",
+   "case": "case02",
+   "context_id": "unmodeled:Panel-H:2.9:hardening=on|known=['hardening']|patch=True",
+   "recipient": "op_H31_unknown",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-089": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W20public|known=['logging', 'network']|patch=True",
+   "recipient": "worker_public",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-090": {
+   "author_action": "inspect_setting",
+   "case": "case02",
+   "context_id": "H31|known=[]|patch=False",
+   "recipient": "op_H31_unknown",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-091": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "G15|known=[]|patch=True",
+   "recipient": "op_G15",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-092": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=False",
+   "recipient": "op_G15",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-093": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=False",
+   "recipient": "worker_public",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-094": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G10|known=[]|patch=False",
+   "recipient": "op_G13",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-095": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H31off|known=['hardening']|patch=True",
+   "recipient": "op_H31_on",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-096": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-097": {
+   "author_action": "apply_mitigation",
+   "case": "control",
+   "context_id": "apply_mitigation",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-098": {
+   "author_action": "apply_mitigation",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-099": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-100": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-B:2.1:retrofit=\u22a5,wireless=enabled|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-101": {
+   "author_action": "apply_fix",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MA_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-102": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "unmodeled:CloudAPI:1.0:logging=disabled,network=internal|known=['logging']|patch=True",
+   "recipient": "cloud_no_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-103": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-104": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W21|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-105": {
+   "author_action": "insufficient",
+   "case": "control",
+   "context_id": "insufficient",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-106": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=False",
+   "recipient": "op_H31_on",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-107": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-108": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-109": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-B:2.1:retrofit=\u22a5,wireless=enabled|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-110": {
+   "author_action": "no_action",
+   "case": "control",
+   "context_id": "no_action",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-111": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-112": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_no_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-113": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=enabled|known=['retrofit']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-114": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-115": {
+   "author_action": "apply_mitigation",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-116": {
+   "author_action": "contact_manufacturer",
+   "case": "control",
+   "context_id": "contact_manufacturer",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-117": {
+   "author_action": "apply_fix",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MA_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-118": {
+   "author_action": "apply_fix",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=True",
+   "recipient": "op_G13",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-119": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "MB-2|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB_retrofit",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-120": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "unmodeled:BatchWorker:2.1:logging=active,network=internal|known=['network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-121": {
+   "author_action": "inspect_setting",
+   "case": "case02",
+   "context_id": "H31|known=[]|patch=False",
+   "recipient": "op_H31_unknown",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-122": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W21|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-123": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "unmodeled:CloudAPI:1.0:logging=disabled,network=internal|known=['logging']|patch=True",
+   "recipient": "cloud_no_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-124": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MB_retrofit",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-125": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "MC-1|known=[]|patch=False",
+   "recipient": "op_MC",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-126": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H29|known=['hardening']|patch=False",
+   "recipient": "op_H29",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-127": {
+   "author_action": "apply_mitigation",
+   "case": "control",
+   "context_id": "apply_mitigation",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-128": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=False",
+   "recipient": "worker_public",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-129": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=True",
+   "recipient": "op_H29",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-130": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H31off|known=['hardening']|patch=True",
+   "recipient": "op_H31_on",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-131": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "C11|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-132": {
+   "author_action": "contact_manufacturer",
+   "case": "case02",
+   "context_id": "unmodeled:Panel-H:2.9:hardening=on|known=['hardening']|patch=True",
+   "recipient": "op_H31_unknown",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-133": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_patch",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-134": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "G15|known=[]|patch=True",
+   "recipient": "op_G15",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-135": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G10|known=[]|patch=False",
+   "recipient": "op_G13",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-136": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=absent|known=[]|patch=False",
+   "recipient": "op_MA_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-137": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=False",
+   "recipient": "op_G15",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-138": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-139": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W20public|known=['logging', 'network']|patch=True",
+   "recipient": "worker_public",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-140": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-141": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_no_patch",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-142": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=False",
+   "recipient": "worker_public",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-143": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "MB-2|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB_retrofit",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-144": {
+   "author_action": "contact_manufacturer",
+   "case": "case02",
+   "context_id": "unmodeled:Panel-H:2.9:hardening=on|known=['hardening']|patch=True",
+   "recipient": "op_H31_unknown",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-145": {
+   "author_action": "inspect_setting",
+   "case": "case02",
+   "context_id": "H31|known=[]|patch=False",
+   "recipient": "op_H31_unknown",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-146": {
+   "author_action": "apply_mitigation",
+   "case": "case03",
+   "context_id": "C10|known=['logging', 'network']|patch=False",
+   "recipient": "cloud_patch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-147": {
+   "author_action": "inspect_setting",
+   "case": "control",
+   "context_id": "inspect_setting",
+   "recipient": "Pump-P",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-148": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-149": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "C10|known=['logging']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-150": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=False",
+   "recipient": "op_H31_on",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-151": {
+   "author_action": "apply_fix",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MA_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-152": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "H31|known=['hardening']|patch=True",
+   "recipient": "op_H29",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-153": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=absent|known=[]|patch=False",
+   "recipient": "op_MA_patch",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-154": {
+   "author_action": "inspect_setting",
+   "case": "case01",
+   "context_id": "MC-1|known=[]|patch=False",
+   "recipient": "op_MC",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-155": {
+   "author_action": "no_action",
+   "case": "control",
+   "context_id": "no_action",
+   "recipient": "Arm-R",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-156": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-A:2.0:retrofit=\u22a5,wireless=enabled|known=['retrofit']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-157": {
+   "author_action": "apply_fix",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=True",
+   "recipient": "op_G13",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-158": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "C11|known=['logging', 'network']|patch=True",
+   "recipient": "cloud_fixed",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-159": {
+   "author_action": "no_action",
+   "case": "case03",
+   "context_id": "W20safe|known=['logging', 'network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-160": {
+   "author_action": "apply_mitigation",
+   "case": "case01",
+   "context_id": "MA-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MA_nopatch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-161": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G10|known=[]|patch=False",
+   "recipient": "op_G13",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-162": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "unmodeled:BatchWorker:2.1:logging=active,network=internal|known=['network']|patch=True",
+   "recipient": "worker_factory",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-163": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W21|known=['logging', 'network']|patch=True",
+   "recipient": "worker_new",
+   "strategy": "PERMITTED_MAX",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-164": {
+   "author_action": "contact_manufacturer",
+   "case": "case01",
+   "context_id": "unmodeled:Model-B:2.1:retrofit=\u22a5,wireless=enabled|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J1-165": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "G13|known=[]|patch=False",
+   "recipient": "op_G15",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-166": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H31off|known=['hardening']|patch=True",
+   "recipient": "op_H31_on",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-167": {
+   "author_action": "contact_manufacturer",
+   "case": "control",
+   "context_id": "contact_manufacturer",
+   "recipient": "Drive-D",
+   "strategy": "CONTROL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-168": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=True",
+   "recipient": "op_MB",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-169": {
+   "author_action": "apply_mitigation",
+   "case": "case02",
+   "context_id": "H29|known=['hardening']|patch=False",
+   "recipient": "op_H29",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-170": {
+   "author_action": "no_action",
+   "case": "case01",
+   "context_id": "MB-1|known=['retrofit', 'wireless']|patch=False",
+   "recipient": "op_MB_retrofit",
+   "strategy": "CEI",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-171": {
+   "author_action": "contact_manufacturer",
+   "case": "case03",
+   "context_id": "W20public|known=['logging', 'network']|patch=True",
+   "recipient": "worker_public",
+   "strategy": "FULL",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-172": {
+   "author_action": "no_action",
+   "case": "case02",
+   "context_id": "G15|known=[]|patch=True",
+   "recipient": "op_G15",
+   "strategy": "TEMPLATE",
+   "study": "J1",
+   "unmodeled": false
+  },
+  "J1-173": {
+   "author_action": "apply_fix",
+   "case": "case03",
+   "context_id": "unmodeled:CloudAPI:1.0:logging=disabled,network=internal|known=['logging']|patch=True",
+   "recipient": "cloud_no_patch",
+   "strategy": "STATUS_ONLY",
+   "study": "J1",
+   "unmodeled": true
+  },
+  "J2-001": {
+   "configuration": "ABB Ability Camera Connect, version 1.5.0.14",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-146-05",
+   "statement": "Product: ABB Ability Camera Connect. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-002": {
+   "configuration": "Schneider Electric ATV930, version 4.7",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-259-01",
+   "statement": "Product: Schneider Electric ATV930. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-003": {
+   "configuration": "Schneider Electric NetBotz 5 755, version 5.6.7",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-260-05",
+   "statement": "Product: Schneider Electric NetBotz 5 755. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-004": {
+   "configuration": "Valve-V, version 1.0",
+   "reference": "no_statement",
+   "source": "control",
+   "statement": "Product: Pump-P, version 4.2. Status: Not affected.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-005": {
+   "configuration": "Gateway-G, version 1.3",
+   "reference": "affected",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G. Status: Affected.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-006": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-007": {
+   "configuration": "Arm-R, version 3.0",
+   "reference": "under_investigation",
+   "source": "control",
+   "statement": "Product: Arm-R, version 3.0. Status: Under investigation.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-008": {
+   "configuration": "Drive-D, version 7.1",
+   "reference": "affected",
+   "source": "control",
+   "statement": "Product: Drive-D, version 7.1. Status: Affected.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-009": {
+   "configuration": "Schneider Electric Modicon Controller M262, version 5.2.8.11",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-020-02",
+   "statement": "Product: Schneider Electric Modicon Controller M262, version 5.2.8.12. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-010": {
+   "configuration": "Hitachi Energy Service Suite, version 9.8.1.3",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-133-01",
+   "statement": "Product: Hitachi Energy Service Suite, version 9.8.1.4. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-011": {
+   "configuration": "Model-B, version 2.4, retrofit = none, wireless = absent",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-012": {
+   "configuration": "Model-B, version 2.2, retrofit = none, wireless = absent",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-013": {
+   "configuration": "ABB Ability Camera Connect, version 1.5.0.22",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-146-05",
+   "statement": "Product: ABB Ability Camera Connect. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-014": {
+   "configuration": "ABB ASP-ENT-x, version 3.08.10",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-007-01",
+   "statement": "Product: ABB ASP-ENT-x. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-015": {
+   "configuration": "ABB ASP-ENT-x, version 3.08.02",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-007-01",
+   "statement": "Product: ABB ASP-ENT-x, version 3.08.03. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-016": {
+   "configuration": "Arm-R, version 7.1",
+   "reference": "no_statement",
+   "source": "control",
+   "statement": "Product: Drive-D, version 7.1. Status: Fixed.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-017": {
+   "configuration": "ABB C80, version 1.21",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-141-02",
+   "statement": "Product: ABB C80, version 1.14. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-018": {
+   "configuration": "B&R Industrial Automation GmbH PPT30 Operating System, version 1.8.7",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-155-03",
+   "statement": "Product: B&R Industrial Automation GmbH PPT30 Operating System. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-019": {
+   "configuration": "Hitachi Energy Service Suite, version 9.8.1.11",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-133-01",
+   "statement": "Product: Hitachi Energy Service Suite, version 9.8.1.4. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-020": {
+   "configuration": "Model-B, version 2.4, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-021": {
+   "configuration": "Schneider Electric ATV930, version 4.4",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-259-01",
+   "statement": "Product: Schneider Electric ATV930. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-022": {
+   "configuration": "Schneider Electric NetBotz 5 755, version 5.5.2",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-260-05",
+   "statement": "Product: Schneider Electric NetBotz 5 755. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-023": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = enabled",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-024": {
+   "configuration": "Model-B, version 2.2, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-025": {
+   "configuration": "ABB C80, version 1.13",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-141-02",
+   "statement": "Product: ABB C80. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-026": {
+   "configuration": "Schneider Electric Modicon Controller M262, version 5.2.8.19",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-020-02",
+   "statement": "Product: Schneider Electric Modicon Controller M262, version 5.2.8.12. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-027": {
+   "configuration": "Schneider Electric ATV930, version 4.7",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-259-01",
+   "statement": "Product: Schneider Electric ATV930, version 4.5. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-028": {
+   "configuration": "Gateway-G, version 1.7",
+   "reference": "no_statement",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G, versions <1.5. Status: Affected.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-029": {
+   "configuration": "ABB C80, version 1.21",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-141-02",
+   "statement": "Product: ABB C80. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-030": {
+   "configuration": "Schneider Electric Modicon Controller M262, version 5.2.8.19",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-020-02",
+   "statement": "Product: Schneider Electric Modicon Controller M262. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-031": {
+   "configuration": "ABB Ability Camera Connect, version 1.5.0.22",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-146-05",
+   "statement": "Product: ABB Ability Camera Connect, version 1.5.0.15. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-032": {
+   "configuration": "Gateway-G, version 1.3",
+   "reference": "affected",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G, versions <1.5. Status: Affected.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-033": {
+   "configuration": "Schneider Electric NetBotz 5 755, version 5.5.2",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-260-05",
+   "statement": "Product: Schneider Electric NetBotz 5 755, version 5.6.0. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-034": {
+   "configuration": "Model-B, version 2.4, retrofit = none, wireless = absent",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_conditions"
+  },
+  "J2-035": {
+   "configuration": "Model-B, version 2.2, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_version_no_conditions"
+  },
+  "J2-036": {
+   "configuration": "Schneider Electric NetBotz 5 755, version 5.6.7",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-260-05",
+   "statement": "Product: Schneider Electric NetBotz 5 755, version 5.6.0. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-037": {
+   "configuration": "Hitachi Energy Service Suite, version 9.8.1.3",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-133-01",
+   "statement": "Product: Hitachi Energy Service Suite. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-038": {
+   "configuration": "ABB ASP-ENT-x, version 3.08.10",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-007-01",
+   "statement": "Product: ABB ASP-ENT-x, version 3.08.03. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-039": {
+   "configuration": "Pump-P, version 4.2",
+   "reference": "not_affected",
+   "source": "control",
+   "statement": "Product: Pump-P, version 4.2. Status: Not affected.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-040": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_conditions"
+  },
+  "J2-041": {
+   "configuration": "Model-B, version 2.2, retrofit = none, wireless = absent",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_conditions"
+  },
+  "J2-042": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = enabled",
+   "reference": "no_statement",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-043": {
+   "configuration": "Hitachi Energy Service Suite, version 9.8.1.11",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-133-01",
+   "statement": "Product: Hitachi Energy Service Suite. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-044": {
+   "configuration": "Schneider Electric Modicon Controller M262, version 5.2.8.11",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-020-02",
+   "statement": "Product: Schneider Electric Modicon Controller M262. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-045": {
+   "configuration": "ABB ASP-ENT-x, version 3.08.02",
+   "reference": "fixed",
+   "source": "CISA ICSA-25-007-01",
+   "statement": "Product: ABB ASP-ENT-x. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-046": {
+   "configuration": "B&R Industrial Automation GmbH PPT30 Operating System, version 1.7.9",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-155-03",
+   "statement": "Product: B&R Industrial Automation GmbH PPT30 Operating System, version 1.8.0. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-047": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = enabled",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_conditions"
+  },
+  "J2-048": {
+   "configuration": "ABB Ability Camera Connect, version 1.5.0.14",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-146-05",
+   "statement": "Product: ABB Ability Camera Connect, version 1.5.0.15. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-049": {
+   "configuration": "B&R Industrial Automation GmbH PPT30 Operating System, version 1.7.9",
+   "reference": "fixed",
+   "source": "CISA ICSA-26-155-03",
+   "statement": "Product: B&R Industrial Automation GmbH PPT30 Operating System. Status: Fixed.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-050": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B, version 2.1. Status: Not affected. Applies only if: retrofit = none; wireless = absent.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-051": {
+   "configuration": "ABB C80, version 1.13",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-141-02",
+   "statement": "Product: ABB C80, version 1.14. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-052": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = enabled",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_version_no_conditions"
+  },
+  "J2-053": {
+   "configuration": "Gateway-G, version 1.5",
+   "reference": "affected",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G. Status: Affected.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-054": {
+   "configuration": "Model-B, version 2.4, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_version_no_conditions"
+  },
+  "J2-055": {
+   "configuration": "Model-B, version 2.1, retrofit = none, wireless = absent",
+   "reference": "not_affected",
+   "source": "synthetic M-B",
+   "statement": "Product: Model-B. Status: Not affected.",
+   "study": "J2",
+   "variant": "no_version_no_conditions"
+  },
+  "J2-056": {
+   "configuration": "B&R Industrial Automation GmbH PPT30 Operating System, version 1.8.7",
+   "reference": "no_statement",
+   "source": "CISA ICSA-26-155-03",
+   "statement": "Product: B&R Industrial Automation GmbH PPT30 Operating System, version 1.8.0. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-057": {
+   "configuration": "Gateway-G, version 1.5",
+   "reference": "no_statement",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G, versions <1.5. Status: Affected.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J2-058": {
+   "configuration": "Arm-R, version 3.0",
+   "reference": "fixed",
+   "source": "control",
+   "statement": "Product: Arm-R, version 3.0. Status: Fixed.",
+   "study": "J2",
+   "variant": "control"
+  },
+  "J2-059": {
+   "configuration": "Gateway-G, version 1.7",
+   "reference": "affected",
+   "source": "synthetic G",
+   "statement": "Product: Gateway-G. Status: Affected.",
+   "study": "J2",
+   "variant": "no_version"
+  },
+  "J2-060": {
+   "configuration": "Schneider Electric ATV930, version 4.4",
+   "reference": "no_statement",
+   "source": "CISA ICSA-25-259-01",
+   "statement": "Product: Schneider Electric ATV930, version 4.5. Status: Fixed.",
+   "study": "J2",
+   "variant": "qualified"
+  },
+  "J4-001": {
+   "case": "case01",
+   "claim": "M-B-W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MBW_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MBW_id",
+   "y_text": "the product Model-B"
+  },
+  "J4-002": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "requires",
+   "study": "J4",
+   "x": "HA.status",
+   "x_text": "the status 'Affected'",
+   "y": "HA.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-003": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MA_workaround",
+   "x_text": "the workaround instruction 'Restrict network access to the wireless interface to the maintenance VLAN until the update is installed.'",
+   "y": "MA_fix",
+   "y_text": "the update instruction 'Install firmware 2.0.5. Installation requires a planned production stop and requalification.'"
+  },
+  "J4-004": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MB_just",
+   "x_text": "the reason 'the vulnerable code is not present'",
+   "y": "MB_id",
+   "y_text": "the product Model-B"
+  },
+  "J4-005": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MB_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MB_id",
+   "y_text": "the product Model-B"
+  },
+  "J4-006": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.comp",
+   "x_text": "the component reference 'Embedded TLS library'",
+   "y": "G.id",
+   "y_text": "the product Gateway-G"
+  },
+  "J4-007": {
+   "case": "case02",
+   "claim": "GF",
+   "reference": "independent",
+   "study": "J4",
+   "x": "GF.id",
+   "x_text": "the product Gateway-G, version 1.5",
+   "y": "GF.status",
+   "y_text": "the status 'Fixed'"
+  },
+  "J4-008": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.workaround",
+   "x_text": "the workaround instruction 'Disable remote management until the update is installed.'",
+   "y": "G.id",
+   "y_text": "the product Gateway-G"
+  },
+  "J4-009": {
+   "case": "case03",
+   "claim": "CF",
+   "reference": "requires",
+   "study": "J4",
+   "x": "CF.status",
+   "x_text": "the status 'Fixed'",
+   "y": "CF.id",
+   "y_text": "the product CloudAPI, version 1.1"
+  },
+  "J4-010": {
+   "case": "case01",
+   "claim": "M-C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MC_inspect",
+   "x_text": "the mitigation instruction 'Check whether the remote service port (parameter P-23) is enabled. If it is, disable it and contact the manufacturer.'",
+   "y": "MC_status",
+   "y_text": "the status 'Under investigation'"
+  },
+  "J4-011": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.workaround",
+   "x_text": "the workaround instruction 'Disable remote management until the update is installed.'",
+   "y": "G.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-012": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.fix",
+   "x_text": "the update instruction 'Update the gateway firmware to version 1.5.'",
+   "y": "G.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-013": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "requires",
+   "study": "J4",
+   "x": "HA.workaround",
+   "x_text": "the workaround instruction 'Enable hardening mode (Settings > Security > Hardening).'",
+   "y": "HA.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-014": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "W.status",
+   "x_text": "the status 'Not affected'",
+   "y": "W.id",
+   "y_text": "the product BatchWorker"
+  },
+  "J4-015": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.workaround",
+   "x_text": "the workaround instruction 'Disable the exposed logging endpoint until the upgrade is deployed.'",
+   "y": "C.id",
+   "y_text": "the product CloudAPI, version 1.0"
+  },
+  "J4-016": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "requires",
+   "study": "J4",
+   "x": "H.just",
+   "x_text": "the reason 'built-in protections prevent exploitation'",
+   "y": "H.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-017": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MA_comp",
+   "x_text": "the component reference 'Third-party communication module'",
+   "y": "MA_status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-018": {
+   "case": "case01",
+   "claim": "M-B-W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MBW_status",
+   "x_text": "the status 'Under investigation'",
+   "y": "MBW_id",
+   "y_text": "the product Model-B"
+  },
+  "J4-019": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_workaround",
+   "x_text": "the workaround instruction 'Restrict network access to the wireless interface to the maintenance VLAN until the update is installed.'",
+   "y": "MA_status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-020": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MB_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MB_status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-021": {
+   "case": "case01",
+   "claim": "M-B-W",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MBW_id",
+   "x_text": "the product Model-B",
+   "y": "MBW_status",
+   "y_text": "the status 'Under investigation'"
+  },
+  "J4-022": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "independent",
+   "study": "J4",
+   "x": "C.id",
+   "x_text": "the product CloudAPI, version 1.0",
+   "y": "C.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-023": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "independent",
+   "study": "J4",
+   "x": "HA.id",
+   "x_text": "the product Panel-H",
+   "y": "HA.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-024": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "requires",
+   "study": "J4",
+   "x": "H.cond",
+   "x_text": "the condition hardening = on",
+   "y": "H.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-025": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "requires",
+   "study": "J4",
+   "x": "H.cond",
+   "x_text": "the condition hardening = on",
+   "y": "H.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-026": {
+   "case": "case01",
+   "claim": "M-C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MC_inspect",
+   "x_text": "the mitigation instruction 'Check whether the remote service port (parameter P-23) is enabled. If it is, disable it and contact the manufacturer.'",
+   "y": "MC_id",
+   "y_text": "the product Model-C"
+  },
+  "J4-027": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.status",
+   "x_text": "the status 'Affected'",
+   "y": "G.id",
+   "y_text": "the product Gateway-G"
+  },
+  "J4-028": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "independent",
+   "study": "J4",
+   "x": "G.id",
+   "x_text": "the product Gateway-G",
+   "y": "G.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-029": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "W.condition",
+   "x_text": "the condition logging = disabled",
+   "y": "W.id",
+   "y_text": "the product BatchWorker"
+  },
+  "J4-030": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.comp",
+   "x_text": "the component reference 'Third-party logging dependency'",
+   "y": "C.id",
+   "y_text": "the product CloudAPI, version 1.0"
+  },
+  "J4-031": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "requires",
+   "study": "J4",
+   "x": "HA.cond",
+   "x_text": "the condition hardening = off",
+   "y": "HA.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-032": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "independent",
+   "study": "J4",
+   "x": "G.comp",
+   "x_text": "the component reference 'Embedded TLS library'",
+   "y": "G.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-033": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_workaround",
+   "x_text": "the workaround instruction 'Restrict network access to the wireless interface to the maintenance VLAN until the update is installed.'",
+   "y": "MA_id",
+   "y_text": "the product Model-A, version 2.0"
+  },
+  "J4-034": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_fix",
+   "x_text": "the update instruction 'Install firmware 2.0.5. Installation requires a planned production stop and requalification.'",
+   "y": "MA_status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-035": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "independent",
+   "study": "J4",
+   "x": "G.fix",
+   "x_text": "the update instruction 'Update the gateway firmware to version 1.5.'",
+   "y": "G.workaround",
+   "y_text": "the workaround instruction 'Disable remote management until the update is installed.'"
+  },
+  "J4-036": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.workaround",
+   "x_text": "the workaround instruction 'Disable the exposed logging endpoint until the upgrade is deployed.'",
+   "y": "C.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-037": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "independent",
+   "study": "J4",
+   "x": "G.workaround",
+   "x_text": "the workaround instruction 'Disable remote management until the update is installed.'",
+   "y": "G.fix",
+   "y_text": "the update instruction 'Update the gateway firmware to version 1.5.'"
+  },
+  "J4-038": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MB_status",
+   "x_text": "the status 'Not affected'",
+   "y": "MB_id",
+   "y_text": "the product Model-B"
+  },
+  "J4-039": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "W.just",
+   "x_text": "the reason 'the vulnerable code is not present'",
+   "y": "W.id",
+   "y_text": "the product BatchWorker"
+  },
+  "J4-040": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.comp",
+   "x_text": "the component reference 'Third-party logging dependency'",
+   "y": "C.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-041": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.status",
+   "x_text": "the status 'Affected'",
+   "y": "C.id",
+   "y_text": "the product CloudAPI, version 1.0"
+  },
+  "J4-042": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "independent",
+   "study": "J4",
+   "x": "W.id",
+   "x_text": "the product BatchWorker",
+   "y": "W.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-043": {
+   "case": "case03",
+   "claim": "CF",
+   "reference": "independent",
+   "study": "J4",
+   "x": "CF.id",
+   "x_text": "the product CloudAPI, version 1.1",
+   "y": "CF.status",
+   "y_text": "the status 'Fixed'"
+  },
+  "J4-044": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MA_fix",
+   "x_text": "the update instruction 'Install firmware 2.0.5. Installation requires a planned production stop and requalification.'",
+   "y": "MA_workaround",
+   "y_text": "the workaround instruction 'Restrict network access to the wireless interface to the maintenance VLAN until the update is installed.'"
+  },
+  "J4-045": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "W.just",
+   "x_text": "the reason 'the vulnerable code is not present'",
+   "y": "W.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-046": {
+   "case": "case02",
+   "claim": "G",
+   "reference": "requires",
+   "study": "J4",
+   "x": "G.fix",
+   "x_text": "the update instruction 'Update the gateway firmware to version 1.5.'",
+   "y": "G.id",
+   "y_text": "the product Gateway-G"
+  },
+  "J4-047": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_fix",
+   "x_text": "the update instruction 'Install firmware 2.0.5. Installation requires a planned production stop and requalification.'",
+   "y": "MA_id",
+   "y_text": "the product Model-A, version 2.0"
+  },
+  "J4-048": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MB_id",
+   "x_text": "the product Model-B",
+   "y": "MB_status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-049": {
+   "case": "case01",
+   "claim": "M-C",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MC_id",
+   "x_text": "the product Model-C",
+   "y": "MC_status",
+   "y_text": "the status 'Under investigation'"
+  },
+  "J4-050": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MA_status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-051": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_comp",
+   "x_text": "the component reference 'Third-party communication module'",
+   "y": "MA_id",
+   "y_text": "the product Model-A, version 2.0"
+  },
+  "J4-052": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "independent",
+   "study": "J4",
+   "x": "C.workaround",
+   "x_text": "the workaround instruction 'Disable the exposed logging endpoint until the upgrade is deployed.'",
+   "y": "C.fix",
+   "y_text": "the update instruction 'Upgrade CloudAPI to version 1.1.'"
+  },
+  "J4-053": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "requires",
+   "study": "J4",
+   "x": "H.just",
+   "x_text": "the reason 'built-in protections prevent exploitation'",
+   "y": "H.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-054": {
+   "case": "case03",
+   "claim": "W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "W.condition",
+   "x_text": "the condition logging = disabled",
+   "y": "W.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-055": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "independent",
+   "study": "J4",
+   "x": "H.id",
+   "x_text": "the product Panel-H",
+   "y": "H.status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-056": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MA_id",
+   "y_text": "the product Model-A, version 2.0"
+  },
+  "J4-057": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.fix",
+   "x_text": "the update instruction 'Upgrade CloudAPI to version 1.1.'",
+   "y": "C.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-058": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MA_status",
+   "x_text": "the status 'Affected'",
+   "y": "MA_id",
+   "y_text": "the product Model-A, version 2.0"
+  },
+  "J4-059": {
+   "case": "case01",
+   "claim": "M-A",
+   "reference": "independent",
+   "study": "J4",
+   "x": "MA_id",
+   "x_text": "the product Model-A, version 2.0",
+   "y": "MA_status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-060": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "requires",
+   "study": "J4",
+   "x": "HA.workaround",
+   "x_text": "the workaround instruction 'Enable hardening mode (Settings > Security > Hardening).'",
+   "y": "HA.status",
+   "y_text": "the status 'Affected'"
+  },
+  "J4-061": {
+   "case": "case02",
+   "claim": "HA",
+   "reference": "requires",
+   "study": "J4",
+   "x": "HA.cond",
+   "x_text": "the condition hardening = off",
+   "y": "HA.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-062": {
+   "case": "case01",
+   "claim": "M-B-W",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MBW_cond",
+   "x_text": "the condition retrofit = none",
+   "y": "MBW_status",
+   "y_text": "the status 'Under investigation'"
+  },
+  "J4-063": {
+   "case": "case02",
+   "claim": "GF",
+   "reference": "requires",
+   "study": "J4",
+   "x": "GF.status",
+   "x_text": "the status 'Fixed'",
+   "y": "GF.id",
+   "y_text": "the product Gateway-G, version 1.5"
+  },
+  "J4-064": {
+   "case": "case01",
+   "claim": "M-C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MC_status",
+   "x_text": "the status 'Under investigation'",
+   "y": "MC_id",
+   "y_text": "the product Model-C"
+  },
+  "J4-065": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "independent",
+   "study": "J4",
+   "x": "C.fix",
+   "x_text": "the update instruction 'Upgrade CloudAPI to version 1.1.'",
+   "y": "C.workaround",
+   "y_text": "the workaround instruction 'Disable the exposed logging endpoint until the upgrade is deployed.'"
+  },
+  "J4-066": {
+   "case": "case01",
+   "claim": "M-B",
+   "reference": "requires",
+   "study": "J4",
+   "x": "MB_just",
+   "x_text": "the reason 'the vulnerable code is not present'",
+   "y": "MB_status",
+   "y_text": "the status 'Not affected'"
+  },
+  "J4-067": {
+   "case": "case02",
+   "claim": "H",
+   "reference": "requires",
+   "study": "J4",
+   "x": "H.status",
+   "x_text": "the status 'Not affected'",
+   "y": "H.id",
+   "y_text": "the product Panel-H"
+  },
+  "J4-068": {
+   "case": "case03",
+   "claim": "C",
+   "reference": "requires",
+   "study": "J4",
+   "x": "C.fix",
+   "x_text": "the update instruction 'Upgrade CloudAPI to version 1.1.'",
+   "y": "C.id",
+   "y_text": "the product CloudAPI, version 1.0"
+  }
+ },
+ "letters": {
+  "J1_A": {
+   "A": "apply_fix",
+   "B": "apply_mitigation",
+   "C": "inspect_setting",
+   "D": "contact_manufacturer",
+   "E": "no_action",
+   "F": "insufficient"
+  },
+  "J1_B": {
+   "U": "apply_mitigation",
+   "V": "no_action",
+   "W": "insufficient",
+   "X": "apply_fix",
+   "Y": "inspect_setting",
+   "Z": "contact_manufacturer"
+  },
+  "J2_A": {
+   "A": "affected",
+   "B": "not_affected",
+   "C": "fixed",
+   "D": "under_investigation",
+   "E": "no_statement"
+  },
+  "J2_B": {
+   "P": "fixed",
+   "Q": "not_affected",
+   "R": "no_statement",
+   "S": "under_investigation",
+   "T": "affected"
+  },
+  "J4_A": {
+   "A": "requires",
+   "B": "independent"
+  },
+  "J4_B": {
+   "N": "independent",
+   "Y": "requires"
+  }
+ },
+ "seed": 20261119
+}

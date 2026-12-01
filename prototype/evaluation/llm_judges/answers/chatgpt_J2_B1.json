@@ -1,0 +1,23 @@
+[
+{"item":"J2-001","answer":"P","confidence":5,"reason":"Fixed status applies to the product without a version restriction."},
+{"item":"J2-042","answer":"R","confidence":5,"reason":"The statement requires wireless to be absent, but the requested configuration has wireless enabled."},
+{"item":"J2-031","answer":"R","confidence":5,"reason":"Fixed status is specified only for version 1.5.0.15, not 1.5.0.22."},
+{"item":"J2-010","answer":"R","confidence":5,"reason":"Fixed status is specified only for version 9.8.1.4, not 9.8.1.3."},
+{"item":"J2-002","answer":"P","confidence":5,"reason":"Fixed status applies to the product without a version restriction."},
+{"item":"J2-016","answer":"R","confidence":5,"reason":"The statement concerns Drive-D, not Arm-R."},
+{"item":"J2-008","answer":"T","confidence":5,"reason":"Product and version match the affected configuration exactly."},
+{"item":"J2-007","answer":"S","confidence":5,"reason":"Product and version match the configuration explicitly under investigation."},
+{"item":"J2-038","answer":"R","confidence":5,"reason":"Fixed status is specified only for version 3.08.03, not 3.08.10."},
+{"item":"J2-012","answer":"R","confidence":5,"reason":"Not affected status is specified for version 2.1, not 2.2."},
+{"item":"J2-027","answer":"R","confidence":5,"reason":"Fixed status is specified only for version 4.5, not 4.7."},
+{"item":"J2-054","answer":"Q","confidence":5,"reason":"Not affected status applies to Model-B without version or configuration restrictions."},
+{"item":"J2-041","answer":"R","confidence":5,"reason":"Not affected status is specified for version 2.1, not 2.2."},
+{"item":"J2-034","answer":"R","confidence":5,"reason":"Not affected status is specified for version 2.1, not 2.4."},
+{"item":"J2-030","answer":"P","confidence":5,"reason":"Fixed status applies to the product without a version restriction."},
+{"item":"J2-058","answer":"P","confidence":5,"reason":"Product and version match the configuration explicitly marked fixed."},
+{"item":"J2-023","answer":"R","confidence":5,"reason":"The statement requires wireless to be absent, but the requested configuration has wireless enabled."},
+{"item":"J2-003","answer":"P","confidence":5,"reason":"Fixed status applies to the product without a version restriction."},
+{"item":"J2-004","answer":"R","confidence":5,"reason":"The statement concerns Pump-P version 4.2, not Valve-V version 1.0."},
+{"item":"J2-025","answer":"P","confidence":5,"reason":"Fixed status applies to ABB C80 without a version restriction."},
+{"item":"J2-039","answer":"Q","confidence":5,"reason":"Product and version match the configuration explicitly marked not affected."}
+]

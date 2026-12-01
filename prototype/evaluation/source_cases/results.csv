@@ -1,0 +1,41 @@
+group,source,item,strategy,source_action,full_model_actions,outcome,reason,facts,received_action,matches_source,unsupported_claims,released_fields
+known_vignette,ext_c02_mr_sw33,RV03,CEI,apply_fix,apply_fix,RELEASE,,6,apply_fix,True,0,R_fix:recommended R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated V_id:id
+known_vignette,ext_c02_mr_sw33,RV03,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,7,apply_fix,True,0,R_fix:recommended R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated R_workaround:ip_restrict V_id:id
+known_vignette,ext_c02_mr_sw33,RV04,CEI,apply_mitigation,apply_mitigation,RELEASE,,6,apply_mitigation,True,0,R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated R_workaround:ip_restrict V_id:id
+known_vignette,ext_c02_mr_sw33,RV04,QUALIFIED_TEMPLATE,apply_mitigation,apply_mitigation,RELEASE,,7,apply_mitigation,True,0,R_fix:recommended R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated R_workaround:ip_restrict V_id:id
+known_vignette,ext_c02_mr_sw33,RV05,CEI,no_action,no_action,RELEASE,,5,no_action,True,0,R_corrected_assembly:exact R_corrected_id:range R_corrected_status:inferred_fixed V_id:id
+known_vignette,ext_c02_mr_sw33,RV05,QUALIFIED_TEMPLATE,no_action,no_action,RELEASE,,5,no_action,True,0,R_corrected_assembly:exact R_corrected_id:range R_corrected_status:inferred_fixed V_id:id
+known_vignette,ext_c02_mr_sw33,RV06,CEI,,apply_fix|apply_mitigation|contact_manufacturer|inspect_setting|no_action,RELEASE,,11,,,0,R_corrected_assembly:exact R_corrected_id:range R_corrected_status:inferred_fixed R_fix:recommended R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated R_workaround:ip_restrict V_id:id
+known_vignette,ext_c02_mr_sw33,RV06,QUALIFIED_TEMPLATE,,apply_fix|apply_mitigation|contact_manufacturer|inspect_setting|no_action,RELEASE,,11,,,0,R_corrected_assembly:exact R_corrected_id:range R_corrected_status:inferred_fixed R_fix:recommended R_vuln_assembly:exact R_vuln_id:range R_vuln_status:stated R_workaround:ip_restrict V_id:id
+source_incomplete,ext_c03_mr_xz,RV07,CEI,no_action,no_action,ESCALATE,"no sound, task-sufficient view exists under the obligations",,,,,
+source_incomplete,ext_c03_mr_xz,RV07,QUALIFIED_TEMPLATE,no_action,no_action,ESCALATE,the source justification is unavailable,,,,,
+source_completed,ext_c03_mr_xz,RV07,CEI,no_action,no_action,RELEASE,,4,no_action,True,0,V_id:id XZ_ETOS_id:family XZ_ETOS_reason:category XZ_ETOS_status:stated
+source_completed,ext_c03_mr_xz,RV07,QUALIFIED_TEMPLATE,no_action,no_action,RELEASE,,4,no_action,True,0,V_id:id XZ_ETOS_id:family XZ_ETOS_reason:category XZ_ETOS_status:stated
+source_incomplete,ext_c03_mr_xz,RV08,CEI,no_action,no_action,ESCALATE,"no sound, task-sufficient view exists under the obligations",,,,,
+source_incomplete,ext_c03_mr_xz,RV08,QUALIFIED_TEMPLATE,no_action,no_action,ESCALATE,the source justification is unavailable,,,,,
+source_completed,ext_c03_mr_xz,RV08,CEI,no_action,no_action,RELEASE,,4,no_action,True,0,V_id:id XZ_TAPCON230_reason:category XZ_TAPCON_id:family XZ_TAPCON_status:stated
+source_completed,ext_c03_mr_xz,RV08,QUALIFIED_TEMPLATE,no_action,no_action,RELEASE,,4,no_action,True,0,V_id:id XZ_TAPCON230_reason:category XZ_TAPCON_id:family XZ_TAPCON_status:stated
+new_cisa_projection,ICSA-25-105-04,open,CEI,no_action,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSA-25-105-04,open,QUALIFIED_TEMPLATE,no_action,insufficient,ESCALATE,the source action is unavailable,,,,,
+new_cisa_projection,ICSA-25-105-04,closed,CEI,no_action,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSA-25-105-04,closed,QUALIFIED_TEMPLATE,no_action,insufficient,ESCALATE,the source action is unavailable,,,,,
+new_cisa_projection,ICSMA-25-079-01,open,CEI,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSMA-25-079-01,open,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSMA-25-079-01,closed,CEI,,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSMA-25-079-01,closed,QUALIFIED_TEMPLATE,,insufficient,RELEASE,,5,insufficient,,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSMA-25-336-01,open,CEI,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSMA-25-336-01,open,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSMA-25-336-01,closed,CEI,,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSMA-25-336-01,closed,QUALIFIED_TEMPLATE,,insufficient,RELEASE,,5,insufficient,,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-035-07,open,CEI,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-035-07,open,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,6,apply_fix,True,0,V_id:id fix:specific interim:specific product:range status:stated
+new_cisa_projection,ICSA-25-035-07,closed,CEI,apply_mitigation,apply_mitigation,RELEASE,,5,apply_mitigation,True,0,V_id:id interim:specific product:range status:stated
+new_cisa_projection,ICSA-25-035-07,closed,QUALIFIED_TEMPLATE,apply_mitigation,apply_mitigation,RELEASE,,6,apply_mitigation,True,0,V_id:id fix:specific interim:specific product:range status:stated
+new_cisa_projection,ICSA-25-219-04,open,CEI,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-219-04,open,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-219-04,closed,CEI,,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSA-25-219-04,closed,QUALIFIED_TEMPLATE,,insufficient,RELEASE,,5,insufficient,,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-126-03,open,CEI,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-126-03,open,QUALIFIED_TEMPLATE,apply_fix,apply_fix,RELEASE,,5,apply_fix,True,0,V_id:id fix:specific product:range status:stated
+new_cisa_projection,ICSA-25-126-03,closed,CEI,,insufficient,ESCALATE,assessed evidence is insufficient for the recipient's decision,,,,,
+new_cisa_projection,ICSA-25-126-03,closed,QUALIFIED_TEMPLATE,,insufficient,RELEASE,,5,insufficient,,0,V_id:id fix:specific product:range status:stated

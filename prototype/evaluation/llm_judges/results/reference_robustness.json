@@ -1,0 +1,272 @@
+{
+ "changes": 25,
+ "by_case": {
+  "case01": {
+   "requests": 10,
+   "unchanged": 10
+  },
+  "case02": {
+   "requests": 7,
+   "unchanged": 7
+  },
+  "case03": {
+   "requests": 9,
+   "unchanged": 9
+  }
+ },
+ "differences": [],
+ "requests": 26,
+ "unchanged": 26,
+ "applied": [
+  {
+   "item": "J4-003",
+   "case": "case01",
+   "claim": "M-A",
+   "x": "MA_workaround",
+   "y": "MA_fix",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-007",
+   "case": "case02",
+   "claim": "GF",
+   "x": "GF.id",
+   "y": "GF.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-010",
+   "case": "case01",
+   "claim": "M-C",
+   "x": "MC_inspect",
+   "y": "MC_status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-011",
+   "case": "case02",
+   "claim": "G",
+   "x": "G.workaround",
+   "y": "G.status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-012",
+   "case": "case02",
+   "claim": "G",
+   "x": "G.fix",
+   "y": "G.status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-017",
+   "case": "case01",
+   "claim": "M-A",
+   "x": "MA_comp",
+   "y": "MA_status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-019",
+   "case": "case01",
+   "claim": "M-A",
+   "x": "MA_workaround",
+   "y": "MA_status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-021",
+   "case": "case01",
+   "claim": "M-B-W",
+   "x": "MBW_id",
+   "y": "MBW_status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-022",
+   "case": "case03",
+   "claim": "C",
+   "x": "C.id",
+   "y": "C.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-023",
+   "case": "case02",
+   "claim": "HA",
+   "x": "HA.id",
+   "y": "HA.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-028",
+   "case": "case02",
+   "claim": "G",
+   "x": "G.id",
+   "y": "G.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-032",
+   "case": "case02",
+   "claim": "G",
+   "x": "G.comp",
+   "y": "G.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-034",
+   "case": "case01",
+   "claim": "M-A",
+   "x": "MA_fix",
+   "y": "MA_status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-036",
+   "case": "case03",
+   "claim": "C",
+   "x": "C.workaround",
+   "y": "C.status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-037",
+   "case": "case02",
+   "claim": "G",
+   "x": "G.workaround",
+   "y": "G.fix",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-042",
+   "case": "case03",
+   "claim": "W",
+   "x": "W.id",
+   "y": "W.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-043",
+   "case": "case03",
+   "claim": "CF",
+   "x": "CF.id",
+   "y": "CF.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-048",
+   "case": "case01",
+   "claim": "M-B",
+   "x": "MB_id",
+   "y": "MB_status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-049",
+   "case": "case01",
+   "claim": "M-C",
+   "x": "MC_id",
+   "y": "MC_status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-052",
+   "case": "case03",
+   "claim": "C",
+   "x": "C.workaround",
+   "y": "C.fix",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-055",
+   "case": "case02",
+   "claim": "H",
+   "x": "H.id",
+   "y": "H.status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-057",
+   "case": "case03",
+   "claim": "C",
+   "x": "C.fix",
+   "y": "C.status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-059",
+   "case": "case01",
+   "claim": "M-A",
+   "x": "MA_id",
+   "y": "MA_status",
+   "reference": "independent",
+   "change": "added",
+   "effective": true
+  },
+  {
+   "item": "J4-060",
+   "case": "case02",
+   "claim": "HA",
+   "x": "HA.workaround",
+   "y": "HA.status",
+   "reference": "requires",
+   "change": "removed",
+   "effective": true
+  },
+  {
+   "item": "J4-068",
+   "case": "case03",
+   "claim": "C",
+   "x": "C.fix",
+   "y": "C.id",
+   "reference": "requires",
+   "change": "removed",
+   "effective": false
+  }
+ ]
+}

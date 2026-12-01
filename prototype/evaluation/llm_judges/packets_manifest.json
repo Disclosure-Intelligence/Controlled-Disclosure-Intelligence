@@ -1,0 +1,32 @@
+{
+  "key_sha256": "8ddf497397e797fa8b627e7c4d7c23d2a0f6ed97d7a45bc6824faa4889ce815d",
+  "packets": {
+    "J1_A1.md": "54bf9120c685a35d221dc237e71fd3e712d9d808c8301dad8bb267d22970c09b",
+    "J1_A2.md": "a3cc8ddc384a1925c3cb20c793cac85ab39c7751b45756a482ecba73aa915c42",
+    "J1_A3.md": "e3bd8903cba0f9005dd49355f6d8e62c6d2128de2de5c1710c108fa4a2b2b8e2",
+    "J1_A4.md": "bbadac71f6629bcafb61ab5aba65d5f7ebd60bacf2a00a04b62bbaa494c464fc",
+    "J1_A5.md": "2486a86426f49dca8a2996ad724080a6ceb8f0db424a5994d6c3c0b0804d31d1",
+    "J1_B1.md": "dd5446d19306f88ad4c82904c8a61944cabea9bb988c7eff95021e805859a10e",
+    "J2_A1.md": "3fa08b698200567659b0a1d2063f953fda1b584d0bf85066a7b84f7fa04cf9b3",
+    "J2_B1.md": "bed281bd7075b7409c8b7824f6e29369244da587cd4d59f5dbf9518ed17bd781",
+    "J4_A1.md": "32f780bdac39437684e589bcb524b9c9cd363301d1dc9332d29fd635f784dc9a",
+    "J4_B1.md": "0fb9750d49f49f066b1ac69eaa960c00e481dbfbf3d99be71f0d3a64fa9a344d"
+  },
+  "j1_items": 173,
+  "j1_controls": 18,
+  "j1_stability_items": 61,
+  "j2_items": 60,
+  "j2_stability_items": 21,
+  "j4_items": 68,
+  "j4_stability_items": 17,
+  "amendment_2": {
+    "packet": "J2_C1.md",
+    "packet_sha256": "18aeba20350d7527518891614dd3b4b78f950d136ff96caecaffe1d23bdab3e5",
+    "key_file": "keys_j2c.json",
+    "key_sha256": "4b029fd013aa647a64139c36e93e6e24d83a41cd4f71fd426e69179ff9023327",
+    "j2c_items": 46,
+    "j2c_controls": 6,
+    "generator": "make_packet_j2c.py",
+    "seed": 20261120
+  }
+}

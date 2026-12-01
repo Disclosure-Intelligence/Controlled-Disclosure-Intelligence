@@ -1,0 +1,223 @@
+[
+  {
+    "id": "ICSA-25-105-04",
+    "file": "2025/icsa-25-105-04.json",
+    "cve": "CVE-2025-24297",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "Growatt"
+      ],
+      [
+        "product_name",
+        "Growatt cloud portal"
+      ],
+      [
+        "product_version_range",
+        "<=3.6.0"
+      ]
+    ],
+    "installed": "3.6.0",
+    "actions": [],
+    "interpretation": "Service-provider patch and automatic device updates require no immediate user action. The publisher labels historical versions affected and distinguishes proactive hygiene. The default task vocabulary has no provider-managed-fix action.",
+    "git_blob": "27128827e3425bce51354e22cd021d560967c027",
+    "anchors": {
+      "open": "no_action",
+      "closed": "no_action"
+    }
+  },
+  {
+    "id": "ICSMA-25-079-01",
+    "file": "2025/icsma-25-079-01.json",
+    "cve": "CVE-2025-2480",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "Santesoft"
+      ],
+      [
+        "product_name",
+        "Sante DICOM Viewer Pro"
+      ],
+      [
+        "product_version_range",
+        "<=14.1.2"
+      ]
+    ],
+    "installed": "14.1.2",
+    "actions": [
+      {
+        "kind": "fix",
+        "text": "Install Sante DICOM Viewer Pro 14.2.0 or later.",
+        "remediation_indices": [
+          0
+        ]
+      }
+    ],
+    "interpretation": "The update is the only product-specific measure. The source does not state an actionable alternative if it cannot be installed now.",
+    "git_blob": "9fc5541bdd9dcddfbf7947d2876b18139875cfe7",
+    "anchors": {
+      "open": "apply_fix",
+      "closed": null
+    }
+  },
+  {
+    "id": "ICSMA-25-336-01",
+    "file": "2025/icsma-25-336-01.json",
+    "cve": "CVE-2025-61940",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "Mirion Medical"
+      ],
+      [
+        "product_name",
+        "EC2 Software NMIS BioDose"
+      ],
+      [
+        "product_version_range",
+        "<23.0"
+      ]
+    ],
+    "installed": "22.0",
+    "actions": [
+      {
+        "kind": "fix",
+        "text": "Install version 23.0 or later using the support-contract or support-contact route specified by the manufacturer.",
+        "remediation_indices": [
+          0
+        ]
+      }
+    ],
+    "interpretation": "The category is mitigation, but the publisher describes a software update. The modeled recipient can obtain the update. No interim action is specified.",
+    "git_blob": "ffbfd79c2a79860099174525652e164236a41d43",
+    "anchors": {
+      "open": "apply_fix",
+      "closed": null
+    }
+  },
+  {
+    "id": "ICSA-25-035-07",
+    "file": "2025/icsa-25-035-07.json",
+    "cve": "CVE-2024-12399",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "Schneider Electric"
+      ],
+      [
+        "product_family",
+        "Pro-face"
+      ],
+      [
+        "product_name",
+        "GP-Pro EX"
+      ],
+      [
+        "product_version_range",
+        "<5.00.100"
+      ]
+    ],
+    "installed": "5.00.99",
+    "actions": [
+      {
+        "kind": "fix",
+        "text": "Obtain and install GP-Pro EX 5.00.100.",
+        "remediation_indices": [
+          0
+        ]
+      },
+      {
+        "kind": "interim",
+        "text": "Follow the manufacturer's GP-Pro EX alternative for the site's Remote HMI use: secure the remote connection and restrict access when used, or disable the feature when unused.",
+        "remediation_indices": [
+          1
+        ]
+      }
+    ],
+    "interpretation": "The published fallback addresses both Remote HMI use states. The two branches are preserved as one conditional instruction. The maintenance-window choice is imposed by the scenario.",
+    "git_blob": "e12df564a7221ed38834fe0cb28c493ab022ece0",
+    "anchors": {
+      "open": "apply_fix",
+      "closed": "apply_mitigation"
+    }
+  },
+  {
+    "id": "ICSA-25-219-04",
+    "file": "2025/icsa-25-219-04.json",
+    "cve": "CVE-2025-7025",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "Rockwell Automation"
+      ],
+      [
+        "product_name",
+        "Arena"
+      ],
+      [
+        "product_version_range",
+        "<=16.20.09"
+      ]
+    ],
+    "installed": "16.20.09",
+    "actions": [
+      {
+        "kind": "fix",
+        "text": "Update Arena to version 16.20.10 or later.",
+        "remediation_indices": [
+          0
+        ]
+      }
+    ],
+    "interpretation": "Updating is encoded as mitigation in CSAF. The additional advisory-reference entry supplies no distinct immediate countermeasure.",
+    "git_blob": "746a4f25d0574ee9396ba467e9caf5cec50d5d43",
+    "anchors": {
+      "open": "apply_fix",
+      "closed": null
+    }
+  },
+  {
+    "id": "ICSA-25-126-03",
+    "file": "2025/icsa-25-126-03.json",
+    "cve": "CVE-2025-3925",
+    "product_id": "CSAFPID-0001",
+    "branches": [
+      [
+        "vendor",
+        "BrightSign"
+      ],
+      [
+        "product_name",
+        "BrightSign OS series 4 players"
+      ],
+      [
+        "product_version_range",
+        "<v8.5.53.1"
+      ]
+    ],
+    "installed": "8.5.53.0",
+    "actions": [
+      {
+        "kind": "fix",
+        "text": "Install the released Series 4 fix in 8.5.53.1.",
+        "remediation_indices": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "interpretation": "The first three matching entries repeat the same vendor fix. The other entries provide general security practices and a contact reference without saying that they replace the update in a closed window.",
+    "git_blob": "760a9a0363357bf18e34b2584f4fd9a116656742",
+    "anchors": {
+      "open": "apply_fix",
+      "closed": null
+    }
+  }
+]

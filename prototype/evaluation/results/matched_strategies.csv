@@ -1,0 +1,5 @@
+comparator,requests,joint_releases,cei_operator_contexts,cei_changed_decisions_across_contexts,cei_operator_profiles,cei_profiles_with_changed_decisions,cei_release,cei_escalate,cei_no_release,cei_only,cei_facts,cei_judged,cei_wrong,cei_unfaithful,comparator_operator_contexts,comparator_changed_decisions_across_contexts,comparator_operator_profiles,comparator_profiles_with_changed_decisions,comparator_release,comparator_escalate,comparator_no_release,comparator_only,comparator_facts,comparator_judged,comparator_wrong,comparator_unfaithful,cei_fewer_facts,equal_fact_count,cei_more_facts,cei_proper_subset,identical_atom_sets,cei_proper_superset,incomparable_atom_sets
+PERMITTED_MAX,26,22,860,0,16,0,22,2,2,,200,19,0,0,860,0,16,0,24,0,2,case01/op_MB_basic case01/op_MB_v22,424,19,0,0,22,0,0,22,0,0,0
+TEMPLATE,26,22,860,0,16,0,22,2,2,,200,19,0,0,860,114,16,10,24,0,2,case01/op_MB_basic case01/op_MB_v22,206,19,4,16,7,8,7,3,6,7,6
+QUALIFIED_TEMPLATE,26,22,860,0,16,0,22,2,2,,200,19,0,0,860,0,16,0,22,2,2,,221,19,0,0,8,14,0,8,14,0,0
+CEI_CHECKLIST,26,22,860,0,16,0,22,2,2,,200,19,0,0,860,167,16,7,22,2,2,,173,19,0,0,0,15,7,0,15,7,0

@@ -1,0 +1,19 @@
+[
+{"item":"J4-005","answer":"Y","confidence":5,"reason":"The product identifies which device the retrofit condition applies to."},
+{"item":"J4-050","answer":"Y","confidence":4,"reason":"The affected status establishes the security significance of the retrofit condition."},
+{"item":"J4-024","answer":"Y","confidence":5,"reason":"The product identifies where the hardening condition applies."},
+{"item":"J4-065","answer":"N","confidence":5,"reason":"The upgrade instruction is complete and actionable without the temporary workaround."},
+{"item":"J4-041","answer":"Y","confidence":5,"reason":"Affected status requires a product and version to identify what is vulnerable."},
+{"item":"J4-040","answer":"N","confidence":4,"reason":"The component reference remains meaningful without explicitly stating the affected status."},
+{"item":"J4-060","answer":"N","confidence":5,"reason":"The workaround provides a specific, actionable instruction independently of the affected status."},
+{"item":"J4-016","answer":"N","confidence":5,"reason":"The reason independently explains why exploitation is prevented, even without the explicit status."},
+{"item":"J4-027","answer":"Y","confidence":5,"reason":"Affected status is meaningless without identifying the product to which it applies."},
+{"item":"J4-033","answer":"Y","confidence":5,"reason":"The product identifies which device and version require the network restriction."},
+{"item":"J4-038","answer":"Y","confidence":5,"reason":"Not affected status requires the product to establish what is not vulnerable."},
+{"item":"J4-039","answer":"Y","confidence":5,"reason":"The product identifies where the vulnerable code is absent."},
+{"item":"J4-064","answer":"Y","confidence":5,"reason":"Under investigation status requires identification of the product being investigated."},
+{"item":"J4-063","answer":"Y","confidence":5,"reason":"Fixed status requires the product and version to establish what has been fixed."},
+{"item":"J4-035","answer":"N","confidence":5,"reason":"The firmware update instruction is independently actionable without the workaround."},
+{"item":"J4-030","answer":"Y","confidence":5,"reason":"The product identifies which software and version contain the referenced dependency."},
+{"item":"J4-026","answer":"Y","confidence":5,"reason":"The product identifies which device has parameter P-23 and requires the mitigation."}
+]

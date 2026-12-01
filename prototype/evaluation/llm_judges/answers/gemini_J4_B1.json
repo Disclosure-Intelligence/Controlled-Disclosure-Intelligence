@@ -1,0 +1,104 @@
+[
+{
+"item": "J4-005",
+"answer": "Y",
+"confidence": 5,
+"reason": "A configuration condition has no meaning to customers without identifying which product it applies to."
+},
+{
+"item": "J4-050",
+"answer": "Y",
+"confidence": 5,
+"reason": "Without knowing the status is Affected, customers cannot tell whether this condition indicates vulnerability or safety."
+},
+{
+"item": "J4-024",
+"answer": "Y",
+"confidence": 5,
+"reason": "Customers cannot interpret a hardening condition without knowing which product the setting belongs to."
+},
+{
+"item": "J4-065",
+"answer": "N",
+"confidence": 5,
+"reason": "The upgrade instruction names the product and target version clearly without needing the temporary workaround."
+},
+{
+"item": "J4-041",
+"answer": "Y",
+"confidence": 5,
+"reason": "Stating only that something is Affected is meaningless without specifying which product and version are affected."
+},
+{
+"item": "J4-040",
+"answer": "Y",
+"confidence": 5,
+"reason": "Naming a component without stating its Affected status leaves customers unsure if the component is vulnerable."
+},
+{
+"item": "J4-060",
+"answer": "Y",
+"confidence": 4,
+"reason": "A workaround instruction is misleading without knowing the product has an Affected vulnerability status requiring mitigation."
+},
+{
+"item": "J4-016",
+"answer": "Y",
+"confidence": 4,
+"reason": "A justification reason requires the Not affected status so customers understand the resulting vulnerability verdict."
+},
+{
+"item": "J4-027",
+"answer": "Y",
+"confidence": 5,
+"reason": "The Affected status cannot stand alone because customers do not know which product is vulnerable."
+},
+{
+"item": "J4-033",
+"answer": "Y",
+"confidence": 5,
+"reason": "The workaround does not name the device, so customers need the product to know where to apply it."
+},
+{
+"item": "J4-038",
+"answer": "Y",
+"confidence": 5,
+"reason": "Reporting Not affected alone is meaningless without identifying which product is unaffected."
+},
+{
+"item": "J4-039",
+"answer": "Y",
+"confidence": 5,
+"reason": "Stating that vulnerable code is absent is meaningless without specifying which product it applies to."
+},
+{
+"item": "J4-064",
+"answer": "Y",
+"confidence": 5,
+"reason": "An Under investigation status cannot stand alone without identifying the product being investigated."
+},
+{
+"item": "J4-063",
+"answer": "Y",
+"confidence": 5,
+"reason": "The Fixed status is meaningless on its own without specifying which product and version contain the fix."
+},
+{
+"item": "J4-035",
+"answer": "N",
+"confidence": 5,
+"reason": "The firmware update instruction is self-contained and does not depend on the temporary workaround instruction."
+},
+{
+"item": "J4-030",
+"answer": "Y",
+"confidence": 5,
+"reason": "A generic component reference is meaningless unless linked to the specific product that includes it."
+},
+{
+"item": "J4-026",
+"answer": "Y",
+"confidence": 5,
+"reason": "The mitigation instruction does not name the device, so customers need the product to know what to check."
+}
+]

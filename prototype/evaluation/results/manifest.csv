@@ -1,0 +1,27 @@
+case,recipient,role,task_kind,configurations_listed,eligible,contexts_listed_only,contexts,outcome,reason,facts,candidates,elapsed_ms
+case01,op_MA_nopatch,operator,operator,7,True,8,32,RELEASE,,8,9,53.0
+case01,op_MA_patch,operator,operator,7,True,8,32,RELEASE,,8,9,67.2
+case01,op_MB,operator,operator,7,True,24,48,RELEASE,,7,12,59.4
+case01,op_MB_retrofit,operator,operator,7,True,24,48,RELEASE,,7,12,85.2
+case01,op_MB_v22,operator,operator,7,True,8,48,ESCALATE,no assessed claim applies to the recipient's possible configurations,0,0,22.8
+case01,op_MC,operator,operator,7,True,8,8,RELEASE,,5,5,52.7
+case01,op_MB_basic,operator_basic,operator,7,True,24,48,ESCALATE,"the recipient's permissions exclude every sound, task-sufficient view",0,9,136.2
+case01,partner_MA,partner,partner,7,True,1,1,RELEASE,,9,209,198.2
+case01,csirt,authority,authority,7,True,1,1,RELEASE,,23,2,24.2
+case01,unverified,unverified,operator,7,False,0,0,NO_RELEASE,recipient not eligible,0,0,0.0
+case02,op_G13,operator,operator,6,True,6,10,RELEASE,,8,32,40.2
+case02,op_G15,operator,operator,6,True,6,10,RELEASE,,8,32,38.2
+case02,op_H31_on,operator,operator,6,True,12,32,RELEASE,,10,12,40.4
+case02,op_H31_unknown,operator,operator,6,True,12,32,RELEASE,,10,12,37.1
+case02,op_H29,operator,operator,6,True,12,32,RELEASE,,10,12,36.5
+case02,partner_G,partner,partner,6,True,1,1,RELEASE,,7,155,83.5
+case02,csirt,authority,authority,6,True,1,1,RELEASE,,18,2,14.6
+case03,cloud_patch,operator,operator,6,True,16,96,RELEASE,,7,23,36.2
+case03,cloud_no_patch,operator,operator,6,True,16,96,RELEASE,,7,23,33.3
+case03,cloud_fixed,operator,operator,6,True,16,96,RELEASE,,7,23,30.8
+case03,worker_factory,operator,operator,6,True,32,96,RELEASE,,7,4,20.9
+case03,worker_public,operator,operator,6,True,32,96,RELEASE,,7,4,20.2
+case03,worker_new,operator,operator,6,True,32,96,RELEASE,,7,4,20.7
+case03,library_partner,partner,partner,6,True,1,1,RELEASE,,6,42,32.1
+case03,regulator,authority,authority,6,True,1,1,RELEASE,,14,2,9.3
+case03,stranger,unverified,operator,6,False,0,0,NO_RELEASE,recipient not eligible,0,0,0.0

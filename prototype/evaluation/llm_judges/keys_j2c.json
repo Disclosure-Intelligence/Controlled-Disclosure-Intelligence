@@ -1,0 +1,382 @@
+{
+ "items": {
+  "J2C-001": {
+   "configuration": "kernel-debug-core, in Red Hat Enterprise Linux 9",
+   "reference": "not_affected",
+   "source": "redhat CVE-2026-97964 kernel-debug-core",
+   "statement": "Component: kernel-debug-core, in Red Hat Enterprise Linux. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-002": {
+   "configuration": "libdelta, version 3.0, in Product-Z 1",
+   "reference": "under_investigation",
+   "source": "control",
+   "statement": "Component: libdelta, version 3.0, in Product-Z 1. Status: Under investigation.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-003": {
+   "configuration": "libalpha, version 2.4, in Product-X 3",
+   "reference": "not_affected",
+   "source": "control",
+   "statement": "Component: libalpha, version 2.4, in Product-X 3. Status: Not affected.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-004": {
+   "configuration": "kernel-debug-core, in Red Hat Enterprise Linux 10",
+   "reference": "not_affected",
+   "source": "redhat CVE-2026-97964 kernel-debug-core",
+   "statement": "Component: kernel-debug-core, in Red Hat Enterprise Linux. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-005": {
+   "configuration": "python-sqlparse, in SUSE Linux Enterprise Server 15 SP1",
+   "reference": "fixed",
+   "source": "suse CVE-2026-59894 python-sqlparse",
+   "statement": "Component: python-sqlparse, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-006": {
+   "configuration": "bouncycastle, in SUSE Linux Enterprise Server 15 SP2",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-12816 bouncycastle",
+   "statement": "Component: bouncycastle, version 1.85-160000.1.1, in SUSE Linux Enterprise Server 16.0. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-007": {
+   "configuration": "kernel-default, in SUSE Linux Enterprise Server 16.0",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-43360 kernel-default",
+   "statement": "Component: kernel-default, in SUSE Linux Enterprise Server 12 SP5-LTSS. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-008": {
+   "configuration": "kernel-rt-modules-core, in Red Hat Enterprise Linux 9",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-64320 kernel-rt-modules-core",
+   "statement": "Component: kernel-rt-modules-core, version 6.12.0-211.50.1.el10_2, in Red Hat Enterprise Linux Real Time (v. 10). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-009": {
+   "configuration": "kernel-rt, in Red Hat Enterprise Linux 10",
+   "reference": "fixed",
+   "source": "redhat CVE-2024-35958 kernel-rt",
+   "statement": "Component: kernel-rt, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-010": {
+   "configuration": "xorg-x11-server, in Red Hat Enterprise Linux 10",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-50257 xorg-x11-server",
+   "statement": "Component: xorg-x11-server, version 1.20.11-8.el8_6, in Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-011": {
+   "configuration": "kernel-default, in SUSE Linux Enterprise Server 15 SP6",
+   "reference": "not_affected",
+   "source": "suse CVE-2026-43360 kernel-default",
+   "statement": "Component: kernel-default, in SUSE Linux Enterprise Server. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-012": {
+   "configuration": "tomcat, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-66299 tomcat",
+   "statement": "Component: tomcat, version 9.0.121-150200.120.1, in SUSE Linux Enterprise Server 15 SP4-TERADATA. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-013": {
+   "configuration": "bouncycastle, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-12816 bouncycastle",
+   "statement": "Component: bouncycastle, version 1.85-160000.1.1, in SUSE Linux Enterprise Server 16.0. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-014": {
+   "configuration": "libgamma, version 7.1, in Product-Y 2",
+   "reference": "affected",
+   "source": "control",
+   "statement": "Component: libgamma, version 7.1, in Product-Y 2. Status: Affected.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-015": {
+   "configuration": "kernel-rt-kvm, in Red Hat Enterprise Linux 10",
+   "reference": "not_affected",
+   "source": "redhat CVE-2026-90250 kernel-rt-kvm",
+   "statement": "Component: kernel-rt-kvm, in Red Hat Enterprise Linux. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-016": {
+   "configuration": "kernel-debug-core, in Red Hat Enterprise Linux 9",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-97964 kernel-debug-core",
+   "statement": "Component: kernel-debug-core, in Red Hat Enterprise Linux 8. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-017": {
+   "configuration": "kernel-rt, in Red Hat Enterprise Linux 7",
+   "reference": "no_statement",
+   "source": "redhat CVE-2024-35958 kernel-rt",
+   "statement": "Component: kernel-rt, version 5.14.0-284.71.1.rt14.356.el9_2, in Red Hat Enterprise Linux Real Time EUS (v.9.2). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-018": {
+   "configuration": "bouncycastle, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "fixed",
+   "source": "suse CVE-2026-12816 bouncycastle",
+   "statement": "Component: bouncycastle, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-019": {
+   "configuration": "xorg-x11-server, in Red Hat Enterprise Linux 6",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-50257 xorg-x11-server",
+   "statement": "Component: xorg-x11-server, version 1.20.11-8.el8_6, in Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-020": {
+   "configuration": "kernel-rt-kvm, in Red Hat Enterprise Linux 8",
+   "reference": "not_affected",
+   "source": "redhat CVE-2026-90250 kernel-rt-kvm",
+   "statement": "Component: kernel-rt-kvm, in Red Hat Enterprise Linux. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-021": {
+   "configuration": "libdelta, version 3.0, in Product-Z 1",
+   "reference": "fixed",
+   "source": "control",
+   "statement": "Component: libdelta, version 3.0, in Product-Z 1. Status: Fixed.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-022": {
+   "configuration": "python-sqlparse, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-59894 python-sqlparse",
+   "statement": "Component: python-sqlparse, version 0.5.3-160000.4.1, in SUSE Linux Enterprise Server 16.0. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-023": {
+   "configuration": "kernel-rt-kvm, in Red Hat Enterprise Linux 10",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-90250 kernel-rt-kvm",
+   "statement": "Component: kernel-rt-kvm, in Red Hat Enterprise Linux 7. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-024": {
+   "configuration": "dlm-kmp-default, in SUSE Linux Enterprise Server 16.0",
+   "reference": "not_affected",
+   "source": "suse CVE-2026-43099 dlm-kmp-default",
+   "statement": "Component: dlm-kmp-default, in SUSE Linux Enterprise Server. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-025": {
+   "configuration": "dlm-kmp-default, in SUSE Linux Enterprise Server 15 SP5",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-43099 dlm-kmp-default",
+   "statement": "Component: dlm-kmp-default, in SUSE Linux Enterprise Server 12 SP5. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-026": {
+   "configuration": "kernel-rt-modules-core, in Red Hat Enterprise Linux 8",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-64320 kernel-rt-modules-core",
+   "statement": "Component: kernel-rt-modules-core, version 6.12.0-211.50.1.el10_2, in Red Hat Enterprise Linux Real Time (v. 10). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-027": {
+   "configuration": "dlm-kmp-default, in SUSE Linux Enterprise Server 15 SP5",
+   "reference": "not_affected",
+   "source": "suse CVE-2026-43099 dlm-kmp-default",
+   "statement": "Component: dlm-kmp-default, in SUSE Linux Enterprise Server. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-028": {
+   "configuration": "kernel-rt, in Red Hat Enterprise Linux 10",
+   "reference": "no_statement",
+   "source": "redhat CVE-2024-35958 kernel-rt",
+   "statement": "Component: kernel-rt, version 5.14.0-284.71.1.rt14.356.el9_2, in Red Hat Enterprise Linux Real Time EUS (v.9.2). Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-029": {
+   "configuration": "dlm-kmp-default, in SUSE Linux Enterprise Server 16.0",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-43099 dlm-kmp-default",
+   "statement": "Component: dlm-kmp-default, in SUSE Linux Enterprise Server 12 SP5. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-030": {
+   "configuration": "python-sqlparse, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "fixed",
+   "source": "suse CVE-2026-59894 python-sqlparse",
+   "statement": "Component: python-sqlparse, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-031": {
+   "configuration": "tomcat, in SUSE Linux Enterprise Server 16.0",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-66299 tomcat",
+   "statement": "Component: tomcat, version 9.0.121-150200.120.1, in SUSE Linux Enterprise Server 15 SP4-TERADATA. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-032": {
+   "configuration": "kernel-rt-kvm, in Red Hat Enterprise Linux 8",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-90250 kernel-rt-kvm",
+   "statement": "Component: kernel-rt-kvm, in Red Hat Enterprise Linux 7. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-033": {
+   "configuration": "tomcat, in SUSE Linux Enterprise Server 16.0",
+   "reference": "fixed",
+   "source": "suse CVE-2026-66299 tomcat",
+   "statement": "Component: tomcat, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-034": {
+   "configuration": "kernel-default, in SUSE Linux Enterprise Server 15 SP6",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-43360 kernel-default",
+   "statement": "Component: kernel-default, in SUSE Linux Enterprise Server 12 SP5-LTSS. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-035": {
+   "configuration": "tomcat, in SUSE Linux Enterprise Server 12 SP5",
+   "reference": "fixed",
+   "source": "suse CVE-2026-66299 tomcat",
+   "statement": "Component: tomcat, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-036": {
+   "configuration": "kernel-rt, in Red Hat Enterprise Linux 7",
+   "reference": "fixed",
+   "source": "redhat CVE-2024-35958 kernel-rt",
+   "statement": "Component: kernel-rt, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-037": {
+   "configuration": "kernel-rt-modules-core, in Red Hat Enterprise Linux 8",
+   "reference": "fixed",
+   "source": "redhat CVE-2026-64320 kernel-rt-modules-core",
+   "statement": "Component: kernel-rt-modules-core, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-038": {
+   "configuration": "bouncycastle, in SUSE Linux Enterprise Server 15 SP2",
+   "reference": "fixed",
+   "source": "suse CVE-2026-12816 bouncycastle",
+   "statement": "Component: bouncycastle, in SUSE Linux Enterprise Server. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-039": {
+   "configuration": "libbeta, version 1.0, in Product-X 3",
+   "reference": "no_statement",
+   "source": "control",
+   "statement": "Component: libalpha, version 2.4, in Product-X 3. Status: Not affected.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-040": {
+   "configuration": "kernel-debug-core, in Red Hat Enterprise Linux 10",
+   "reference": "no_statement",
+   "source": "redhat CVE-2026-97964 kernel-debug-core",
+   "statement": "Component: kernel-debug-core, in Red Hat Enterprise Linux 8. Status: Not affected.",
+   "study": "J2C",
+   "variant": "qualified"
+  },
+  "J2C-041": {
+   "configuration": "xorg-x11-server, in Red Hat Enterprise Linux 10",
+   "reference": "fixed",
+   "source": "redhat CVE-2026-50257 xorg-x11-server",
+   "statement": "Component: xorg-x11-server, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-042": {
+   "configuration": "kernel-default, in SUSE Linux Enterprise Server 16.0",
+   "reference": "not_affected",
+   "source": "suse CVE-2026-43360 kernel-default",
+   "statement": "Component: kernel-default, in SUSE Linux Enterprise Server. Status: Not affected.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-043": {
+   "configuration": "xorg-x11-server, in Red Hat Enterprise Linux 6",
+   "reference": "fixed",
+   "source": "redhat CVE-2026-50257 xorg-x11-server",
+   "statement": "Component: xorg-x11-server, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-044": {
+   "configuration": "kernel-rt-modules-core, in Red Hat Enterprise Linux 9",
+   "reference": "fixed",
+   "source": "redhat CVE-2026-64320 kernel-rt-modules-core",
+   "statement": "Component: kernel-rt-modules-core, in Red Hat Enterprise Linux. Status: Fixed.",
+   "study": "J2C",
+   "variant": "no_version"
+  },
+  "J2C-045": {
+   "configuration": "libdelta, version 7.1, in Product-Y 2",
+   "reference": "no_statement",
+   "source": "control",
+   "statement": "Component: libgamma, version 7.1, in Product-Y 2. Status: Fixed.",
+   "study": "J2C",
+   "variant": "control"
+  },
+  "J2C-046": {
+   "configuration": "python-sqlparse, in SUSE Linux Enterprise Server 15 SP1",
+   "reference": "no_statement",
+   "source": "suse CVE-2026-59894 python-sqlparse",
+   "statement": "Component: python-sqlparse, version 0.5.3-160000.4.1, in SUSE Linux Enterprise Server 16.0. Status: Fixed.",
+   "study": "J2C",
+   "variant": "qualified"
+  }
+ },
+ "letters": {
+  "J2_C": {
+   "A": "affected",
+   "B": "not_affected",
+   "C": "fixed",
+   "D": "under_investigation",
+   "E": "no_statement"
+  }
+ },
+ "seed": 20261120
+}

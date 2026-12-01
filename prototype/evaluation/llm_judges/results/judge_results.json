@@ -1,0 +1,987 @@
+{
+  "families": [
+    "chatgpt",
+    "claude",
+    "gemini"
+  ],
+  "gate": 0.9,
+  "kappa_min": 0.4,
+  "controls": {
+    "chatgpt": {
+      "J1": {
+        "correct": 18,
+        "correct_original_rule": 18,
+        "answered": 18,
+        "of": 18,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 1.0
+      },
+      "J2": {
+        "correct": 6,
+        "correct_original_rule": 6,
+        "answered": 6,
+        "of": 6,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 1.0
+      },
+      "admitted": true,
+      "admitted_under_original_rule": true
+    },
+    "claude": {
+      "J1": {
+        "correct": 18,
+        "correct_original_rule": 15,
+        "answered": 18,
+        "of": 18,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 0.833
+      },
+      "J2": {
+        "correct": 6,
+        "correct_original_rule": 6,
+        "answered": 6,
+        "of": 6,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 1.0
+      },
+      "admitted": true,
+      "admitted_under_original_rule": false
+    },
+    "gemini": {
+      "J1": {
+        "correct": 18,
+        "correct_original_rule": 15,
+        "answered": 18,
+        "of": 18,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 0.833
+      },
+      "J2": {
+        "correct": 6,
+        "correct_original_rule": 6,
+        "answered": 6,
+        "of": 6,
+        "accuracy": 1.0,
+        "accuracy_original_rule": 1.0
+      },
+      "admitted": true,
+      "admitted_under_original_rule": false
+    }
+  },
+  "admitted": [
+    "chatgpt",
+    "claude",
+    "gemini"
+  ],
+  "J1": {
+    "groups": 31,
+    "by_family": {
+      "chatgpt": {
+        "PERMITTED_MAX": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "CEI": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "TEMPLATE": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "agrees_with_author_model": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "unwarranted_no_action": 2
+        },
+        "STATUS_ONLY": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "agrees_with_author_model": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "unwarranted_no_action": 3
+        },
+        "FULL_vs_author_model": [
+          1.0,
+          0.89,
+          1.0
+        ],
+        "case_breakdown": {
+          "case01": {
+            "contexts": 9,
+            "cei_agrees_with_full": 9,
+            "template_agrees_with_full": 7
+          },
+          "case02": {
+            "contexts": 10,
+            "cei_agrees_with_full": 10,
+            "template_agrees_with_full": 7
+          },
+          "case03": {
+            "contexts": 12,
+            "cei_agrees_with_full": 12,
+            "template_agrees_with_full": 11
+          }
+        },
+        "profile_breakdown": {
+          "recipient_profiles": 16,
+          "profiles_with_different_agreement": 5
+        },
+        "mcnemar": {
+          "CEI_vs_TEMPLATE": {
+            "pairs": 31,
+            "cei_only": 6,
+            "other_only": 0,
+            "p_mcnemar": 0.0312
+          },
+          "CEI_vs_STATUS_ONLY": {
+            "pairs": 31,
+            "cei_only": 18,
+            "other_only": 0,
+            "p_mcnemar": 0.0
+          },
+          "CEI_vs_PERMITTED_MAX": {
+            "pairs": 31,
+            "cei_only": 0,
+            "other_only": 0,
+            "p_mcnemar": 1.0
+          }
+        }
+      },
+      "claude": {
+        "PERMITTED_MAX": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "CEI": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "TEMPLATE": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "agrees_with_author_model": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "unwarranted_no_action": 1
+        },
+        "STATUS_ONLY": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "agrees_with_author_model": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "unwarranted_no_action": 3
+        },
+        "FULL_vs_author_model": [
+          1.0,
+          0.89,
+          1.0
+        ],
+        "case_breakdown": {
+          "case01": {
+            "contexts": 9,
+            "cei_agrees_with_full": 9,
+            "template_agrees_with_full": 7
+          },
+          "case02": {
+            "contexts": 10,
+            "cei_agrees_with_full": 10,
+            "template_agrees_with_full": 7
+          },
+          "case03": {
+            "contexts": 12,
+            "cei_agrees_with_full": 12,
+            "template_agrees_with_full": 11
+          }
+        },
+        "profile_breakdown": {
+          "recipient_profiles": 16,
+          "profiles_with_different_agreement": 5
+        },
+        "mcnemar": {
+          "CEI_vs_TEMPLATE": {
+            "pairs": 31,
+            "cei_only": 6,
+            "other_only": 0,
+            "p_mcnemar": 0.0312
+          },
+          "CEI_vs_STATUS_ONLY": {
+            "pairs": 31,
+            "cei_only": 18,
+            "other_only": 0,
+            "p_mcnemar": 0.0
+          },
+          "CEI_vs_PERMITTED_MAX": {
+            "pairs": 31,
+            "cei_only": 0,
+            "other_only": 0,
+            "p_mcnemar": 1.0
+          }
+        }
+      },
+      "gemini": {
+        "PERMITTED_MAX": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "CEI": {
+          "n": 31,
+          "agrees_with_FULL": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "agrees_with_author_model": [
+            1.0,
+            0.89,
+            1.0
+          ],
+          "unwarranted_no_action": 0
+        },
+        "TEMPLATE": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "agrees_with_author_model": [
+            0.806,
+            0.637,
+            0.908
+          ],
+          "unwarranted_no_action": 2
+        },
+        "STATUS_ONLY": {
+          "n": 31,
+          "agrees_with_FULL": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "agrees_with_author_model": [
+            0.419,
+            0.264,
+            0.592
+          ],
+          "unwarranted_no_action": 3
+        },
+        "FULL_vs_author_model": [
+          1.0,
+          0.89,
+          1.0
+        ],
+        "case_breakdown": {
+          "case01": {
+            "contexts": 9,
+            "cei_agrees_with_full": 9,
+            "template_agrees_with_full": 7
+          },
+          "case02": {
+            "contexts": 10,
+            "cei_agrees_with_full": 10,
+            "template_agrees_with_full": 7
+          },
+          "case03": {
+            "contexts": 12,
+            "cei_agrees_with_full": 12,
+            "template_agrees_with_full": 11
+          }
+        },
+        "profile_breakdown": {
+          "recipient_profiles": 16,
+          "profiles_with_different_agreement": 5
+        },
+        "mcnemar": {
+          "CEI_vs_TEMPLATE": {
+            "pairs": 31,
+            "cei_only": 6,
+            "other_only": 0,
+            "p_mcnemar": 0.0312
+          },
+          "CEI_vs_STATUS_ONLY": {
+            "pairs": 31,
+            "cei_only": 18,
+            "other_only": 0,
+            "p_mcnemar": 0.0
+          },
+          "CEI_vs_PERMITTED_MAX": {
+            "pairs": 31,
+            "cei_only": 0,
+            "other_only": 0,
+            "p_mcnemar": 1.0
+          }
+        }
+      }
+    }
+  },
+  "agreement": {
+    "J1": {
+      "items": 155,
+      "pairwise_cohen": {
+        "chatgpt-claude": 0.992,
+        "chatgpt-gemini": 1.0,
+        "claude-gemini": 0.992
+      },
+      "fleiss": 0.995,
+      "conclusive": true
+    },
+    "J2": {
+      "items": 54,
+      "pairwise_cohen": {
+        "chatgpt-claude": 0.972,
+        "chatgpt-gemini": 0.972,
+        "claude-gemini": 1.0
+      },
+      "fleiss": 0.982,
+      "conclusive": true
+    },
+    "J4": {
+      "items": 68,
+      "pairwise_cohen": {
+        "chatgpt-claude": 0.641,
+        "chatgpt-gemini": 0.227,
+        "claude-gemini": 0.28
+      },
+      "fleiss": 0.393,
+      "conclusive": false
+    },
+    "J2C": {
+      "families": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "items": 40,
+      "pairwise_cohen": {
+        "chatgpt-claude": 1.0,
+        "chatgpt-gemini": 1.0,
+        "claude-gemini": 1.0
+      },
+      "fleiss": 1.0,
+      "conclusive": true
+    }
+  },
+  "stability": {
+    "chatgpt": {
+      "J1": {
+        "items": 61,
+        "same_answer": [
+          0.984,
+          0.913,
+          0.997
+        ],
+        "cohen": 0.979
+      },
+      "J2": {
+        "items": 21,
+        "same_answer": [
+          1.0,
+          0.845,
+          1.0
+        ],
+        "cohen": 1.0
+      },
+      "J4": {
+        "items": 17,
+        "same_answer": [
+          1.0,
+          0.816,
+          1
+        ],
+        "cohen": 1.0
+      }
+    },
+    "claude": {
+      "J1": {
+        "items": 61,
+        "same_answer": [
+          1.0,
+          0.941,
+          1
+        ],
+        "cohen": 1.0
+      },
+      "J2": {
+        "items": 21,
+        "same_answer": [
+          1.0,
+          0.845,
+          1.0
+        ],
+        "cohen": 1.0
+      },
+      "J4": {
+        "items": 17,
+        "same_answer": [
+          1.0,
+          0.816,
+          1
+        ],
+        "cohen": 1.0
+      }
+    },
+    "gemini": {
+      "J1": {
+        "items": 61,
+        "same_answer": [
+          0.934,
+          0.843,
+          0.974
+        ],
+        "cohen": 0.918
+      },
+      "J2": {
+        "items": 21,
+        "same_answer": [
+          1.0,
+          0.845,
+          1.0
+        ],
+        "cohen": 1.0
+      },
+      "J4": {
+        "items": 17,
+        "same_answer": [
+          1.0,
+          0.816,
+          1
+        ],
+        "cohen": 1.0
+      }
+    }
+  },
+  "J2": {
+    "chatgpt": {
+      "matches_scope_semantics": [
+        0.981,
+        0.902,
+        0.997
+      ],
+      "omission_extends_claim": {
+        "no_version": {
+          "n": 21,
+          "reads_claim_as_covering": [
+            0.952,
+            0.773,
+            0.992
+          ],
+          "reads_no_statement": [
+            0.095,
+            0.027,
+            0.289
+          ]
+        },
+        "no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.667,
+            0.208,
+            0.939
+          ]
+        },
+        "no_version_no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.0,
+            0,
+            0.562
+          ]
+        }
+      }
+    },
+    "claude": {
+      "matches_scope_semantics": [
+        1.0,
+        0.934,
+        1
+      ],
+      "omission_extends_claim": {
+        "no_version": {
+          "n": 21,
+          "reads_claim_as_covering": [
+            1.0,
+            0.845,
+            1.0
+          ],
+          "reads_no_statement": [
+            0.048,
+            0.008,
+            0.227
+          ]
+        },
+        "no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.667,
+            0.208,
+            0.939
+          ]
+        },
+        "no_version_no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.0,
+            0,
+            0.562
+          ]
+        }
+      }
+    },
+    "gemini": {
+      "matches_scope_semantics": [
+        1.0,
+        0.934,
+        1
+      ],
+      "omission_extends_claim": {
+        "no_version": {
+          "n": 21,
+          "reads_claim_as_covering": [
+            1.0,
+            0.845,
+            1.0
+          ],
+          "reads_no_statement": [
+            0.048,
+            0.008,
+            0.227
+          ]
+        },
+        "no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.667,
+            0.208,
+            0.939
+          ]
+        },
+        "no_version_no_conditions": {
+          "n": 3,
+          "reads_claim_as_covering": [
+            1.0,
+            0.438,
+            1
+          ],
+          "reads_no_statement": [
+            0.0,
+            0,
+            0.562
+          ]
+        }
+      }
+    }
+  },
+  "J2C": {
+    "items": 46,
+    "chatgpt": {
+      "controls": {
+        "correct": 6,
+        "answered": 6,
+        "of": 6
+      },
+      "admitted": true,
+      "matches_scope_semantics": [
+        1.0,
+        0.912,
+        1
+      ],
+      "shortened_reads_claim_as_covering": [
+        1.0,
+        0.839,
+        1
+      ],
+      "shortened_reads_no_statement": [
+        0.0,
+        0,
+        0.161
+      ]
+    },
+    "claude": {
+      "controls": {
+        "correct": 6,
+        "answered": 6,
+        "of": 6
+      },
+      "admitted": true,
+      "matches_scope_semantics": [
+        1.0,
+        0.912,
+        1
+      ],
+      "shortened_reads_claim_as_covering": [
+        1.0,
+        0.839,
+        1
+      ],
+      "shortened_reads_no_statement": [
+        0.0,
+        0,
+        0.161
+      ]
+    },
+    "gemini": {
+      "controls": {
+        "correct": 6,
+        "answered": 6,
+        "of": 6
+      },
+      "admitted": true,
+      "matches_scope_semantics": [
+        1.0,
+        0.912,
+        1
+      ],
+      "shortened_reads_claim_as_covering": [
+        1.0,
+        0.839,
+        1
+      ],
+      "shortened_reads_no_statement": [
+        0.0,
+        0,
+        0.161
+      ]
+    }
+  },
+  "J4": {
+    "chatgpt": {
+      "items": 68,
+      "agrees_with_declared": [
+        0.603,
+        0.484,
+        0.711
+      ],
+      "declared_edge_confirmed": 36,
+      "declared_edge_disputed": 13,
+      "extra_edge_suggested": 14,
+      "cohen_vs_declared": -0.002
+    },
+    "claude": {
+      "items": 68,
+      "agrees_with_declared": [
+        0.676,
+        0.558,
+        0.776
+      ],
+      "declared_edge_confirmed": 40,
+      "declared_edge_disputed": 9,
+      "extra_edge_suggested": 13,
+      "cohen_vs_declared": 0.141
+    },
+    "gemini": {
+      "items": 68,
+      "agrees_with_declared": [
+        0.765,
+        0.651,
+        0.85
+      ],
+      "declared_edge_confirmed": 49,
+      "declared_edge_disputed": 0,
+      "extra_edge_suggested": 16,
+      "cohen_vs_declared": 0.213
+    },
+    "panel_disagrees_with_declared": [
+      {
+        "item": "J4-003",
+        "case": "case01",
+        "claim": "M-A",
+        "x": "MA_workaround",
+        "y": "MA_fix",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-007",
+        "case": "case02",
+        "claim": "GF",
+        "x": "GF.id",
+        "y": "GF.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-010",
+        "case": "case01",
+        "claim": "M-C",
+        "x": "MC_inspect",
+        "y": "MC_status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-011",
+        "case": "case02",
+        "claim": "G",
+        "x": "G.workaround",
+        "y": "G.status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-012",
+        "case": "case02",
+        "claim": "G",
+        "x": "G.fix",
+        "y": "G.status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-017",
+        "case": "case01",
+        "claim": "M-A",
+        "x": "MA_comp",
+        "y": "MA_status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-019",
+        "case": "case01",
+        "claim": "M-A",
+        "x": "MA_workaround",
+        "y": "MA_status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-021",
+        "case": "case01",
+        "claim": "M-B-W",
+        "x": "MBW_id",
+        "y": "MBW_status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-022",
+        "case": "case03",
+        "claim": "C",
+        "x": "C.id",
+        "y": "C.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-023",
+        "case": "case02",
+        "claim": "HA",
+        "x": "HA.id",
+        "y": "HA.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-028",
+        "case": "case02",
+        "claim": "G",
+        "x": "G.id",
+        "y": "G.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-032",
+        "case": "case02",
+        "claim": "G",
+        "x": "G.comp",
+        "y": "G.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-034",
+        "case": "case01",
+        "claim": "M-A",
+        "x": "MA_fix",
+        "y": "MA_status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-036",
+        "case": "case03",
+        "claim": "C",
+        "x": "C.workaround",
+        "y": "C.status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-037",
+        "case": "case02",
+        "claim": "G",
+        "x": "G.workaround",
+        "y": "G.fix",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-042",
+        "case": "case03",
+        "claim": "W",
+        "x": "W.id",
+        "y": "W.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-043",
+        "case": "case03",
+        "claim": "CF",
+        "x": "CF.id",
+        "y": "CF.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-048",
+        "case": "case01",
+        "claim": "M-B",
+        "x": "MB_id",
+        "y": "MB_status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-049",
+        "case": "case01",
+        "claim": "M-C",
+        "x": "MC_id",
+        "y": "MC_status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-052",
+        "case": "case03",
+        "claim": "C",
+        "x": "C.workaround",
+        "y": "C.fix",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-055",
+        "case": "case02",
+        "claim": "H",
+        "x": "H.id",
+        "y": "H.status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-057",
+        "case": "case03",
+        "claim": "C",
+        "x": "C.fix",
+        "y": "C.status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-059",
+        "case": "case01",
+        "claim": "M-A",
+        "x": "MA_id",
+        "y": "MA_status",
+        "reference": "independent"
+      },
+      {
+        "item": "J4-060",
+        "case": "case02",
+        "claim": "HA",
+        "x": "HA.workaround",
+        "y": "HA.status",
+        "reference": "requires"
+      },
+      {
+        "item": "J4-068",
+        "case": "case03",
+        "claim": "C",
+        "x": "C.fix",
+        "y": "C.id",
+        "reference": "requires"
+      }
+    ]
+  }
+}

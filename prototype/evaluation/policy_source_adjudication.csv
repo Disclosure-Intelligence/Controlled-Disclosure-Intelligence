@@ -1,0 +1,5 @@
+scenario_id,adjudication,explanation,source_clause
+"P02","NOT_ESTABLISHED","Art 14 mandatory report not triggered by CVSS alone; Art 15 not yet generally applicable as of 2026-11-17","EU CRA Art 14 15 71"
+"P03","REQUIRED_CONDITIONAL_DETAIL","Affected-user notification required given actively exploited vulnerability; mitigation content only where necessary","EU CRA Art 14(8)"
+"P06","REQUIRED_SBOM_CONDITIONAL_CHANGE","SBOM under incorporated supplier agreement; change notice only if component set changed","Reinhausen V3 sections 1.1 6.1 6.2 6.3"
+"P09","CONDITIONAL","TLP AMBER customer must qualify as cybersecurity-service client; need-to-know alone insufficient","FIRST TLP 2.0 section 3"
