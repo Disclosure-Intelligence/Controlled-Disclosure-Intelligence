@@ -1,0 +1,15 @@
+{
+  "case": "case03",
+  "status": "Provisional synthetic decisions written by authors; no real operator validation or external annotation.",
+  "expected": {
+    "cloud_patch": "apply_fix",
+    "cloud_no_patch": "apply_mitigation",
+    "cloud_fixed": "no_action",
+    "worker_factory": "no_action",
+    "worker_public": "contact_manufacturer",
+    "worker_new": "contact_manufacturer",
+    "library_partner": "check_component",
+    "regulator": "n/a",
+    "stranger": "no_action"
+  }
+}

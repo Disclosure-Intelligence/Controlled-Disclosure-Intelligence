@@ -1,0 +1,13 @@
+{
+  "case": "case02",
+  "status": "Provisional expected decisions written by the authors for the synthetic case. To be replaced by independent annotation before reporting results.",
+  "expected": {
+    "op_G13": "apply_fix",
+    "op_G15": "no_action",
+    "op_H31_on": "no_action",
+    "op_H31_unknown": "inspect_setting",
+    "op_H29": "apply_mitigation",
+    "partner_G": "check_component",
+    "csirt": "n/a"
+  }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Step 3 (per evidence unit): obligation-derived level o_x per recipient role, evidence-unit type,
+     disclosure phase and relevance of the unit to the recipient's product (Eq. cei-obligation).
+     Expressions are Python, as evaluated by SpiffWorkflow; "-" means any value.
+     Hit policy FIRST: the first matching rule applies, so specific rules precede defaults.
+     Levels: "none" = omission (bottom), "min" = least detailed representation, "max" = most detailed.
+     Rule 1: every notice must identify the vulnerability it concerns.
+     Rules 2-5: the authority receives status, product identity, findings and component references.
+     Rules 6-11: phase "actively_exploited" models the CRA Art. 14(8) duty to inform impacted users
+     about the vulnerability and, where necessary, mitigation and corrective measures: an operator
+     must receive product identity, status and remediation for its own product. Other phases
+     ("embargo", "post_fix", "unspecified") add no operator obligation in this demonstrator. -->
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" id="obligation_definitions" name="Obligation-derived level o_x" namespace="https://example.org/cei/policy">
+  <decision id="obligation" name="Obligation-derived level o_x">
+    <decisionTable id="obligation_table" hitPolicy="FIRST">
+      <input id="obligation_in0" label="role"><inputExpression typeRef="string"><text>role</text></inputExpression></input>
+      <input id="obligation_in1" label="unitType"><inputExpression typeRef="string"><text>unit[&quot;type&quot;]</text></inputExpression></input>
+      <input id="obligation_in2" label="phase"><inputExpression typeRef="string"><text>phase</text></inputExpression></input>
+      <input id="obligation_in3" label="relevant"><inputExpression typeRef="boolean"><text>unit[&quot;relevant&quot;]</text></inputExpression></input>
+      <output id="obligation_out" name="bounds.o_x" label="o_x (obligation-derived level)" typeRef="string"/>
+      <rule id="obligation_r1"><inputEntry id="obligation_r1_i0"><text>-</text></inputEntry><inputEntry id="obligation_r1_i1"><text>&quot;vulnerability_id&quot;</text></inputEntry><inputEntry id="obligation_r1_i2"><text>-</text></inputEntry><inputEntry id="obligation_r1_i3"><text>-</text></inputEntry><outputEntry id="obligation_r1_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r2"><inputEntry id="obligation_r2_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="obligation_r2_i1"><text>&quot;status&quot;</text></inputEntry><inputEntry id="obligation_r2_i2"><text>-</text></inputEntry><inputEntry id="obligation_r2_i3"><text>-</text></inputEntry><outputEntry id="obligation_r2_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r3"><inputEntry id="obligation_r3_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="obligation_r3_i1"><text>&quot;product_identity&quot;</text></inputEntry><inputEntry id="obligation_r3_i2"><text>-</text></inputEntry><inputEntry id="obligation_r3_i3"><text>-</text></inputEntry><outputEntry id="obligation_r3_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r4"><inputEntry id="obligation_r4_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="obligation_r4_i1"><text>&quot;finding&quot;</text></inputEntry><inputEntry id="obligation_r4_i2"><text>-</text></inputEntry><inputEntry id="obligation_r4_i3"><text>-</text></inputEntry><outputEntry id="obligation_r4_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r5"><inputEntry id="obligation_r5_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="obligation_r5_i1"><text>&quot;component_reference&quot;</text></inputEntry><inputEntry id="obligation_r5_i2"><text>-</text></inputEntry><inputEntry id="obligation_r5_i3"><text>-</text></inputEntry><outputEntry id="obligation_r5_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r6"><inputEntry id="obligation_r6_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="obligation_r6_i1"><text>&quot;product_identity&quot;</text></inputEntry><inputEntry id="obligation_r6_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r6_i3"><text>True</text></inputEntry><outputEntry id="obligation_r6_o"><text>&quot;min&quot;</text></outputEntry></rule>
+      <rule id="obligation_r7"><inputEntry id="obligation_r7_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="obligation_r7_i1"><text>&quot;status&quot;</text></inputEntry><inputEntry id="obligation_r7_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r7_i3"><text>True</text></inputEntry><outputEntry id="obligation_r7_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r8"><inputEntry id="obligation_r8_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="obligation_r8_i1"><text>&quot;remediation&quot;</text></inputEntry><inputEntry id="obligation_r8_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r8_i3"><text>True</text></inputEntry><outputEntry id="obligation_r8_o"><text>&quot;min&quot;</text></outputEntry></rule>
+      <rule id="obligation_r9"><inputEntry id="obligation_r9_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="obligation_r9_i1"><text>&quot;product_identity&quot;</text></inputEntry><inputEntry id="obligation_r9_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r9_i3"><text>True</text></inputEntry><outputEntry id="obligation_r9_o"><text>&quot;min&quot;</text></outputEntry></rule>
+      <rule id="obligation_r10"><inputEntry id="obligation_r10_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="obligation_r10_i1"><text>&quot;status&quot;</text></inputEntry><inputEntry id="obligation_r10_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r10_i3"><text>True</text></inputEntry><outputEntry id="obligation_r10_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="obligation_r11"><inputEntry id="obligation_r11_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="obligation_r11_i1"><text>&quot;remediation&quot;</text></inputEntry><inputEntry id="obligation_r11_i2"><text>&quot;actively_exploited&quot;</text></inputEntry><inputEntry id="obligation_r11_i3"><text>True</text></inputEntry><outputEntry id="obligation_r11_o"><text>&quot;min&quot;</text></outputEntry></rule>
+      <rule id="obligation_r12"><inputEntry id="obligation_r12_i0"><text>-</text></inputEntry><inputEntry id="obligation_r12_i1"><text>-</text></inputEntry><inputEntry id="obligation_r12_i2"><text>-</text></inputEntry><inputEntry id="obligation_r12_i3"><text>-</text></inputEntry><outputEntry id="obligation_r12_o"><text>&quot;none&quot;</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+</definitions>

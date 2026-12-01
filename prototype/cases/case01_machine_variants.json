@@ -1,0 +1,952 @@
+{
+  "id": "case01",
+  "title": "Communication-module vulnerability across machine variants M-A, M-B and M-C",
+  "synthetic": true,
+  "note": "Synthetic running example of the paper (Table 1). No real product, supplier or vulnerability is described.",
+  "manufacturer": "Example Machine Manufacturer",
+  "vulnerability": {
+    "id": "SYN-2026-0001",
+    "title": "Authentication bypass in the wireless function of a communication module"
+  },
+  "configurations": [
+    {
+      "id": "MA-1",
+      "family": "Model-A",
+      "version": "2.0",
+      "attrs": {
+        "retrofit": "none",
+        "wireless": "enabled"
+      }
+    },
+    {
+      "id": "MB-1",
+      "family": "Model-B",
+      "version": "2.1",
+      "attrs": {
+        "retrofit": "none",
+        "wireless": "absent"
+      }
+    },
+    {
+      "id": "MB-2",
+      "family": "Model-B",
+      "version": "2.1",
+      "attrs": {
+        "retrofit": "wireless_module",
+        "wireless": "enabled"
+      }
+    },
+    {
+      "id": "MB-3",
+      "family": "Model-B",
+      "version": "2.2",
+      "attrs": {
+        "retrofit": "none",
+        "wireless": "absent"
+      }
+    },
+    {
+      "id": "MB-4",
+      "family": "Model-B",
+      "version": "2.1",
+      "attrs": {
+        "retrofit": "none",
+        "wireless": "enabled"
+      }
+    },
+    {
+      "id": "MC-1",
+      "family": "Model-C",
+      "version": "3.0",
+      "attrs": {
+        "remote_port": "enabled"
+      }
+    },
+    {
+      "id": "MC-2",
+      "family": "Model-C",
+      "version": "3.0",
+      "attrs": {
+        "remote_port": "disabled"
+      }
+    }
+  ],
+  "attributeDomains": {
+    "Model-A": {
+      "wireless": {
+        "values": [
+          "enabled",
+          "absent"
+        ],
+        "closed": true
+      }
+    },
+    "Model-B": {
+      "wireless": {
+        "values": [
+          "enabled",
+          "absent"
+        ],
+        "closed": true
+      }
+    },
+    "Model-C": {
+      "remote_port": {
+        "values": [
+          "enabled",
+          "disabled"
+        ],
+        "closed": true
+      }
+    }
+  },
+  "assessment": {
+    "MA-1": "affected",
+    "MB-1": "not_affected",
+    "MB-2": "not_assessed",
+    "MB-3": "not_assessed",
+    "MB-4": "under_investigation",
+    "MC-1": "under_investigation",
+    "MC-2": "under_investigation"
+  },
+  "claims": [
+    "M-A",
+    "M-B",
+    "M-B-W",
+    "M-C"
+  ],
+  "units": [
+    {
+      "id": "V_id",
+      "type": "vulnerability_id",
+      "levels": [
+        {
+          "name": "id",
+          "facts": [
+            "vulnerability_id"
+          ],
+          "value": {
+            "id": "SYN-2026-0001"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MA_id",
+      "type": "product_identity",
+      "claim": "M-A",
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "family",
+            "version"
+          ],
+          "value": {
+            "family": "Model-A",
+            "version": "2.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MA_status",
+      "type": "status",
+      "claim": "M-A",
+      "requires": [
+        [
+          "MA_id",
+          "exact"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "id": "MA_cond",
+      "type": "scope_condition",
+      "claim": "M-A",
+      "requires": [
+        [
+          "MA_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "general",
+          "facts": [
+            "condition:retrofit"
+          ],
+          "value": {
+            "retrofit": "none"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "condition:retrofit",
+            "condition:wireless"
+          ],
+          "value": {
+            "retrofit": "none",
+            "wireless": "enabled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MA_fix",
+      "type": "remediation",
+      "claim": "M-A",
+      "requires": [
+        [
+          "MA_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "fix"
+          ],
+          "value": {
+            "category": "vendor_fix",
+            "details": "Install firmware 2.0.5. Installation requires a planned production stop and requalification."
+          }
+        },
+        {
+          "name": "with_cause",
+          "facts": [
+            "fix",
+            "supplied_component_cause"
+          ],
+          "value": {
+            "category": "vendor_fix",
+            "details": "Install firmware 2.0.5, which replaces the vulnerable supplied communication-module library. Installation requires a planned production stop and requalification."
+          }
+        }
+      ]
+    },
+    {
+      "id": "MA_workaround",
+      "type": "remediation",
+      "claim": "M-A",
+      "requires": [
+        [
+          "MA_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "workaround"
+          ],
+          "value": {
+            "category": "workaround",
+            "details": "Restrict network access to the wireless interface to the maintenance VLAN until the update is installed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "MA_comp",
+      "type": "component_reference",
+      "claim": "M-A",
+      "requires": [
+        [
+          "MA_id",
+          "exact"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "generic",
+          "facts": [
+            "component_kind"
+          ],
+          "value": {
+            "name": "Third-party communication module"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "component_kind",
+            "supplier_and_version"
+          ],
+          "sensitive": true,
+          "value": {
+            "name": "COMM-MOD",
+            "version": "4.2",
+            "supplier": "Example Components Ltd."
+          }
+        }
+      ]
+    },
+    {
+      "id": "MB_id",
+      "type": "product_identity",
+      "claim": "M-B",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Model-B"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "family",
+            "version"
+          ],
+          "value": {
+            "family": "Model-B",
+            "version": "2.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MB_status",
+      "type": "status",
+      "claim": "M-B",
+      "requires": [
+        [
+          "MB_id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "not_affected"
+        }
+      ]
+    },
+    {
+      "id": "MB_cond",
+      "type": "scope_condition",
+      "claim": "M-B",
+      "requires": [
+        [
+          "MB_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "general",
+          "facts": [
+            "condition:retrofit"
+          ],
+          "value": {
+            "retrofit": "none"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "condition:retrofit",
+            "condition:wireless"
+          ],
+          "value": {
+            "retrofit": "none",
+            "wireless": "absent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MB_just",
+      "type": "justification",
+      "claim": "M-B",
+      "requires": [
+        [
+          "MB_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "category",
+          "facts": [
+            "justification"
+          ],
+          "value": {
+            "csaf_flag": "vulnerable_code_not_present",
+            "cdx_justification": "code_not_present"
+          }
+        },
+        {
+          "name": "detail",
+          "facts": [
+            "justification",
+            "firmware_build_detail"
+          ],
+          "sensitive": true,
+          "value": {
+            "csaf_flag": "vulnerable_code_not_present",
+            "cdx_justification": "code_not_present",
+            "detail": "The wireless stack is not compiled into the factory firmware build 2.1.x."
+          }
+        }
+      ]
+    },
+    {
+      "id": "MBW_id",
+      "type": "product_identity",
+      "claim": "M-B-W",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Model-B"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "family",
+            "version"
+          ],
+          "value": {
+            "family": "Model-B",
+            "version": "2.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MBW_status",
+      "type": "status",
+      "claim": "M-B-W",
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "under_investigation"
+        }
+      ],
+      "requires": [
+        [
+          "MBW_id",
+          "family"
+        ]
+      ]
+    },
+    {
+      "id": "MBW_cond",
+      "type": "scope_condition",
+      "claim": "M-B-W",
+      "levels": [
+        {
+          "name": "general",
+          "facts": [
+            "condition:retrofit"
+          ],
+          "value": {
+            "retrofit": "none"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "condition:retrofit",
+            "condition:wireless"
+          ],
+          "value": {
+            "retrofit": "none",
+            "wireless": "enabled"
+          }
+        }
+      ],
+      "requires": [
+        [
+          "MBW_status",
+          "stated"
+        ]
+      ]
+    },
+    {
+      "id": "MC_id",
+      "type": "product_identity",
+      "claim": "M-C",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Model-C"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "family",
+            "version"
+          ],
+          "value": {
+            "family": "Model-C",
+            "version": "3.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MC_status",
+      "type": "status",
+      "claim": "M-C",
+      "requires": [
+        [
+          "MC_id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "under_investigation"
+        }
+      ]
+    },
+    {
+      "id": "MC_inspect",
+      "type": "remediation",
+      "claim": "M-C",
+      "requires": [
+        [
+          "MC_status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "inspection_instruction"
+          ],
+          "value": {
+            "category": "mitigation",
+            "details": "Check whether the remote service port (parameter P-23) is enabled. If it is, disable it and contact the manufacturer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "N_sbom",
+      "type": "internal_note",
+      "claim": null,
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "dependency_path"
+          ],
+          "sensitive": true,
+          "value": {
+            "title": "Dependency path",
+            "text": "Model-A 2.0 > control unit CU-7 > COMM-MOD 4.2 > wireless stack 1.9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "N_customers",
+      "type": "customer_list",
+      "claim": null,
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "installed_base"
+          ],
+          "sensitive": true,
+          "value": {
+            "title": "Installed base",
+            "text": "Model-C 3.0 is installed at 14 customer sites (synthetic)."
+          }
+        }
+      ]
+    }
+  ],
+  "recipients": [
+    {
+      "id": "op_MA_nopatch",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-A",
+        "version": "2.0",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MA-1",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MA_status",
+              "stated"
+            ],
+            [
+              "MA_cond",
+              "exact"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "MA_fix",
+              "specific"
+            ],
+            [
+              "MA_workaround",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_MA_patch",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-A",
+        "version": "2.0",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MA-1",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MA_status",
+              "stated"
+            ],
+            [
+              "MA_cond",
+              "exact"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "MA_fix",
+              "specific"
+            ],
+            [
+              "MA_workaround",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_MB",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-B",
+        "version": "2.1",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MB-1",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MB_status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_MB_retrofit",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-B",
+        "version": "2.1",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MB-2",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MB_status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_MB_v22",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-B",
+        "version": "2.2",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MB-3",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": []
+    },
+    {
+      "id": "op_MC",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-C",
+        "version": "3.0",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MC-1",
+        "knownAttrs": [],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MC_status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "MC_inspect",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_MB_basic",
+      "role": "operator_basic",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-B",
+        "version": "2.1",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MB-1",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MB_status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "partner_MA",
+      "role": "partner",
+      "kind": "partner",
+      "senderKnowledge": {
+        "family": "Model-A"
+      },
+      "actual": {},
+      "checklist": [
+        [
+          [
+            [
+              "MA_status",
+              "stated"
+            ],
+            [
+              "MA_cond",
+              "exact"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "MA_comp",
+              "exact"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "csirt",
+      "role": "authority",
+      "kind": "authority",
+      "senderKnowledge": {},
+      "actual": {},
+      "checklist": []
+    },
+    {
+      "id": "unverified",
+      "role": "unverified",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Model-B",
+        "version": "2.1",
+        "versionConfirmed": true
+      },
+      "actual": {
+        "config": "MB-1",
+        "knownAttrs": [
+          "retrofit",
+          "wireless"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "MB_status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "taskRules": {
+    "operator": [
+      {
+        "when": "affected_applicable",
+        "patch": true,
+        "remediation": [
+          "vendor_fix"
+        ],
+        "action": "apply_fix"
+      },
+      {
+        "when": "affected_applicable",
+        "remediation": [
+          "workaround",
+          "mitigation"
+        ],
+        "action": "apply_mitigation"
+      },
+      {
+        "when": "affected_applicable",
+        "action": "insufficient"
+      },
+      {
+        "when": "pending_possible",
+        "remediation": [
+          "*"
+        ],
+        "action": "inspect_setting"
+      },
+      {
+        "when": "pending_possible",
+        "action": "contact_manufacturer"
+      },
+      {
+        "when": "negative_applicable",
+        "action": "no_action"
+      },
+      {
+        "when": "always",
+        "action": "contact_manufacturer"
+      }
+    ],
+    "partner": [
+      {
+        "when": "concerned_versioned_component",
+        "action": "check_component"
+      },
+      {
+        "when": "always",
+        "action": "insufficient"
+      }
+    ],
+    "authority": [
+      {
+        "when": "always",
+        "action": "n/a"
+      }
+    ]
+  }
+}

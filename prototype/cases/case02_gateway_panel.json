@@ -1,0 +1,659 @@
+{
+  "id": "case02",
+  "title": "Shared TLS library in a gateway and an HMI panel",
+  "synthetic": true,
+  "note": "Synthetic case. No real product, supplier or vulnerability is described.",
+  "manufacturer": "Example Automation Vendor",
+  "vulnerability": {
+    "id": "SYN-2026-0002",
+    "title": "Heap overflow in certificate parsing of an embedded TLS library"
+  },
+  "configurations": [
+    {
+      "id": "G10",
+      "family": "Gateway-G",
+      "version": "1.0",
+      "attrs": {}
+    },
+    {
+      "id": "G13",
+      "family": "Gateway-G",
+      "version": "1.3",
+      "attrs": {}
+    },
+    {
+      "id": "G15",
+      "family": "Gateway-G",
+      "version": "1.5",
+      "attrs": {}
+    },
+    {
+      "id": "H29",
+      "family": "Panel-H",
+      "version": "2.9",
+      "attrs": {
+        "hardening": "off"
+      }
+    },
+    {
+      "id": "H31",
+      "family": "Panel-H",
+      "version": "3.1",
+      "attrs": {
+        "hardening": "on"
+      }
+    },
+    {
+      "id": "H31off",
+      "family": "Panel-H",
+      "version": "3.1",
+      "attrs": {
+        "hardening": "off"
+      }
+    }
+  ],
+  "attributeDomains": {
+    "Panel-H": {
+      "hardening": {
+        "values": [
+          "on",
+          "off"
+        ],
+        "closed": true
+      }
+    }
+  },
+  "assessment": {
+    "G10": "affected",
+    "G13": "affected",
+    "G15": "fixed",
+    "H29": "affected",
+    "H31": "not_affected",
+    "H31off": "affected"
+  },
+  "claims": [
+    "G",
+    "GF",
+    "H",
+    "HA"
+  ],
+  "units": [
+    {
+      "id": "V_id",
+      "type": "vulnerability_id",
+      "levels": [
+        {
+          "name": "id",
+          "facts": [
+            "vulnerability_id"
+          ],
+          "value": {
+            "id": "SYN-2026-0002"
+          }
+        }
+      ]
+    },
+    {
+      "id": "G.id",
+      "type": "product_identity",
+      "claim": "G",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Gateway-G"
+          }
+        },
+        {
+          "name": "range",
+          "facts": [
+            "family",
+            "version_range"
+          ],
+          "value": {
+            "family": "Gateway-G",
+            "range": "vers:generic/<1.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "G.status",
+      "type": "status",
+      "claim": "G",
+      "requires": [
+        [
+          "G.id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "id": "G.fix",
+      "type": "remediation",
+      "claim": "G",
+      "requires": [
+        [
+          "G.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "fix"
+          ],
+          "value": {
+            "category": "vendor_fix",
+            "details": "Update the gateway firmware to version 1.5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "G.workaround",
+      "type": "remediation",
+      "claim": "G",
+      "requires": [
+        [
+          "G.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "workaround"
+          ],
+          "value": {
+            "category": "workaround",
+            "details": "Disable remote management until the update is installed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "G.comp",
+      "type": "component_reference",
+      "claim": "G",
+      "requires": [
+        [
+          "G.id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "generic",
+          "facts": [
+            "component_kind"
+          ],
+          "value": {
+            "name": "Embedded TLS library"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "component_kind",
+            "supplier_and_version"
+          ],
+          "sensitive": true,
+          "value": {
+            "name": "TLSLib",
+            "version": "3.4",
+            "supplier": "Example Crypto Ltd."
+          }
+        }
+      ]
+    },
+    {
+      "id": "GF.id",
+      "type": "product_identity",
+      "claim": "GF",
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "product_version"
+          ],
+          "value": {
+            "family": "Gateway-G",
+            "version": "1.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GF.status",
+      "type": "status",
+      "claim": "GF",
+      "requires": [
+        [
+          "GF.id",
+          "exact"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "H.id",
+      "type": "product_identity",
+      "claim": "H",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Panel-H"
+          }
+        },
+        {
+          "name": "range",
+          "facts": [
+            "family",
+            "version_range"
+          ],
+          "value": {
+            "family": "Panel-H",
+            "range": "vers:generic/>=3.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "H.status",
+      "type": "status",
+      "claim": "H",
+      "requires": [
+        [
+          "H.id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "not_affected"
+        }
+      ]
+    },
+    {
+      "id": "H.cond",
+      "type": "scope_condition",
+      "claim": "H",
+      "requires": [
+        [
+          "H.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "condition:hardening"
+          ],
+          "value": {
+            "hardening": "on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "H.just",
+      "type": "justification",
+      "claim": "H",
+      "requires": [
+        [
+          "H.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "category",
+          "facts": [
+            "justification"
+          ],
+          "value": {
+            "csaf_flag": "inline_mitigations_already_exist",
+            "cdx_justification": "protected_at_runtime"
+          }
+        },
+        {
+          "name": "detail",
+          "facts": [
+            "justification",
+            "mitigation_detail"
+          ],
+          "sensitive": true,
+          "value": {
+            "csaf_flag": "inline_mitigations_already_exist",
+            "cdx_justification": "protected_at_runtime",
+            "detail": "Firmware 3.x runs the certificate parser in a hardened sandbox when hardening mode is on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "HA.id",
+      "type": "product_identity",
+      "claim": "HA",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "Panel-H"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HA.status",
+      "type": "status",
+      "claim": "HA",
+      "requires": [
+        [
+          "HA.id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "id": "HA.cond",
+      "type": "scope_condition",
+      "claim": "HA",
+      "requires": [
+        [
+          "HA.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "condition:hardening"
+          ],
+          "value": {
+            "hardening": "off"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HA.workaround",
+      "type": "remediation",
+      "claim": "HA",
+      "requires": [
+        [
+          "HA.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "workaround"
+          ],
+          "value": {
+            "category": "workaround",
+            "details": "Enable hardening mode (Settings > Security > Hardening)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "N.sbom",
+      "type": "internal_note",
+      "claim": null,
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "dependency_path"
+          ],
+          "sensitive": true,
+          "value": {
+            "title": "Dependency path",
+            "text": "Gateway-G 1.x > comm service > TLSLib 3.4; Panel-H > web UI > TLSLib 3.4"
+          }
+        }
+      ]
+    }
+  ],
+  "recipients": [
+    {
+      "id": "op_G13",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Gateway-G",
+        "version": "1.3"
+      },
+      "actual": {
+        "config": "G13",
+        "knownAttrs": [],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "G.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "G.fix",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_G15",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Gateway-G",
+        "version": "1.5"
+      },
+      "actual": {
+        "config": "G15",
+        "knownAttrs": [],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "GF.status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_H31_on",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Panel-H",
+        "version": "3.1"
+      },
+      "actual": {
+        "config": "H31",
+        "knownAttrs": [
+          "hardening"
+        ],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "H.status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_H31_unknown",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Panel-H",
+        "version": "3.1"
+      },
+      "actual": {
+        "config": "H31",
+        "knownAttrs": [],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "H.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "HA.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "HA.workaround",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "op_H29",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "Panel-H",
+        "version": "2.9"
+      },
+      "actual": {
+        "config": "H29",
+        "knownAttrs": [
+          "hardening"
+        ],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "HA.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "HA.workaround",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "partner_G",
+      "role": "partner",
+      "kind": "partner",
+      "senderKnowledge": {
+        "family": "Gateway-G"
+      },
+      "actual": {},
+      "checklist": [
+        [
+          [
+            [
+              "G.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "G.comp",
+              "exact"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "csirt",
+      "role": "authority",
+      "kind": "authority",
+      "senderKnowledge": {},
+      "actual": {},
+      "checklist": []
+    }
+  ]
+}

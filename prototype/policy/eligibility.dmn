@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Step 1: is the recipient eligible for discretionary disclosure? (NO_RELEASE otherwise).
+     Expressions are Python, as evaluated by SpiffWorkflow; "-" means any value.
+     Hit policy FIRST: the first matching rule applies, so specific rules precede defaults.
+     Levels: "none" = omission (bottom), "max" = most detailed representation of the unit. -->
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" id="eligibility_definitions" name="Recipient eligibility" namespace="https://example.org/cei/policy">
+  <decision id="eligibility" name="Recipient eligibility">
+    <decisionTable id="eligibility_table" hitPolicy="FIRST">
+      <input id="eligibility_in0" label="role"><inputExpression typeRef="string"><text>role</text></inputExpression></input>
+      <output id="eligibility_out" name="eligible" label="eligible" typeRef="boolean"/>
+      <rule id="eligibility_r1"><inputEntry id="eligibility_r1_i0"><text>&quot;operator&quot;</text></inputEntry><outputEntry id="eligibility_r1_o"><text>True</text></outputEntry></rule>
+      <rule id="eligibility_r2"><inputEntry id="eligibility_r2_i0"><text>&quot;operator_basic&quot;</text></inputEntry><outputEntry id="eligibility_r2_o"><text>True</text></outputEntry></rule>
+      <rule id="eligibility_r3"><inputEntry id="eligibility_r3_i0"><text>&quot;partner&quot;</text></inputEntry><outputEntry id="eligibility_r3_o"><text>True</text></outputEntry></rule>
+      <rule id="eligibility_r4"><inputEntry id="eligibility_r4_i0"><text>&quot;authority&quot;</text></inputEntry><outputEntry id="eligibility_r4_o"><text>True</text></outputEntry></rule>
+      <rule id="eligibility_r5"><inputEntry id="eligibility_r5_i0"><text>-</text></inputEntry><outputEntry id="eligibility_r5_o"><text>False</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+</definitions>

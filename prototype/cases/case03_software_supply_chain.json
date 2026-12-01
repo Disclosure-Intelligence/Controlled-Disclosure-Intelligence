@@ -1,0 +1,633 @@
+{
+  "id": "case03",
+  "title": "Software supply-chain: assessed logging-library issue across downstream services",
+  "synthetic": true,
+  "note": "Fully synthetic post-assessment software supply-chain case; neither real Log4j affectedness nor a real manufacturer's findings are asserted. Reuses the unchanged CEI BPMN and DMN artifacts.",
+  "manufacturer": "Example Application Vendor",
+  "vulnerability": {
+    "productType": "application",
+    "componentType": "library",
+    "id": "SYN-2026-SW-0003",
+    "title": "Synthetic vulnerable code path in a third-party logging dependency"
+  },
+  "configurations": [
+    {
+      "id": "C10",
+      "family": "CloudAPI",
+      "version": "1.0",
+      "attrs": {
+        "logging": "active",
+        "network": "public"
+      }
+    },
+    {
+      "id": "C11",
+      "family": "CloudAPI",
+      "version": "1.1",
+      "attrs": {
+        "logging": "active",
+        "network": "public"
+      }
+    },
+    {
+      "id": "W20safe",
+      "family": "BatchWorker",
+      "version": "2.0",
+      "attrs": {
+        "logging": "disabled",
+        "network": "internal"
+      }
+    },
+    {
+      "id": "W20public",
+      "family": "BatchWorker",
+      "version": "2.0",
+      "attrs": {
+        "logging": "disabled",
+        "network": "public"
+      }
+    },
+    {
+      "id": "W20active",
+      "family": "BatchWorker",
+      "version": "2.0",
+      "attrs": {
+        "logging": "active",
+        "network": "internal"
+      }
+    },
+    {
+      "id": "W21",
+      "family": "BatchWorker",
+      "version": "2.1",
+      "attrs": {
+        "logging": "disabled",
+        "network": "internal"
+      }
+    }
+  ],
+  "attributeDomains": {
+    "CloudAPI": {
+      "logging": {
+        "values": [
+          "active",
+          "disabled"
+        ],
+        "closed": true
+      },
+      "network": {
+        "values": [
+          "public",
+          "internal"
+        ],
+        "closed": true
+      }
+    },
+    "BatchWorker": {
+      "logging": {
+        "values": [
+          "active",
+          "disabled"
+        ],
+        "closed": true
+      },
+      "network": {
+        "values": [
+          "public",
+          "internal"
+        ],
+        "closed": true
+      }
+    }
+  },
+  "assessment": {
+    "C10": "affected",
+    "C11": "fixed",
+    "W20safe": "not_affected",
+    "W20public": "under_investigation",
+    "W20active": "under_investigation",
+    "W21": "not_assessed"
+  },
+  "claims": [
+    "C",
+    "CF",
+    "W"
+  ],
+  "units": [
+    {
+      "id": "V_id",
+      "type": "vulnerability_id",
+      "levels": [
+        {
+          "name": "id",
+          "facts": [
+            "vulnerability_id"
+          ],
+          "value": {
+            "id": "SYN-2026-SW-0003"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C.id",
+      "type": "product_identity",
+      "claim": "C",
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "product_version"
+          ],
+          "value": {
+            "family": "CloudAPI",
+            "version": "1.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C.status",
+      "type": "status",
+      "claim": "C",
+      "requires": [
+        [
+          "C.id",
+          "exact"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "id": "C.fix",
+      "type": "remediation",
+      "claim": "C",
+      "requires": [
+        [
+          "C.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "fix"
+          ],
+          "value": {
+            "category": "vendor_fix",
+            "details": "Upgrade CloudAPI to version 1.1."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C.workaround",
+      "type": "remediation",
+      "claim": "C",
+      "requires": [
+        [
+          "C.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "specific",
+          "facts": [
+            "workaround"
+          ],
+          "value": {
+            "category": "workaround",
+            "details": "Disable the exposed logging endpoint until the upgrade is deployed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C.comp",
+      "type": "component_reference",
+      "claim": "C",
+      "requires": [
+        [
+          "C.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "generic",
+          "facts": [
+            "component_kind"
+          ],
+          "value": {
+            "name": "Third-party logging dependency"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "component_kind",
+            "supplier_and_version"
+          ],
+          "sensitive": true,
+          "value": {
+            "name": "ExampleLog",
+            "version": "0.9",
+            "supplier": "Example Libraries"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CF.id",
+      "type": "product_identity",
+      "claim": "CF",
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "product_version"
+          ],
+          "value": {
+            "family": "CloudAPI",
+            "version": "1.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CF.status",
+      "type": "status",
+      "claim": "CF",
+      "requires": [
+        [
+          "CF.id",
+          "exact"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "W.id",
+      "type": "product_identity",
+      "claim": "W",
+      "levels": [
+        {
+          "name": "family",
+          "facts": [
+            "family"
+          ],
+          "value": {
+            "family": "BatchWorker"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "family",
+            "version"
+          ],
+          "value": {
+            "family": "BatchWorker",
+            "version": "2.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "W.status",
+      "type": "status",
+      "claim": "W",
+      "requires": [
+        [
+          "W.id",
+          "family"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "stated",
+          "facts": [
+            "status"
+          ],
+          "value": "not_affected"
+        }
+      ]
+    },
+    {
+      "id": "W.condition",
+      "type": "scope_condition",
+      "claim": "W",
+      "requires": [
+        [
+          "W.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "general",
+          "facts": [
+            "condition:logging"
+          ],
+          "value": {
+            "logging": "disabled"
+          }
+        },
+        {
+          "name": "exact",
+          "facts": [
+            "condition:logging",
+            "condition:network"
+          ],
+          "value": {
+            "logging": "disabled",
+            "network": "internal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "W.just",
+      "type": "justification",
+      "claim": "W",
+      "requires": [
+        [
+          "W.status",
+          "stated"
+        ]
+      ],
+      "levels": [
+        {
+          "name": "category",
+          "facts": [
+            "justification"
+          ],
+          "value": {
+            "csaf_flag": "vulnerable_code_not_present",
+            "cdx_justification": "code_not_present"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SW.internal",
+      "type": "internal_note",
+      "claim": null,
+      "levels": [
+        {
+          "name": "exact",
+          "facts": [
+            "architecture"
+          ],
+          "sensitive": true,
+          "value": {
+            "title": "Private architecture",
+            "text": "Synthetic: CloudAPI > logging gateway > ExampleLog; BatchWorker uses isolated runtime."
+          }
+        }
+      ]
+    }
+  ],
+  "recipients": [
+    {
+      "id": "cloud_patch",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "CloudAPI",
+        "version": "1.0"
+      },
+      "actual": {
+        "config": "C10",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "C.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "C.fix",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "cloud_no_patch",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "CloudAPI",
+        "version": "1.0"
+      },
+      "actual": {
+        "config": "C10",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": false
+      },
+      "checklist": [
+        [
+          [
+            [
+              "C.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "C.workaround",
+              "specific"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "cloud_fixed",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "CloudAPI",
+        "version": "1.1"
+      },
+      "actual": {
+        "config": "C11",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "CF.status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "worker_factory",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "BatchWorker",
+        "version": "2.0"
+      },
+      "actual": {
+        "config": "W20safe",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "W.status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "worker_public",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "BatchWorker",
+        "version": "2.0"
+      },
+      "actual": {
+        "config": "W20public",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": [
+        [
+          [
+            [
+              "W.status",
+              "stated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "worker_new",
+      "role": "operator",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "BatchWorker",
+        "version": "2.1"
+      },
+      "actual": {
+        "config": "W21",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": []
+    },
+    {
+      "id": "library_partner",
+      "role": "partner",
+      "kind": "partner",
+      "senderKnowledge": {
+        "family": "CloudAPI"
+      },
+      "actual": {},
+      "checklist": [
+        [
+          [
+            [
+              "C.status",
+              "stated"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "C.comp",
+              "exact"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "regulator",
+      "role": "authority",
+      "kind": "authority",
+      "senderKnowledge": {},
+      "actual": {},
+      "checklist": []
+    },
+    {
+      "id": "stranger",
+      "role": "unverified",
+      "kind": "operator",
+      "senderKnowledge": {
+        "family": "BatchWorker",
+        "version": "2.0"
+      },
+      "actual": {
+        "config": "W20safe",
+        "knownAttrs": [
+          "logging",
+          "network"
+        ],
+        "canPatchNow": true
+      },
+      "checklist": []
+    }
+  ]
+}

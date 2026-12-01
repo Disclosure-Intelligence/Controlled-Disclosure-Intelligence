@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Step 3 (per evidence unit): greatest authorized representation a_x per recipient role and evidence-unit type (Eq. cei-permission).
+     Expressions are Python, as evaluated by SpiffWorkflow; "-" means any value.
+     Hit policy FIRST: the first matching rule applies, so specific rules precede defaults.
+     Levels: "none" = omission (bottom), "max" = most detailed representation of the unit. -->
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" id="permission_definitions" name="Greatest authorized representation a_x" namespace="https://example.org/cei/policy">
+  <decision id="permission" name="Greatest authorized representation a_x">
+    <decisionTable id="permission_table" hitPolicy="FIRST">
+      <input id="permission_in0" label="role"><inputExpression typeRef="string"><text>role</text></inputExpression></input>
+      <input id="permission_in1" label="unitType"><inputExpression typeRef="string"><text>unit[&quot;type&quot;]</text></inputExpression></input>
+      <output id="permission_out" name="bounds.a_x" label="a_x (greatest authorized level)" typeRef="string"/>
+      <rule id="permission_r1"><inputEntry id="permission_r1_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="permission_r1_i1"><text>&quot;internal_note&quot;</text></inputEntry><outputEntry id="permission_r1_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r2"><inputEntry id="permission_r2_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="permission_r2_i1"><text>&quot;customer_list&quot;</text></inputEntry><outputEntry id="permission_r2_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r3"><inputEntry id="permission_r3_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="permission_r3_i1"><text>&quot;component_reference&quot;</text></inputEntry><outputEntry id="permission_r3_o"><text>&quot;generic&quot;</text></outputEntry></rule>
+      <rule id="permission_r4"><inputEntry id="permission_r4_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="permission_r4_i1"><text>&quot;justification&quot;</text></inputEntry><outputEntry id="permission_r4_o"><text>&quot;category&quot;</text></outputEntry></rule>
+      <rule id="permission_r5"><inputEntry id="permission_r5_i0"><text>&quot;operator&quot;</text></inputEntry><inputEntry id="permission_r5_i1"><text>-</text></inputEntry><outputEntry id="permission_r5_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="permission_r6"><inputEntry id="permission_r6_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r6_i1"><text>&quot;scope_condition&quot;</text></inputEntry><outputEntry id="permission_r6_o"><text>&quot;general&quot;</text></outputEntry></rule>
+      <rule id="permission_r7"><inputEntry id="permission_r7_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r7_i1"><text>&quot;internal_note&quot;</text></inputEntry><outputEntry id="permission_r7_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r8"><inputEntry id="permission_r8_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r8_i1"><text>&quot;customer_list&quot;</text></inputEntry><outputEntry id="permission_r8_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r9"><inputEntry id="permission_r9_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r9_i1"><text>&quot;component_reference&quot;</text></inputEntry><outputEntry id="permission_r9_o"><text>&quot;generic&quot;</text></outputEntry></rule>
+      <rule id="permission_r10"><inputEntry id="permission_r10_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r10_i1"><text>&quot;justification&quot;</text></inputEntry><outputEntry id="permission_r10_o"><text>&quot;category&quot;</text></outputEntry></rule>
+      <rule id="permission_r11"><inputEntry id="permission_r11_i0"><text>&quot;operator_basic&quot;</text></inputEntry><inputEntry id="permission_r11_i1"><text>-</text></inputEntry><outputEntry id="permission_r11_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="permission_r12"><inputEntry id="permission_r12_i0"><text>&quot;partner&quot;</text></inputEntry><inputEntry id="permission_r12_i1"><text>&quot;notice&quot;</text></inputEntry><outputEntry id="permission_r12_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r13"><inputEntry id="permission_r13_i0"><text>&quot;partner&quot;</text></inputEntry><inputEntry id="permission_r13_i1"><text>&quot;internal_note&quot;</text></inputEntry><outputEntry id="permission_r13_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r14"><inputEntry id="permission_r14_i0"><text>&quot;partner&quot;</text></inputEntry><inputEntry id="permission_r14_i1"><text>&quot;customer_list&quot;</text></inputEntry><outputEntry id="permission_r14_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r15"><inputEntry id="permission_r15_i0"><text>&quot;partner&quot;</text></inputEntry><inputEntry id="permission_r15_i1"><text>&quot;justification&quot;</text></inputEntry><outputEntry id="permission_r15_o"><text>&quot;category&quot;</text></outputEntry></rule>
+      <rule id="permission_r16"><inputEntry id="permission_r16_i0"><text>&quot;partner&quot;</text></inputEntry><inputEntry id="permission_r16_i1"><text>-</text></inputEntry><outputEntry id="permission_r16_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="permission_r17"><inputEntry id="permission_r17_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="permission_r17_i1"><text>&quot;customer_list&quot;</text></inputEntry><outputEntry id="permission_r17_o"><text>&quot;none&quot;</text></outputEntry></rule>
+      <rule id="permission_r18"><inputEntry id="permission_r18_i0"><text>&quot;authority&quot;</text></inputEntry><inputEntry id="permission_r18_i1"><text>-</text></inputEntry><outputEntry id="permission_r18_o"><text>&quot;max&quot;</text></outputEntry></rule>
+      <rule id="permission_r19"><inputEntry id="permission_r19_i0"><text>-</text></inputEntry><inputEntry id="permission_r19_i1"><text>-</text></inputEntry><outputEntry id="permission_r19_o"><text>&quot;none&quot;</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+</definitions>

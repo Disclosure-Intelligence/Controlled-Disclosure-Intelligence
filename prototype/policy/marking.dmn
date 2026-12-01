@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Release marking: TLP label attached to a released notice per recipient role. The label defines the
+     audience within which the notice may be forwarded; permissions A_r are granted for that audience.
+     CSAF 2.0 carries TLP 1.0 labels (WHITE, GREEN, AMBER, RED) in document.distribution.tlp. -->
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" id="marking_definitions" name="Release marking" namespace="https://example.org/cei/policy">
+  <decision id="marking" name="Release marking (TLP)">
+    <decisionTable id="marking_table" hitPolicy="FIRST">
+      <input id="marking_in0" label="role"><inputExpression typeRef="string"><text>role</text></inputExpression></input>
+      <output id="marking_out" name="marking" label="TLP label" typeRef="string"/>
+      <rule id="marking_r1"><inputEntry id="marking_r1_i0"><text>&quot;operator&quot;</text></inputEntry><outputEntry id="marking_r1_o"><text>&quot;AMBER&quot;</text></outputEntry></rule>
+      <rule id="marking_r2"><inputEntry id="marking_r2_i0"><text>&quot;operator_basic&quot;</text></inputEntry><outputEntry id="marking_r2_o"><text>&quot;AMBER&quot;</text></outputEntry></rule>
+      <rule id="marking_r3"><inputEntry id="marking_r3_i0"><text>&quot;partner&quot;</text></inputEntry><outputEntry id="marking_r3_o"><text>&quot;AMBER&quot;</text></outputEntry></rule>
+      <rule id="marking_r4"><inputEntry id="marking_r4_i0"><text>&quot;authority&quot;</text></inputEntry><outputEntry id="marking_r4_o"><text>&quot;GREEN&quot;</text></outputEntry></rule>
+      <rule id="marking_r5"><inputEntry id="marking_r5_i0"><text>-</text></inputEntry><outputEntry id="marking_r5_o"><text>&quot;RED&quot;</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+</definitions>

@@ -1,0 +1,16 @@
+{
+  "case": "case01",
+  "status": "Provisional expected decisions written by the authors for the synthetic case. To be replaced by independent annotation before reporting results.",
+  "expected": {
+    "op_MA_nopatch": "apply_mitigation",
+    "op_MA_patch": "apply_fix",
+    "op_MB": "no_action",
+    "op_MB_retrofit": "contact_manufacturer",
+    "op_MB_v22": "contact_manufacturer",
+    "op_MC": "inspect_setting",
+    "op_MB_basic": "no_action",
+    "partner_MA": "check_component",
+    "csirt": "n/a",
+    "unverified": "no_action"
+  }
+}
