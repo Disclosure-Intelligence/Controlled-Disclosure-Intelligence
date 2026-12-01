@@ -1,0 +1,27 @@
+% Supplementary material to the paper "Minimum Disclosure, Maximum Actionability:
+% Controlled Disclosure of Vulnerability Evidence" (former appendices).
+% Source inspection: the matching manuscript and its auxiliary file are not included.
+% numbered references to the paper are read from ../main.aux via the xr package.
+\documentclass[compsoc,conference,a4paper,10pt,times]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{comment}
+\usepackage{pifont}
+\usepackage[hyphens]{url}
+\usepackage{xr}
+\externaldocument{../main}
+\newcommand{\cstep}[1]{\ding{\numexpr181+#1\relax}}
+\begin{document}
+\title{Supplementary Material: \\ Minimum Disclosure, Maximum Actionability}
+\author{\IEEEauthorblockN{Anonymous submission}}
+\maketitle
+This supplement collects material that the paper does not need for its argument: extended related work, the complete rule tables of the demonstrator, proofs, evaluation protocols and disaggregated results, and a notation reference. Numbered sections, equations, and figures without a letter refer to the paper.
+\appendices
+\input{appendix}
+\input{notation_and_equations}
+\bibliographystyle{IEEEtran}
+\bibliography{supplement}
+\end{document}

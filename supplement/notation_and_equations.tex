@@ -1,0 +1,50 @@
+\section{Terminology, Symbols, and Equations}\label{app:cei-reference}
+\begin{table*}[t]\centering
+\caption{Terminology.}\label{tab:cei-vocabulary}
+\scriptsize\begin{tabular}{p{0.19\textwidth}p{0.73\textwidth}}
+\hline
+Term & Meaning \\ \hline
+Assessed case $G$ & The manufacturer's evidence units, references, claims, listed configurations and their assessment. \\
+Sender & Manufacturer that owns $G$ and decides on disclosure; trusted for its assessment. \\
+Evidence unit & One fact (a status, a version, a condition, an action, \ldots) that can be released or withheld on its own. \\
+Record & Input packaging of one or more units with ordered detail levels; expanded into units before any comparison. \\
+Reference & $x\rightarrow x'$: $x$ may only be released together with $x'$. \\
+Claim & A status unit with the product, version and condition units bound to it. \\
+Configuration & A version and a value for every configuration attribute of a product family; listed or not. \\
+Open configuration space & All configurations of a family, including unlisted versions and values, unless a domain is declared closed. \\
+Scope of a claim & The configurations a released claim speaks about; omitted qualifiers are unconstrained. \\
+Support of a label & Configurations for which $G$ asserts that label. \\
+Recipient context & Installed configuration, attributes known to the recipient, whether an update can be installed now. \\
+View & A set of units selected for disclosure; a \emph{notice} is its rendering (CSAF, CycloneDX, text). \\
+Task sufficiency (G2) & Same modeled decision on the view as on $G$ in every context the sender cannot rule out. \\
+Fidelity (G3) & Closure, scope fidelity (which includes that a label is never replaced), and the minimum VEX elements. \\
+Witness & One representative configuration per class of configurations that $G$ cannot distinguish; checking all witnesses of a claim decides G3 (Proposition~A.1). \\
+Release marking & TLP label defining the audience within which a notice may be forwarded. \\
+\textsf{ESCALATE} & No reference decision, conflicting bounds, no view satisfying G1--G3 with a status relevant to the request; a person decides. \\
+\textsf{NO\_RELEASE} & Recipient is not eligible for discretionary disclosure. \\
+\hline\end{tabular}\end{table*}
+\begin{table*}[t]\centering
+\caption{Symbols.}\label{tab:cei-variables}
+\scriptsize\begin{tabular}{p{0.22\textwidth}p{0.70\textwidth}}
+\hline
+Symbol & Meaning \\ \hline
+$X_{m,c}$, $X$, $x$ & Units of product $m$ in category $c$; all units, including the identifier $x_{\mathrm{id}}$; one unit \\
+$V$, $V^\star$ & A view; the released view \\
+$r$, $A_r$, $O_r$ & Recipient; units it may receive; units it must receive \\
+$\kappa$, $\mathcal K_r$, $D_r$ & Context; contexts the sender cannot rule out; modeled decision \\
+$\Omega^\ast$, $\Omega$, $\omega$, $\sigma(\omega)$ & All configurations, listed or not; listed configurations; a configuration; its assessment (\emph{not assessed} if unlisted) \\
+$p_{V,x}$, $\operatorname{scope}_V(x)$ & Selected qualifiers of claim $x$ in $V$; configurations it speaks about \\
+$\operatorname{val}(x)$, $\operatorname{Supp}_G(s)$ & Status of claim $x$; support of label $s$ in $G$ \\
+$L_d$, $\top_d$ & Values of dimension $d$ listed in $G$; any value not listed (Section~\ref{app:witness}) \\
+\hline\end{tabular}\end{table*}
+\begin{table*}[t]\centering
+\caption{Numbered equations and the process step (Fig.~\ref{fig:disclosure_process_bpmn}) that enforces them.}\label{tab:cei-equations}
+\scriptsize\begin{tabular}{p{0.12\textwidth}p{0.18\textwidth}p{0.48\textwidth}p{0.11\textwidth}}
+\hline
+Equation & Requirement & Meaning & Step \\ \hline
+\eqref{eq:cei-scope} & -- & Configurations a released claim speaks about & \cstep{3}, \cstep{4} \\
+\eqref{eq:cei-bounds} & G1 & Obligated $\subseteq$ view $\subseteq$ permitted & \cstep{2}, \cstep{3} \\
+\eqref{eq:cei-task} & G2 & Same decision on $V$ as on $G$ in every context & \cstep{1}, \cstep{3} \\
+\eqref{eq:cei-sound} & G3 & Every released claim stays inside the support of its label and outside every other support & \cstep{3}, \cstep{4} \\
+\eqref{eq:cei-minimal} & Selection & Fewest facts among views satisfying G1--G3 with a relevant status, else escalation & \cstep{3} \\
+\hline\end{tabular}\end{table*}
