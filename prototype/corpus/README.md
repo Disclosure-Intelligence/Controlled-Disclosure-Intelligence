@@ -1,4 +1,4 @@
-# How common are the situations CEI addresses? Public ICS/OT advisories
+# Public ICS/OT advisory corpus
 
 `analyze_csaf_corpus.py` measures, on public CSAF 2.0 advisories, how often
 an advisory contains claims whose meaning depends on scope, addresses several
@@ -56,7 +56,7 @@ after a first check of 15 flagged advisories showed 4 false positives
 category-based rows in `summary_cisa_ot.md` are reported for transparency
 only.
 
-## What this does and does not show
+## Interpretation and limitations
 
 * Scope qualifiers are the norm: nearly nine in ten advisories state affected
   versions as ranges. Dropping or coarsening such a qualifier changes the

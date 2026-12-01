@@ -17,14 +17,11 @@ relabelling, and no configuration that G labels inconsistently), where
     Support(s) = U { scope of a G-claim with status s at its most specific level }
                U { assessed configuration omega with sigma(omega) = s }.
 
-The check enumerates one witness per equivalence class of every dimension:
-each listed value plus one sentinel OTHER for "any unlisted value" (unless a
-case declares the attribute domain closed). Supports refer only to listed
-values, so the enumeration is exact for equality constraints. For version
-*ranges* the unlisted-version witness is accepted only by a support with the
-identical range or no version constraint, which is conservative (it may reject
-a claim covered by a union of different ranges, never accept an unsupported
-one).
+The check enumerates listed values and abstract witnesses for unlisted values.
+For versions, the abstract witnesses distinguish all membership patterns of
+range predicates in the candidate and the supports. Equality constraints
+are exact; the range partition may include unrealizable cells, which can
+cause rejection but cannot hide a conflicting or missing support.
 
 The caution order RANK is retained only to *classify* infidelities for the
 evaluation (understatement, overstatement, unassessed coverage); it is no
@@ -183,13 +180,18 @@ def witnesses(case, scope: dict, boxes: list) -> list:
     """One witness configuration per equivalence class covered by ``scope``."""
     family = scope.get("family")
     versions, values, closed = _domains(case, family, scope, boxes)
+    candidate_range = scope.get("range")
     if "version" in scope:
-        vs = [scope["version"]]
-    elif "range" in scope:
-        vs = sorted((v for v in versions if in_range(v, scope["range"])), key=version_key)
-        vs.append((OTHER, scope["range"]))
+        version = scope["version"]
+        vs = [version] if candidate_range is None or in_range(version, candidate_range) else []
     else:
-        vs = sorted(versions, key=version_key) + [(OTHER, None)]
+        ranges = {b["range"] for b in boxes + [scope]
+                  if b.get("family") == family and "range" in b}
+        vs = sorted((v for v in versions
+                     if candidate_range is None or in_range(v, candidate_range)), key=version_key)
+        vs.extend((OTHER, memberships)
+                  for memberships in version_memberships(ranges).values()
+                  if candidate_range is None or candidate_range in memberships)
     dims = []
     names = sorted(values)
     for a in names:
@@ -211,10 +213,9 @@ def _in_box(box: dict, point: dict) -> bool:
     if "version" in box:
         if isinstance(v, tuple) or v != box["version"]:
             return False
-    elif "range" in box:
+    if "range" in box:
         if isinstance(v, tuple):
-            # unlisted version inside the claim's own range (or anywhere)
-            if v[1] != box["range"]:
+            if box["range"] not in v[1]:
                 return False
         elif not in_range(v, box["range"]):
             return False
@@ -267,7 +268,8 @@ def fidelity(case, status: str, scope: dict, support: dict | None = None) -> dic
 
 def _fmt(w: dict) -> str:
     v = w["version"]
-    v = (OTHER if v[1] is None else f"{OTHER}{v[1].split('/', 1)[1]}") if isinstance(v, tuple) else v
+    if isinstance(v, tuple):
+        v = OTHER + (" [" + ", ".join(v[1]) + "]" if v[1] else "")
     attrs = ",".join(f"{a}={x}" for a, x in sorted(w["attrs"].items()))
     return f"{w['family']} {v}" + (f" [{attrs}]" if attrs else "")
 

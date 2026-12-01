@@ -1,4 +1,4 @@
-# Redaction stress test on software-supply-chain VEX (Chapter 5, E4b)
+# Redaction stress test on software-supply-chain VEX (Section 6, E4b)
 
 Same question and classification as E4 (`../redaction/`), applied to the
 per-CVE CSAF VEX documents of two Linux distributors. These documents state,

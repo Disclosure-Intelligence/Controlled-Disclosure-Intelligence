@@ -6,7 +6,8 @@ Two checks are offered:
   configurations for which the manufacturer's assessed case supports exactly
   the stated label and no other label. Omitted qualifiers range over every value of their
   dimension, including values that are not listed in the case. Witnesses are
-  one per listed value plus one "any other value" per open dimension.
+  one per listed value plus one abstract witness per membership pattern of
+  the version-range predicates, and one other value per open attribute.
   Unsupported witnesses are classified as understated (assessed with higher
   caution), overstated (lower caution), relabelled (different label of equal
   caution) or unassessed.
@@ -20,6 +21,7 @@ without reusing the producer's code.
 from __future__ import annotations
 
 from itertools import product as _product
+from operator import eq, ge, gt, le, lt, ne
 
 from .decide import _range_contains, _vkey
 
@@ -112,13 +114,35 @@ def _box_has(box: dict, family: str, version, attrs: dict) -> bool:
     if box["version"] is not None:
         if version != box["version"]:
             return False
-    elif box["range"] is not None:
-        if isinstance(version, tuple):          # an unlisted version inside a claimed range
-            if version[1] != box["range"]:
+    if box["range"] is not None:
+        if isinstance(version, frozenset):
+            if box["range"] not in version:
                 return False
-        elif version == ANY or not _range_contains(box["range"], version):
+        elif not _range_contains(box["range"], version):
             return False
     return all(attrs.get(k) == v for k, v in box["attrs"].items())
+
+
+def _range_cells(ranges):
+    """Enumerate possible range truth sets, independently of the producer."""
+    ops = {">=": ge, "<=": le, "!=": ne, ">": gt, "<": lt, "=": eq}
+    predicates = {}
+    endpoints = set()
+    for interval in sorted(ranges):
+        body = interval.split("/", 1)[1]
+        conditions = []
+        if body != "*":
+            for term in body.split("|"):
+                op = next((o for o in ops if term.startswith(o)), "=")
+                bound = _vkey(term[len(op):] if term.startswith(op) else term)
+                conditions.append((ops[op], bound))
+                endpoints.add(bound)
+        predicates[interval] = conditions
+    positions = {b: 2 * i + 1 for i, b in enumerate(sorted(endpoints))}
+    return {frozenset(r for r, conditions in predicates.items()
+                      if all(compare(cell, positions[bound])
+                             for compare, bound in conditions))
+            for cell in range(2 * len(positions) + 1)}
 
 
 def fidelity(reading, raw: dict) -> dict:
@@ -144,12 +168,18 @@ def fidelity(reading, raw: dict) -> dict:
             domains.setdefault(k, set()).add(v)
         for k, spec in declared.get(fam, {}).items():
             domains.setdefault(k, set()).update(spec.get("values", []))
+        candidate_range = stmt.version_range
         if stmt.version is not None:
-            vlist = [stmt.version]
-        elif stmt.version_range is not None:
-            vlist = [v for v in versions if _range_contains(stmt.version_range, v)] + [("in", stmt.version_range)]
+            vlist = [stmt.version] if candidate_range is None or _range_contains(candidate_range, stmt.version) else []
         else:
-            vlist = sorted(versions, key=_vkey) + [ANY]
+            ranges = {b["range"] for b in support if b["family"] == fam and b["range"] is not None}
+            if candidate_range is not None:
+                ranges.add(candidate_range)
+            vlist = sorted((v for v in versions if candidate_range is None
+                            or _range_contains(candidate_range, v)), key=_vkey)
+            vlist += sorted((cell for cell in _range_cells(ranges)
+                             if candidate_range is None or candidate_range in cell),
+                            key=lambda cell: tuple(sorted(cell)))
         keys = sorted(domains)
         choices = []
         for k in keys:

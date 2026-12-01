@@ -1,4 +1,4 @@
-# Redaction stress test (Chapter 5, E4)
+# Redaction stress test (Section 6, E4)
 
 Input: CISA's public CSAF repository `https://github.com/cisagov/CSAF`,
 `csaf_files/OT/white`, commit `ab2ab50259b85f11172cef0f3af631538f6fa3dc`
