@@ -1,0 +1,4 @@
+ortools>=9.10
+jsonschema>=4.21
+referencing>=0.35
+SpiffWorkflow==3.2.0
