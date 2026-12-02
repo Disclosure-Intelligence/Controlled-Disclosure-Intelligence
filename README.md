@@ -1,7 +1,7 @@
 # Minimum Disclosure, Maximum Actionability
 **Controlled Disclosure of Vulnerability Evidence**
 
-Anonymous research artifact for the paper introducing Controlled Exposure Intelligence (CEI).
+Anonymous research artifact for the paper introducing Controlled Disclosure Intelligence (CDI).
 
 ## Contents
 
