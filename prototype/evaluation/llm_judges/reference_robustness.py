@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""J4 robustness: do the CEI outcomes depend on the declared references?
+"""J4 robustness: do the CDI outcomes depend on the declared references?
 
 For every J4 item on which the reader panel disagrees with the declared
 reference, the reference is changed as the panel says: a declared

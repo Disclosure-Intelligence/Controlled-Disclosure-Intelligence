@@ -6,7 +6,7 @@ Run from `prototype/` after installing its requirements:
 python evaluation/source_cases/run.py --out evaluation/source_cases/results.csv
 ```
 
-The output has one row per request and strategy for CEI and the fixed qualifier-preserving template. It retains abstentions, the full-model decision, declared facts, rendered-consumer action and unsupported claims. An empty cell means unscored or unavailable; zero facts are never assigned to an escalation when comparing costs. The unit of comparison is a request, and paired fact counts include only jointly released requests.
+The output has one row per request and strategy for CDI and the fixed qualifier-preserving template. It retains abstentions, the full-model decision, declared facts, rendered-consumer action and unsupported claims. An empty cell means unscored or unavailable; zero facts are never assigned to an escalation when comparing costs. The unit of comparison is a request, and paired fact counts include only jointly released requests.
 
 ## Known source cases
 

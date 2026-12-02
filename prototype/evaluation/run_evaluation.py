@@ -7,7 +7,7 @@ Produces, from the three synthetic cases and nothing else:
   results.csv              every request x format x strategy (run_eval.evaluate)
   manifest.csv             one row per request: contexts, outcome, facts, candidates, time
   strategies_csaf.csv      Table "strategies" (CSAF cross-section; selection is format-independent)
-  paired.csv               fact counts for CEI and comparison strategies by request
+  paired.csv               fact counts for CDI and comparison strategies by request
   matched_strategies.csv   coverage and correctness on all/jointly released requests
   summary.json / summary.md
 
@@ -293,7 +293,7 @@ def main():
     md += ["", "## Same-request comparisons", "",
            "Facts, wrong decisions and unfaithful statements use only jointly released requests. "
            "Ungraded authority decisions are excluded from the decision denominator.", "",
-           "| Comparator | Shared | Facts CEI / comparator | Wrong CEI / comparator | Unfaithful CEI / comparator |",
+           "| Comparator | Shared | Facts CDI / comparator | Wrong CDI / comparator | Unfaithful CDI / comparator |",
            "|---|---:|---:|---:|---:|"]
     for t in matches:
         md.append(f"| {t['comparator']} | {t['joint_releases']} | {t['cei_facts']} / {t['comparator_facts']} | "

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scaling of the CEI selection (Chapter 5, E5).
+"""Scaling of the CDI selection (Chapter 5, E5).
 
 Synthetic cases are generated with a fixed seed and varied one factor at a
 time around a base setting:

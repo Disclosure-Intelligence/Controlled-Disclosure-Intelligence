@@ -1,6 +1,6 @@
 # Source-grounded, blinded reference evaluation
 
-The blinded reference comparison is separate from CEI's decision model.
+The blinded reference comparison is separate from CDI's decision model.
 The references were collected against an earlier selector snapshot; the replay uses the current implementation and records its commit. With open-world G3 and the minimum VEX elements (19 Nov 2026), RV01–RV06 are released and RV07/RV08 escalate because their archived structured inputs state `not_affected` without an impact statement. The evaluation tools and the evaluation section were added after reference collection.
 
 ## Inputs and provenance
@@ -20,7 +20,7 @@ The references were collected against an earlier selector snapshot; the replay u
 - Manufacturer advisories: Krones KSA-2022-1, Reinhausen MRSA-2022-0801
   v1.11, Reinhausen MRSA-2024-0401 v1.1.
 
-## Scenario alignment (before CEI run)
+## Scenario alignment (before CDI run)
 
 The original authored cases were not exact matches for the reviewers'
 recipient contexts. The runner copies each source case to a temporary file
@@ -51,8 +51,8 @@ The output directory contains `cei_vs_blind_references.csv` and `summary.json`.
 ## Interpretation
 
 - External status match is comparison with **the author's G assessment model**,
-  not a blind review of the completed CEI view.
-- Six source-grounded actions have a directly comparable high-level CEI task
+  not a blind review of the completed CDI view.
+- Six source-grounded actions have a directly comparable high-level CDI task
   action. RV02 and RV06 require the separate two-step task of checking
   installed version/assembly and are **unscored**, not treated as successes.
 - Action anchors were constructed after inspecting the blinded annotations,
@@ -93,7 +93,7 @@ professional legal opinion and not proof of real customer entitlements.
 
 Both reports retain the distinction between structural closure, contextual
 task-decision relevance and alternative actions; none automatically changes
-CEI's existing dependency graph or DMN policy. If any conclusion is used to
+CDI's existing dependency graph or DMN policy. If any conclusion is used to
 revise the underlying inputs, those cases become development samples and must
 not be reported again as untouched hold-out evidence.
 
@@ -137,7 +137,7 @@ contexts against the full-evidence action. This is a separate test of the
 supplied task rules. The consumer's scored decision is for the annotated
 actual installation of one request. `matched_strategies.csv` reports joint
 context denominators, guarded comparisons of shared releases, and how often
-CEI releases fewer, the same number, or more facts. It also compares the actual atom sets per joint release (proper subset, equality, proper superset or incomparable), using the same claim-bound atomic identifiers as the selector.
+CDI releases fewer, the same number, or more facts. It also compares the actual atom sets per joint release (proper subset, equality, proper superset or incomparable), using the same claim-bound atomic identifiers as the selector.
 
 The E5 scaling sweep uses 13 settings, five seeds and two knowledge conditions.
 From `prototype/`, run `python evaluation/scaling.py --out out_scaling` on POSIX
@@ -149,10 +149,14 @@ The paper reports the observed maximum over five seeds (the archived
 Windows, CPython 3.12 and OR-Tools 9.15 on an i7-1355U. Wall times may vary.
 
 The frozen J1 items, hidden-label keys and model answers are preserved. To
-check the revised selector against the 31 archived CEI notices and to recreate
+check the revised selector against the 31 archived CDI notices and to recreate
 the descriptive per-case and per-profile breakdown (from `prototype/`):
 
 ```bash
 python evaluation/llm_judges/verify_j1.py
 python evaluation/llm_judges/analyze.py --keys evaluation/llm_judges/keys.json --keys2 evaluation/llm_judges/keys_j2c.json --answers evaluation/llm_judges/answers --out evaluation/llm_judges/results
 ```
+
+## Naming and reproducibility
+
+CDI is the name used in the paper. The software package `cei`, executable identifiers, and archived strategy labels (`CEI`, `CEI_CHECKLIST`, `CEI_NO_SOUND`, `CEI_CLOSED_G3`) retain their original names. Frozen reader packets, hidden keys, reference data and recorded results are unchanged.

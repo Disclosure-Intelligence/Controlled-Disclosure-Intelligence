@@ -1,4 +1,4 @@
-"""Verify whether the current CEI selections still produce the archived J1 notices.
+"""Verify whether the current CDI selections still produce the archived J1 notices.
 
 The reader answers and packets stay frozen. This comparison does not resample
 contexts or call a reader model. Run: python evaluation/llm_judges/verify_j1.py

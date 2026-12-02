@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Frozen source-review comparison. Do not train/tune CEI on these labels.
+"""Frozen source-review comparison. Do not train/tune CDI on these labels.
 
 Each imported vendor case is copied to a temporary file; no source input or
 independent LLM verdict is modified. The reviewer scenarios are distinct from
