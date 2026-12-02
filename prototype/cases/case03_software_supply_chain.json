@@ -2,7 +2,7 @@
   "id": "case03",
   "title": "Software supply-chain: assessed logging-library issue across downstream services",
   "synthetic": true,
-  "note": "Fully synthetic post-assessment software supply-chain case; neither real Log4j affectedness nor a real manufacturer's findings are asserted. Reuses the unchanged CEI BPMN and DMN artifacts.",
+  "note": "Fully synthetic post-assessment software supply-chain case; neither real Log4j affectedness nor a real manufacturer's findings are asserted. Reuses the unchanged CDI BPMN and DMN artifacts.",
   "manufacturer": "Example Application Vendor",
   "vulnerability": {
     "productType": "application",

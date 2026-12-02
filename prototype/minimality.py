@@ -46,7 +46,7 @@ def main():
         for rid, recipient in case.recipients.items():
             if not policy.eligible(recipient.role):
                 continue
-            for fmt in ("csaf",):  # legacy argument: format-independent CEI view
+            for fmt in ("csaf",):  # legacy argument: format-independent CDI view
                 sel = select(case, policy, recipient, fmt)
                 if sel.outcome != "RELEASE":
                     print(f"{case.id:7} {rid:16} {fmt:5} escalated: {sel.reason}")

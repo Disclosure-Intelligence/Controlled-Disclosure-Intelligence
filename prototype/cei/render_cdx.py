@@ -29,7 +29,7 @@ def render(case: Case, view: View, recipient_id: str, marking: str | None = None
             if "version" in cc.identity:
                 comp["version"] = cc.identity["version"]
             if cc.attrs:
-                # Standard, human-readable field first; CEI properties for machine matching.
+                # Standard, human-readable field first; CDI properties for machine matching.
                 comp["description"] = "Statement applies only if " + ", ".join(
                     f"{k}={v}" for k, v in sorted(cc.attrs.items())) + "."
                 comp["properties"] = [{"name": f"cei:scope:{k}", "value": v} for k, v in sorted(cc.attrs.items())]

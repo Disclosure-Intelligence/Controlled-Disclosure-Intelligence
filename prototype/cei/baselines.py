@@ -1,4 +1,4 @@
-"""Disclosure strategies CEI is compared with.
+"""Disclosure strategies CDI is compared with.
 
 All strategies respect recipient eligibility. QUALIFIED_TEMPLATE checks that
 published claims keep their complete source qualifiers and required fields
@@ -18,7 +18,7 @@ within the disclosure bounds. It does not search for a smaller equivalent view.
   CEI_CLOSED_G3  the earlier closed-world model: caution-rank G3 and recipient
                  contexts over the listed configurations only, no minimum VEX
                  elements (ablation)
-  CEI            the full model
+  CEI            the full CDI model (archived strategy label)
 """
 from __future__ import annotations
 

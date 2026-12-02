@@ -1,6 +1,6 @@
 """Run every disclosure strategy on every case, recipient and format.
 
-Sender side (package ``cei``) produces views and renders them. CEI itself
+Sender side (package ``cei``) produces views and renders them. CDI itself
 runs as the executable BPMN process (process/disclosure_process.bpmn with the
 DMN decisions in policy/, executed by SpiffWorkflow via cei.engine); the
 baselines and ablations are computed directly. Evaluation side (package
@@ -9,7 +9,7 @@ facts, and the expected decisions from ``annotations/``.
 
 Usage:  python run_eval.py [--out out]
 Writes: out/docs/<case>/<format>/<strategy>/<recipient>.json,
-        out/results.csv (incl. the BPMN trace of every CEI run), out/summary.md
+        out/results.csv (incl. the BPMN trace of every CDI run), out/summary.md
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ FIELDS = ["case", "recipient", "role", "format", "strategy", "outcome", "reason"
 
 
 def run(strategy, case, policy, recipient, fmt) -> tuple:
-    """CEI runs through the BPMN process engine; everything else directly."""
+    """CDI runs through the BPMN process engine; everything else directly."""
     if strategy == "CEI":
         r = PROCESS.run(case, recipient, fmt)
         return Selection(r.outcome, r.view, r.reason, r.n_facts, r.candidates), " > ".join(r.trace)
@@ -139,10 +139,10 @@ def main() -> None:
     summary = summarize(rows)
     note = ("Synthetic cases and provisional expected decisions; illustrative only, "
             "not evidence of practical superiority. CSAF/CycloneDX rendering happens "
-            "AFTER the format-independent CEI selection. Unfaithful statements are "
+            "AFTER the format-independent CDI selection. Unfaithful statements are "
             "counted by the independent consumer-side open-world check "
             "(consumer/soundness.fidelity).\n\n")
-    (out_dir / "summary.md").write_text("# CEI evaluation summary\n\n" + note + summary + "\n", encoding="utf-8")
+    (out_dir / "summary.md").write_text("# CDI evaluation summary\n\n" + note + summary + "\n", encoding="utf-8")
     print(summary)
 
 

@@ -1,4 +1,4 @@
-"""Focused technical regression of CEI Problem 1 (G1--G3, F1--F3, minimality).
+"""Focused technical regression of CDI Problem 1 (G1--G3, F1--F3, minimality).
 
 Run from prototype/: python run_core_eval.py
 The evidence, policies and decisions are synthetic. This is not independent

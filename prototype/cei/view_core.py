@@ -1,4 +1,4 @@
-"""CEI G3 checks directly on evidence, independent of exchange formats.
+"""CDI G3 checks directly on evidence, independent of exchange formats.
 
 G3 consists of (i) closure under declared references, (ii) status-label
 preservation and (iii) scope fidelity: a released status claim may cover only

@@ -60,7 +60,7 @@ only.
 
 * Scope qualifiers are the norm: nearly nine in ten advisories state affected
   versions as ranges. Dropping or coarsening such a qualifier changes the
-  claim, which is the kind of reduction CEI's soundness check rejects.
+  claim, which is the kind of reduction CDI's soundness check rejects.
 * For roughly two in five advisories, at least one affected product has no
   installable fix at publication; operators then depend on conditions and
   interim measures rather than on a patch.

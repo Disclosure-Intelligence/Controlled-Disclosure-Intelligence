@@ -1,4 +1,4 @@
-"""Tests for the CEI demonstrator. Run from prototype/:  python -m unittest -v"""
+"""Tests for the CDI demonstrator. Run from prototype/:  python -m unittest -v"""
 from __future__ import annotations
 
 import ast

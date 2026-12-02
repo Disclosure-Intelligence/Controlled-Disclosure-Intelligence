@@ -43,7 +43,7 @@ END_EVENTS = {"end_released": "RELEASE", "end_no_release": "NO_RELEASE", "end_es
 
 @dataclass
 class Run:
-    """Result of one CEI selection instance for one recipient."""
+    """Result of one CDI selection instance for one recipient."""
     outcome: str                 # RELEASE | ESCALATE | NO_RELEASE
     view: dict | None
     reason: str = ""
@@ -143,7 +143,7 @@ class DisclosureProcess:
         self.policy_dir = Path(policy_dir)
 
     def run(self, case: Case, recipient: Recipient, fmt: str | None = None, services: Services | None = None) -> Run:
-        """Run the abstract CEI process; fmt is ignored for API compatibility."""
+        """Run the abstract CDI process; fmt is ignored for API compatibility."""
         services = services or Services(self.policy_dir)
         services.register(case, recipient)
         wf = BpmnWorkflow(self.spec, self.subprocess_specs, script_engine=PythonScriptEngine(environment=services))

@@ -21,7 +21,7 @@ def _product(cc) -> dict:
         label += f" {ident['range']}"
     if cc.attrs:
         # Scope conditions also go into the standard product name, so that a
-        # consumer that ignores the CEI metadata below still sees them.
+        # consumer that ignores the CDI metadata below still sees them.
         label += " (only if " + ", ".join(f"{k}={v}" for k, v in sorted(cc.attrs.items())) + ")"
     prod = {"name": label, "product_id": product_id(cc.claim)}
     if cc.attrs:

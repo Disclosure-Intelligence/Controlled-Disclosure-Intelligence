@@ -1,6 +1,6 @@
-# CEI executable prototype
+# CDI executable prototype
 
-Python implementation of CEI, executable BPMN/DMN process, test cases and evaluation materials.
+Python implementation of CDI, executable BPMN/DMN process, test cases and evaluation materials.
 
 ## Download and install
 
@@ -90,7 +90,7 @@ restricted, validated condition/action vocabulary; it is not a general-purpose
 rule engine and cannot infer arbitrary recipient behavior. Legacy fixtures
 without explicit rules retain the documented synthetic default task model. `fmt` in older Python entrypoints is accepted
 but ignored to preserve external evaluation scripts. The optional
-CSAF/CycloneDX adapters are not called by the executable CEI process and do not constrain selection (Sections 4–5).
+CSAF/CycloneDX adapters are not called by the executable CDI process and do not constrain selection (Sections 4–5).
 
 ### Key source files
 
@@ -124,3 +124,7 @@ and every released view must carry the vulnerability identifier.
 The integration runner and tests also cover the downstream adapters. CSAF/CycloneDX profile warnings are reported separately from G1–G3.
 
 [Return to artifact start page](../index.html).
+
+## Naming and compatibility
+
+Controlled Disclosure Intelligence (CDI) is the name used in the paper. Internal software identifiers (including the `cei` package) and archived evaluation labels such as `CEI` retain their original names to preserve compatibility and reproducibility.

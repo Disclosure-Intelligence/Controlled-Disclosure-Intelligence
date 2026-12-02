@@ -1,4 +1,4 @@
-"""Case model and policy evaluation for the CEI demonstrator.
+"""Case model and policy evaluation for the CDI demonstrator.
 
 A *view* maps every unit id to a level index: 0 is omission (bottom),
 k >= 1 selects ``unit.levels[k-1]``. Levels of a unit are ordered by
@@ -67,7 +67,7 @@ class Recipient:
     the sender's decision model considers every recipient state consistent
     with it. ``actual`` is ground truth used only by the evaluation side.
     ``checklist`` is a hand-written requirement list (requirements ->
-    alternatives -> [(unit, level name)]); CEI does not use it, the
+    alternatives -> [(unit, level name)]); CDI does not use it, the
     checklist-based baselines do.
     """
     id: str

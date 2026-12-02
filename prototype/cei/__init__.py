@@ -1,1 +1,1 @@
-"""CEI sender-side core: model, rendering, validation, selection."""
+"""CDI sender-side core: model, rendering, validation, selection."""
