@@ -2,13 +2,13 @@
 \label{app:related-work}
 The matrices characterize explicit objectives of the cited sources; a negative entry does not mean that an extension is impossible. R: recipient restriction; O: mandatory content; S: selective release; M: minimal disclosure; D: preservation of a recipient decision; F: fidelity of scoped vulnerability-status claims; I: inference-proof confidentiality; K: cryptographic verification.
 
-\emph{Further related work.} NIST SP~800-216 already allows audience-specific advisories; none of these documents specifies how to derive them. Whether notified recipients act depends on the message and its channel~\cite{li2016vulnerability,stock2016problem}; public reports disagree on affected versions~\cite{dong2019inconsistencies}, and VEX tools reach inconsistent results~\cite{churakova2025vexed}. CEI takes the assessment as given and ensures that disclosing less does not change what it says. TrustBOM lets a supplier attest the absence of vulnerabilities without revealing the dependency graph~\cite{nguyen2026trustbom}, and Xia et al.\ use verifiable credentials for selective SBOM disclosure~\cite{xia2024blockchainsbom}; a negative attestation as in TrustBOM is exactly the kind of statement whose scope G3 has to bound. Declassification policies~\cite{sabelfeld2009declassification} and data minimization in privacy by design~\cite{GursesEtAl2011} are related principles; CEI applies minimization to security evidence with a recipient's decision as the purpose.
+\emph{Further related work.} NIST SP~800-216 already allows audience-specific advisories; none of these documents specifies how to derive them. Whether notified recipients act depends on the message and its channel~\cite{li2016vulnerability,stock2016problem}; public reports disagree on affected versions~\cite{dong2019inconsistencies}, and VEX tools reach inconsistent results~\cite{churakova2025vexed}. CDI takes the assessment as given and ensures that disclosing less does not change what it says. TrustBOM lets a supplier attest the absence of vulnerabilities without revealing the dependency graph~\cite{nguyen2026trustbom}, and Xia et al.\ use verifiable credentials for selective SBOM disclosure~\cite{xia2024blockchainsbom}; a negative attestation as in TrustBOM is exactly the kind of statement whose scope G3 has to bound. Declassification policies~\cite{sabelfeld2009declassification} and data minimization in privacy by design~\cite{GursesEtAl2011} are related principles; CDI applies minimization to security evidence with a recipient's decision as the purpose.
 
 \begin{comment}
 \begin{table}[t]
 \centering
-%\caption{Capabilities of approaches closest to CEI. R: recipient policy; O: mandatory content; S: selective disclosure; M: minimal release; D: task-decision preservation; F: fidelity of scoped vulnerability claims; I: inference-proof confidentiality; K: cryptographic verification. $+$: primary objective; $\sim$: partial or analogous; --: outside stated scope.}
-\caption{Capabilities of approaches closest to CEI.}
+%\caption{Capabilities of approaches closest to CDI. R: recipient policy; O: mandatory content; S: selective disclosure; M: minimal release; D: task-decision preservation; F: fidelity of scoped vulnerability claims; I: inference-proof confidentiality; K: cryptographic verification. $+$: primary objective; $\sim$: partial or analogous; --: outside stated scope.}
+\caption{Capabilities of approaches closest to CDI.}
 \label{tab:related}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
@@ -26,11 +26,11 @@ Petra, VeriSBOM, TrustBOM~\cite{abuishgair2026petra,castiglione2026verisbom,nguy
 Controlled query evaluation~\cite{biskup2008preprocessing,cima2024epistemic} & $\sim$ & $\sim$ & + & $\sim$ & $\sim$ & -- & + & -- \\
 Minimal credential disclosure~\cite{chen2005optimizing,ardagna2012minimising} & $\sim$ & -- & + & + & $\sim$ & -- & -- & -- \\
 Abductive explanations~\cite{ignatiev2019abduction,ignatiev2021decisionlists} & -- & -- & -- & + & + & -- & -- & -- \\
-\textbf{CEI (this work)} & + & + & + & + & + & + & -- & -- \\
+\textbf{CDI (this work)} & + & + & + & + & + & + & -- & -- \\
 \bottomrule
 \end{tabularx}
 %\vspace{2pt}
-%\parbox{\columnwidth}{\footnotesize The symbols describe explicit objectives of the cited works, not impossibility results. Petra supports authorized SBOM queries ($D=\sim$), not a demonstrated CEI-style decision-equivalence property; CQE provides stronger inference-confidentiality guarantees than CEI. The source-level matrix and definitions are in Tables~\ref{tab:related-appendix-a} and~\ref{tab:related-appendix-b}.}
+%\parbox{\columnwidth}{\footnotesize The symbols describe explicit objectives of the cited works, not impossibility results. Petra supports authorized SBOM queries ($D=\sim$), not a demonstrated CDI-style decision-equivalence property; CQE provides stronger inference-confidentiality guarantees than CDI. The source-level matrix and definitions are in Tables~\ref{tab:related-appendix-a} and~\ref{tab:related-appendix-b}.}
 \parbox{\columnwidth}{\footnotesize R: recipient policy; O: mandatory content; S: selective disclosure; M: minimal release; D: task-decision preservation; F: fidelity of scoped vulnerability claims; I: inference-proof confidentiality; K: cryptographic verification. \\ $+$: primary objective; $\sim$: partial or analogous; --: outside stated scope.}
 \end{table}
 \end{comment}
@@ -42,7 +42,7 @@ Abductive explanations~\cite{ignatiev2019abduction,ignatiev2021decisionlists} & 
 \scriptsize\setlength{\tabcolsep}{2pt}
 \begin{tabularx}{\textwidth}{@{}p{.24\textwidth}ccccccccX@{}}
 \toprule
-Work & R & O & S & M & D & F & I & K & Scope relative to CEI \\
+Work & R & O & S & M & D & F & I & K & Scope relative to CDI \\
 \midrule
 SPDX 3.0~\cite{spdx30} & -- & -- & $\sim$ & -- & -- & -- & -- & -- & BOM metadata, not recipient views. \\
 CycloneDX/VEX~\cite{CycloneDX2025} & -- & -- & $\sim$ & -- & -- & $\sim$ & -- & -- & Affectedness records with version ranges, not selection. \\
@@ -51,7 +51,7 @@ CISA VEX minimum requirements~\cite{cisa_vex_minimum_2023} & -- & + & -- & -- & 
 CSAF 2.0/2.1~\cite{oasis_csaf20_os2022,oasis_csaf21_csd04_2026} & $\sim$ & $\sim$ & $\sim$ & -- & -- & $\sim$ & -- & -- & VEX profile tests; 2.1 post-processor may redact by sharing policy, without a fidelity check. \\
 STIX 2.1~\cite{oasis_stix21} & $\sim$ & -- & $\sim$ & -- & -- & -- & -- & -- & CTI objects and granular markings. \\
 MISP~\cite{wagner2016misp} & + & -- & $\sim$ & -- & -- & -- & -- & -- & Distribution groups, not view selection. \\
-FIRST TLP~\cite{first_tlp20} & $\sim$ & -- & -- & -- & -- & -- & -- & -- & Further-sharing audience; used by CEI as release marking. \\
+FIRST TLP~\cite{first_tlp20} & $\sim$ & -- & -- & -- & -- & -- & -- & -- & Further-sharing audience; used by CDI as release marking. \\
 FIRST multiparty CVD~\cite{first_multiparty_cvd} & $\sim$ & $\sim$ & -- & -- & -- & -- & -- & -- & Coordination guidance. \\
 ISO/IEC 29147, 30111~\cite{iso_29147_2018,iso_30111_2019} & $\sim$ & $\sim$ & -- & -- & -- & -- & -- & -- & Disclosure and handling processes. \\
 NIST SP 800-216~\cite{nist_sp800_216} & $\sim$ & $\sim$ & $\sim$ & -- & -- & -- & -- & -- & Allows audience-specific advisories; no derivation. \\
@@ -69,7 +69,7 @@ EU CRA~\cite{eu_cra_2024} & $\sim$ & + & -- & -- & -- & -- & -- & -- & Duties to
 \scriptsize\setlength{\tabcolsep}{2pt}
 \begin{tabularx}{\columnwidth}{@{}p{.30\columnwidth}X@{}}
 \toprule
-Work & Scope relative to CEI \\
+Work & Scope relative to CDI \\
 \midrule
 Xia et al.~\cite{xia2023sbom} & SBOM practice; demand for access control and tailoring. \\
 Olsson et al.~\cite{olsson2019sharing} & B2B vulnerability sharing attitudes, sensitivity. \\
@@ -93,7 +93,7 @@ Pashchenko et al.~\cite{pashchenko2018counting} & Vulnerable dependency use vs.\
 \scriptsize\setlength{\tabcolsep}{2pt}
 \begin{tabularx}{\textwidth}{@{}p{.24\textwidth}ccccccccX@{}}
 \toprule
-Work & R & O & S & M & D & F & I & K & Scope relative to CEI \\
+Work & R & O & S & M & D & F & I & K & Scope relative to CDI \\
 \midrule
 Yucel et al.~\cite{yucel2021sanitisation} & -- & -- & + & -- & -- & -- & -- & -- & CTI sanitization. \\
 Pil\'an et al.~\cite{pilan2025truthful} & -- & -- & + & -- & -- & -- & -- & -- & Truth-preserving text generalization. \\
@@ -107,7 +107,7 @@ Sabelfeld and Sands~\cite{sabelfeld2009declassification} & $\sim$ & -- & + & -- 
 G\"urses et al.~\cite{GursesEtAl2011} & -- & -- & $\sim$ & + & -- & -- & -- & -- & Data minimization in privacy by design. \\
 Chen et al.; Ardagna et al.~\cite{chen2005optimizing,ardagna2012minimising} & $\sim$ & -- & + & + & $\sim$ & -- & -- & -- & Minimal credential disclosure. \\
 Ignatiev et al.~\cite{ignatiev2019abduction,ignatiev2021decisionlists} & -- & -- & -- & + & + & -- & -- & -- & Abductive explanations; close to G2 with minimality. \\
-CEI & + & + & + & + & + & + & -- & -- & Minimal decision-preserving release with faithful scoped claims. \\
+CDI & + & + & + & + & + & + & -- & -- & Minimal decision-preserving release with faithful scoped claims. \\
 \bottomrule
 \end{tabularx}
 \end{table*}
@@ -226,11 +226,11 @@ This section gives the setup and all results of Section~\ref{sec:evaluation}.
 \label{app:eval-design}
 \emph{Setup.} The three synthetic assessments contain 7, 6 and 6 listed configurations and 10, 7 and 9 requests. The 24 eligible requests induce 962 recipient contexts, including 302 over listed configurations. In the revised run the process tested 649 candidates; on the local Windows/Python 3.12 run, eligible requests took a median of 37\,ms and a maximum of 198\,ms. A separate consumer reads back releases in both CSAF~2.0 and CycloneDX~1.6. The published totals use CSAF. Decision errors compare a released notice with its annotated actual installation; three authority requests have no graded action. The all-context operator comparison instead evaluates the declared task on each admissible context of the jointly served operator profiles.
 
-\emph{Baselines and audit (E1).} The qualified template applies bounds before release, keeps complete source claim scopes and all action choices available at basic detail, includes mandatory facts and prerequisites, and escalates if it cannot express an applicable claim. It only compares fields; it does not run the CEI decision oracle. On all 24 eligible requests, the ordinary role template released 226 facts, generated 5 wrong actions among 21 graded notices and 20 unsupported statements. Conditioning on the 22 requests that CEI also serves gives 206 facts, 4/19 wrong actions and 16 unsupported statements. The qualified template and CEI each escalate for the restricted operator and confirmed \textsf{MB-3}. Across all ten strategies and both formats, the sentinel audit found no withheld value in any of 464 released documents. This audit tests direct serialization, not inference.
+\emph{Baselines and audit (E1).} The qualified template applies bounds before release, keeps complete source claim scopes and all action choices available at basic detail, includes mandatory facts and prerequisites, and escalates if it cannot express an applicable claim. It only compares fields; it does not run the CDI decision oracle. On all 24 eligible requests, the ordinary role template released 226 facts, generated 5 wrong actions among 21 graded notices and 20 unsupported statements. Conditioning on the 22 requests that CDI also serves gives 206 facts, 4/19 wrong actions and 16 unsupported statements. The qualified template and CDI each escalate for the restricted operator and confirmed \textsf{MB-3}. Across all ten strategies and both formats, the sentinel audit found no withheld value in any of 464 released documents. This audit tests direct serialization, not inference.
 
-\emph{Ablations (E3).} Removing semantic G3 from CEI yielded 23 releases, 166 facts, 0/20 wrong graded actions, 15 unfaithful statements and 18 VEX-profile issues. The earlier closed-world test yielded 23 releases, 173 facts, 0/20 wrong actions, 10 unfaithful statements and 18 profile issues. Six of the 15 statements understated risk; the closed-world variant admitted four overstatements and ten statements covering unassessed installations (categories can overlap). Across their 22 joint releases, CEI and the checklist preserved all 19 graded actions. The all-context comparison in the body identifies behavior that an actual-installation score misses.
+\emph{Ablations (E3).} Removing semantic G3 from CDI yielded 23 releases, 166 facts, 0/20 wrong graded actions, 15 unfaithful statements and 18 VEX-profile issues. The earlier closed-world test yielded 23 releases, 173 facts, 0/20 wrong actions, 10 unfaithful statements and 18 profile issues. Six of the 15 statements understated risk; the closed-world variant admitted four overstatements and ten statements covering unassessed installations (categories can overlap). Across their 22 joint releases, CDI and the checklist preserved all 19 graded actions. The all-context comparison in the body identifies behavior that an actual-installation score misses.
 
-\emph{Robustness and replay (E2).} Counting records in place of atomic facts gives a 51.5\% reduction against the permitted maximum (160 vs.\ 330) and 4.2\% against the ordinary role template. Sixteen CEI notices are unique minima, and six have two equally small alternatives. The reference decisions under full and maximally permitted evidence differ for the restricted operator, who escalates either way. The historical replay on eight contexts from three manufacturer advisories~\cite{cei_krones_ksa2022_1,cei_mr_mrsa2022_0801,cei_mr_mrsa2024_0401} provides six comparable high-level actions; two multi-step verification tasks are outside the scoring vocabulary. The revised source comparison controls the presence of a claim-bound negative justification explicitly.
+\emph{Robustness and replay (E2).} Counting records in place of atomic facts gives a 51.5\% reduction against the permitted maximum (160 vs.\ 330) and 4.2\% against the ordinary role template. Sixteen CDI notices are unique minima, and six have two equally small alternatives. The reference decisions under full and maximally permitted evidence differ for the restricted operator, who escalates either way. The historical replay on eight contexts from three manufacturer advisories~\cite{cei_krones_ksa2022_1,cei_mr_mrsa2022_0801,cei_mr_mrsa2024_0401} provides six comparable high-level actions; two multi-step verification tasks are outside the scoring vocabulary. The revised source comparison controls the presence of a claim-bound negative justification explicitly.
 
 \subsection{Public Advisories and Scaling (E4, E5)}
 \label{app:eval-corpus}
@@ -281,7 +281,7 @@ Setting & K (s) & U (s) \\
 \end{table}
 
 \subsection{Source-grounded Requests}
-For the known Reinhausen SW~3-3 configurations, the modeled decisions were update (RV03), temporary mitigation (RV04), and no vulnerability-specific action on the corrected release (RV05). CEI/qualified-template fact counts were 6/7, 6/7, and 5/5; the multi-step RV06 request released 11/11 and remained unscored. For the xz advisory we varied only the structured justification for the same publicly explained negative status. With the reason absent RV07 and RV08 both escalated under both methods; adding it yielded four facts for each request and strategy. In both arms the vulnerability identifier was obligatory. The source's prose and the modeled disclosure policies remain distinct inputs.
+For the known Reinhausen SW~3-3 configurations, the modeled decisions were update (RV03), temporary mitigation (RV04), and no vulnerability-specific action on the corrected release (RV05). CDI/qualified-template fact counts were 6/7, 6/7, and 5/5; the multi-step RV06 request released 11/11 and remained unscored. For the xz advisory we varied only the structured justification for the same publicly explained negative status. With the reason absent RV07 and RV08 both escalated under both methods; adding it yielded four facts for each request and strategy. In both arms the vulnerability identifier was obligatory. The source's prose and the modeled disclosure policies remain distinct inputs.
 
 For the new CISA sample we excluded advisories already used for the ICS reading packets, sorted the 2025 inventory by a fixed salted SHA-256 of the advisory ID, and took the first six without replacement. For each, we used the lexically first CVE and first affected product identifier. The inventory is pinned at revision \texttt{773131a0}. The sample had already contributed to descriptive corpus counts but had not been modeled in these end-to-end requests. Author-coded product/version and action projections, official source blob hashes, the sampling rule, and all twelve outcomes are in the artifact. Only a vulnerability-specific interim action in the source qualifies for a closed-window reference. In the cloud case, the source explicitly describes a provider-applied fix. No human choice was observed.
 
@@ -320,7 +320,7 @@ No PSIRT practitioners were available to us. We therefore used three model famil
 Controls J1, amended (original) rule, of 18 & 18 (15) & 18 (15) & 18 (18) \\
 Controls J2 / J2 software, of 6 & 6 / 6 & 6 / 6 & 6 / 6 \\
 \midrule
-J1: acts as on FULL, of 31: CEI & 31 & 31 & 31 \\
+J1: acts as on FULL, of 31: CDI & 31 & 31 & 31 \\
 \quad PERMITTED\_MAX & 31 & 31 & 31 \\
 \quad TEMPLATE & 25 & 25 & 25 \\
 \quad STATUS\_ONLY & 13 & 13 & 13 \\
@@ -338,9 +338,9 @@ Fleiss' $\kappa$: J1 / J2 / J2 software / J4 & \multicolumn{3}{c}{0.995 / 0.982 
 \end{tabularx}
 \end{table}
 
-\emph{J1: deciding from a notice.} For 31 contexts of the 16 operators that CEI serves, a reader received one notice (FULL, PERMITTED\_MAX, CEI, TEMPLATE, or STATUS\_ONLY) and an installation description and chose an action. This replaces the authors' decision rules by the reader's: G2 holds for a reader if it acts on $V$ as it acts on FULL. All three families acted on the CEI notice as on FULL in 31 of 31 contexts (95\% CI 0.89--1.00), on TEMPLATE in 25 (0.81; paired, context-level McNemar $p=0.031$; contexts are clustered in 16 profiles and three cases, and over profiles, five of 16 differ, all in favor of CEI, sign test $p=0.0625$) and on STATUS\_ONLY in 13 (0.42; $p<0.001$), with Fleiss' $\kappa=0.995$; their FULL answers matched our decision model in all 31 contexts, and the packets' CEI notices are those of the revised selector. Repeated items with paraphrased instructions received the same answer in 57 to 61 of 61 cases.
+\emph{J1: deciding from a notice.} For 31 contexts of the 16 operators that CDI serves, a reader received one notice (FULL, PERMITTED\_MAX, \texttt{CEI}, TEMPLATE, or STATUS\_ONLY) and an installation description and chose an action. This replaces the authors' decision rules by the reader's: G2 holds for a reader if it acts on $V$ as it acts on FULL. All three families acted on the CDI notice as on FULL in 31 of 31 contexts (95\% CI 0.89--1.00), on TEMPLATE in 25 (0.81; paired, context-level McNemar $p=0.031$; contexts are clustered in 16 profiles and three cases, and over profiles, five of 16 differ, all in favor of CDI, sign test $p=0.0625$) and on STATUS\_ONLY in 13 (0.42; $p<0.001$), with Fleiss' $\kappa=0.995$; their FULL answers matched our decision model in all 31 contexts, and the packets' CDI notices are those of the revised selector. Repeated items with paraphrased instructions received the same answer in 57 to 61 of 61 cases.
 
 \emph{J2: reading omitted qualifiers.} Readers said what a single statement asserts about a configuration, for 54 items from the running example and eight real \textsf{fixed} statements from E4, with and without version. The readers matched the open-world scope semantics in 53 to 54 of 54 items ($\kappa=0.98$); when the version was removed, they read the statement as covering the asked configuration in 20 to 21 of 21 items. On 40 items from ten Red Hat and SUSE statements, all families matched the scope semantics and read every versionless statement as covering a listed affected and an unlisted release. The observed interpretation is consistent with G3's treatment of omitted qualifiers on these selected items.
 
-\emph{J4: references.} Readers judged whether one fact of a statement is meaningless or misleading without another, for 68 pairs. The families confirmed 36 to 49 of the 49 declared references and suggested 13 to 16 more, typically that a product named without its status may be read as affected; they disagreed with each other (Fleiss' $\kappa=0.39$), so J4 is inconclusive by our pre-registered rule. The panel majority differs from the declared references on 25 pairs. Applying all 25 changes to the cases changes none of the 26 CEI outcomes or views; the results do not hinge on our references.
+\emph{J4: references.} Readers judged whether one fact of a statement is meaningless or misleading without another, for 68 pairs. The families confirmed 36 to 49 of the 49 declared references and suggested 13 to 16 more, typically that a product named without its status may be read as affected; they disagreed with each other (Fleiss' $\kappa=0.39$), so J4 is inconclusive by our pre-registered rule. The panel majority differs from the declared references on 25 pairs. Applying all 25 changes to the cases changes none of the 26 CDI outcomes or views; the results do not hinge on our references.
 
